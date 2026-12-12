@@ -27,16 +27,26 @@ Disqualifying isn't rude. "Honestly, I don't think I'm the right fit yet — at 
             QA("Khalsa's principle on answers?", "'No' is a fine answer; 'maybe' is the expensive one."),
             QA("Four things to qualify?", "Pain, fit, power, means."),
             QA("Three red flags in a prospect?", "Strategy + execution for a junior's price, churn of several marketers, no access to data or customers."),
+            QA("A founder can't say what success would look like but 'definitely wants marketing'. Qualify or disqualify?", "Red flag: no clear pain or outcome. Ask what happens if nothing changes in six months; if there's still no answer, disqualify kindly with advice."),
         ),
         example = """
 Founder: "We're pre-revenue but we raised a seed. I want a CMO to build the brand."
 Strong response: "Thanks for being open. At pre-revenue, I'd be selling you a plan with no data to test it against, and you'd be paying CMO rates for experiments a founder should run. My honest advice: get your first ten customers yourself, then call me — that's when a pipeline machine pays for itself."
+
+Elsewhere — qualifying a PE-backed prospect: pain = the VCP's commercial lines are behind; fit = trades or vertical software, newly acquired; power = CEO plus operating partner (both must be in the second call); means = the fund's value creation budget, often separate from the marketing budget. The question that qualified fastest: "Which lines of the value creation plan are behind, and by how much?"
 """.trim(),
         exercise = Exercise(
             "Write the four questions you'd ask to qualify a lead in your niche (one per area), and one sentence you'd use to disqualify a poor fit gracefully.",
             listOf("Questions are sharp and natural", "Covers pain, fit, power, means", "Budget asked directly", "Disqualification builds trust"),
         ),
         sources = listOf("Mahan Khalsa — Let's Get Real or Let's Not Play", "David Sandler — the Sandler selling system (pain, budget, decision)"),
+        breaks = """
+Disqualifying fast is right when your pipeline is healthy. When you're new and have few conversations, a 'maybe' can be worth nurturing — just keep it out of your forecast and limit the time you give it.
+
+Asking about budget directly works with founders. In larger organisations, budget may not exist yet for something new; ask about the cost of the problem and the decision process instead, and help them build the case.
+
+And some red flags are context: a company that churned through marketers may have had bad hires, not a bad CEO. Ask what happened and listen before deciding.
+""".trim(),
     ),
 
     Lesson("clo5", "Run the first call like a pro", 5, """
@@ -65,11 +75,14 @@ Avoid: presenting a deck, listing services, giving away your full diagnosis on t
             QA("Parts of an upfront contract?", "Time, purpose, agenda, and the possible outcomes (including no)."),
             QA("Why give permission to say no?", "It lowers their guard and makes a real yes more likely."),
             QA("What not to give away on a first call?", "The full diagnosis and plan — show you see the problem, save the solution for paid work."),
+            QA("The founder opens with, 'So, tell me about yourself.' What do you do?", "Answer in one sentence, then set the frame: propose the upfront contract (time, purpose, agenda, outcomes including no) and start with questions about their situation."),
         ),
         example = """
 Maya (CEO, ShiftWell): "So — what do you do exactly?"
 Weak: "I'm a fractional CMO with fifteen years of experience in..."
 Strong: "Happy to cover that — but you'll get more out of this if I understand your situation first. You mentioned growth's been flat. When did you first notice it, and what did the board plan for this year?"
+
+Elsewhere — a first call with a PE operating partner: the upfront contract included the fund's timeline. "We've got 30 minutes. I'd like to understand the thesis and where the commercial plan stands, share how I'd approach the first 100 days, and agree whether a session with the CEO makes sense. If it doesn't fit, that's fine to say."
 """.trim(),
         exercise = Exercise(
             "Write your exact opening (upfront contract) for a first call with a founder in your niche, plus your first three questions.",
@@ -77,6 +90,13 @@ Strong: "Happy to cover that — but you'll get more out of this if I understand
         ),
         template = "discovery",
         sources = listOf("David Sandler — the Sandler selling system (upfront contract)", "Chris Voss — Never Split the Difference"),
+        breaks = """
+Some buyers find a formal upfront contract scripted, especially senior people who've been sold to many times. Make it conversational and short — the substance (time, purpose, outcomes) matters, not the ritual.
+
+The 70/30 talk ratio is a guide. Some buyers want to hear your view early to judge whether you're worth their time; give a sharp insight, then return to questions.
+
+And 'don't give away the diagnosis' can make you look evasive. Share enough insight to prove competence — one reframe, one benchmark — then explain what the diagnostic adds.
+""".trim(),
     ),
 
     Lesson("clo1", "Discovery that finds the money", 7, """
@@ -107,6 +127,7 @@ Write the recap the same day in their words. A recap that says exactly what they
             QA("The key fractional discovery question?", "\"What happens if this isn't fixed in six months?\""),
             QA("Voss's three tools for guarded founders?", "Labels, calibrated how/what questions, mirrors."),
             QA("What must the recap use?", "Their exact words."),
+            QA("After 25 minutes of discovery you know the pain but not who decides or the timeline. What do you ask now?", "'Besides you, who'll weigh in, and what would they need to see?' and 'When would you want someone starting?' — the money and the decision map matter as much as the pain."),
         ),
         example = """
 Maya: "Leads are bad, honestly."
@@ -117,6 +138,8 @@ Maya: "...Yes. Probably."
 You (need-payoff): "If that half went to real prospects, what would that do to this quarter?"
 Maya: "We'd hit plan."
 — You've just found a measurable, fixable problem worth a lot of money, in her words.
+
+Elsewhere — SPIN with Northline's COO: Problem: "How much of paid social goes to people who've bought before?" Implication: "If half the ROAS is re-buying existing customers, what happens when you double spend?" Need-payoff: "If new-customer contribution turned positive, what would doubling spend do for the year?" He did the math out loud and asked for a proposal.
 """.trim(),
         exercise = Exercise(
             "For a founder in your niche, write one question for each SPIN layer, plus one label and one calibrated question you'd use if they're guarded.",
@@ -124,6 +147,13 @@ Maya: "We'd hit plan."
         ),
         template = "discovery",
         sources = listOf("Neil Rackham — SPIN Selling", "Chris Voss — Never Split the Difference", "Mahan Khalsa — Let's Get Real or Let's Not Play"),
+        breaks = """
+Heavy questioning frustrates buyers who arrive informed and want a point of view. If they've done their research, shorten discovery, share an insight, and ask fewer, sharper questions.
+
+Voss's techniques (labels, mirrors) feel manipulative when overused or used mechanically. Use them sparingly and genuinely; buyers notice tactics.
+
+And putting a number on the pain is harder in some businesses — non-profits, early-stage companies without baselines. Use proxies (time, risk, a missed milestone) and don't force a precise figure.
+""".trim(),
     ),
 
     Lesson("clo6", "Diagnose live, without giving it away", 5, """
@@ -150,16 +180,26 @@ If they push for answers: "I could guess, but you'd be paying for my guess. The 
             QA("What's a commercial insight?", "A reframe that changes how the buyer sees their own problem."),
             QA("Enns's name for giving the prescription away?", "Free consulting."),
             QA("How to answer 'just tell me what to do'?", "I could guess, but you'd pay for a guess — the diagnostic replaces guessing."),
+            QA("The prospect asks, 'What would you do about our ads?' on the first call. How much do you share?", "One reframe backed by a number and the three areas you'd examine — the shape of the answer, not the plan."),
         ),
         example = """
 Daniel (COO, Northline): "So what would you do about our ads?"
 You: "Honestly, I don't think ads are the problem. ROAS fell from 3.1 to 2.2 while your repeat-purchase rate stayed flat — that usually means you're paying to re-acquire your own customers. I'd look at three things: how much paid spend hits existing customers, what your email and SMS do for retention, and which products bring first buyers back. The diagnostic would tell us exactly how much of that $12k agency spend is buying customers you already had."
+
+Elsewhere — a live reframe for a PE-backed company: "You don't have a growth problem first; you have a price realisation problem. You're pocketing about 70% of list on new deals. Before spending more on demand, I'd look at the discount bands, the free implementation and the renewal terms." The CEO asked for the diagnostic in the same call.
 """.trim(),
         exercise = Exercise(
             "Take a common problem in your niche. Write the reframe you'd offer on a call, the number or benchmark backing it, and the three areas you'd examine — without the plan.",
             listOf("Reframe genuinely changes perspective", "Backed by a number", "Shape of answer without giving it away", "Creates desire for the diagnostic"),
         ),
         sources = listOf("Matthew Dixon & Brent Adamson — The Challenger Sale", "Blair Enns — The Win Without Pitching Manifesto"),
+        breaks = """
+Holding back the plan can backfire with buyers who've been burned by consultants hiding behind process. If trust is low, a slightly fuller preview — still not the full plan — can be what wins the deal.
+
+A wrong reframe on a first call is costly. Only offer one when you have evidence from what they've told you or from strong patterns; otherwise frame it as a hypothesis to test.
+
+And 'free consulting' is fine in small doses when it's strategic: a workshop for a VC's portfolio, a teardown that leads to referrals. Give deliberately, not by accident.
+""".trim(),
     ),
 
     Lesson("clo7", "Selling the diagnostic", 4, """
@@ -186,15 +226,25 @@ Credit the fee: many fractionals credit part of the diagnostic fee against the f
             QA("How to frame the diagnostic?", "As risk reduction: make sure we solve the right problem before committing."),
             QA("Handling 'let's skip to the retainer'?", "Make the diagnostic phase one of the retainer."),
             QA("Removing the 'paying twice' objection?", "Credit part of the diagnostic fee against the first retainer month."),
+            QA("The founder says, 'Why pay for a diagnostic? Just start.' What do you say?", "Frame it as their risk reduction: make sure we solve the right problem before committing to months of work — and offer it as phase one of the retainer, with the fee credited."),
         ),
         example = """
 "Here's what I'd suggest. A three-week Pipeline Diagnostic: I interview you, your sales team and six customers, audit the funnel and spend, and give you a diagnosis, a 90-day plan, and the slide for your board meeting on the 14th. It's $6,000, and if you continue with me afterwards, half of it comes off the first month. Would starting Monday the 2nd work?"
+
+Elsewhere — selling a 100-Day Commercial Plan to a PE operating partner: tied to the fund's deadline ("the board approves the VCP in eight weeks"), priced against EBITDA at stake, and closed with "Shall I start on the 3rd with the CEO and CFO interviews?"
 """.trim(),
         exercise = Exercise(
             "Write the exact words you'd use to propose your diagnostic to a founder, including a deadline tie-in and the closing question.",
             listOf("Framed as their risk reduction", "Concrete deliverables and price", "Real deadline tie-in", "Clear, confident close"),
         ),
         sources = listOf("Blair Enns — The Win Without Pitching Manifesto (diagnose before prescribing)", "Alan Weiss — Million Dollar Consulting"),
+        breaks = """
+Some buyers (government, large corporates) can't buy a diagnostic quickly; procurement treats any paid work as a full engagement. Then the diagnostic becomes a scoped first phase in a larger contract.
+
+Crediting the fee helps conversion, but if almost every diagnostic converts, the credit may be unnecessary — test removing it.
+
+And a diagnostic sold too hard becomes a cheap front door clients use for free strategy. Qualify for retainer potential before selling it.
+""".trim(),
     ),
 
     Lesson("clo2", "Proposals that close", 6, """
@@ -226,6 +276,7 @@ On that call, ask: "Which option feels closest to what you need?" — then adjus
             QA("Weiss's proposal structure?", "Situation, objectives, measures, value, options, what you need, timing and terms."),
             QA("Three jobs of three options?", "Anchor the middle, catch price-sensitive buyers, turn 'whether' into 'which'."),
             QA("How to deliver a proposal?", "Within 48 hours, walked through live on a call."),
+            QA("You emailed a proposal a week ago and hear nothing. What should you have done?", "Booked a 20-minute walkthrough when you agreed to send it — unexplained proposals die in inboxes."),
         ),
         example = """
 Situation (Maya's words): "Growth has been flat for three quarters, sales says half the leads are clinics too small to afford us, and the board wants answers in seven weeks."
@@ -233,6 +284,8 @@ Objective: marketing-sourced pipeline that fits the ICP.
 Measures: qualified demos per month from 12 to 30; pipeline from marketing ≥ 50% by Q3.
 Value (her words): "If that half went to real prospects, we'd hit plan."
 Options: Diagnostic $6k · Diagnostic + 6-month Growth Lead $9k/mo · Growth Lead + sales alignment $13k/mo.
+
+Elsewhere — a proposal to a PE-backed CEO and operating partner: the Value section was in dollars of EBITDA and enterprise value, not pipeline. Options: 100-Day Commercial Plan $28k · Plan + 6-month Value Creation Lead at $18k/month · Plan + Lead + pricing workstream with finance at $24k/month. The middle option was chosen.
 """.trim(),
         exercise = Exercise(
             "Write a proposal outline for a prospect in your niche: situation (their words), objective, two measures, value, three options with prices, and what you need from them.",
@@ -240,6 +293,13 @@ Options: Diagnostic $6k · Diagnostic + 6-month Growth Lead $9k/mo · Growth Lea
         ),
         template = "proposal",
         sources = listOf("Alan Weiss — Million Dollar Consulting Proposals", "Blair Enns — Pricing Creativity"),
+        breaks = """
+Three options can confuse a buyer who has already decided what they want. If they've clearly asked for one specific scope, present that with one alternative, not a menu.
+
+In enterprise and public procurement, proposals must follow strict formats and may be scored by people who weren't on the calls. Weiss's structure still helps, but compliance with the format comes first.
+
+And 'walk through it live' isn't always possible across time zones or with busy committees. Record a short video walkthrough as the fallback.
+""".trim(),
     ),
 
     Lesson("clo9", "The price conversation", 5, """
@@ -266,18 +326,28 @@ Practise saying your numbers out loud until they sound boring to you. Hesitation
             QA("What to do right after saying the price?", "Stop talking and let them respond."),
             QA("Answer to 'more than we expected'?", "\"Expected compared to what?\""),
             QA("Enns's rule when budget is limited?", "Reduce scope, never the price for the same scope."),
+            QA("You say your price and the founder goes silent for ten seconds. What do you do?", "Stay silent. Let them respond first — filling the silence with discounts or justifications signals doubt."),
         ),
         example = """
 Karim: "Nine thousand is a lot."
 You: "It's a real number. Compared to what you were expecting?"
 Karim: "We were thinking more like a freelancer."
 You: "That makes sense — a freelancer would execute campaigns. What you described is deciding which channel the next million comes from and making your new hire effective. If that's not what you need, a freelancer is the right call and I'll happily recommend one."
+
+Elsewhere — Northline's COO said, "That's more than the agency." The answer: "Compared with the agency, yes. The agency runs ads; I'm deciding whether doubling spend makes you money. On your numbers, re-buying existing customers is costing about $400k a year. Is that the problem you want solved?"
 """.trim(),
         exercise = Exercise(
             "Write how you'd say your retainer price to a founder (with value and alternative anchored first), and your answer to \"that's more than we expected\".",
             listOf("Value and alternative anchored first", "Price said plainly", "Calm, curious handling of the reaction", "No discounting"),
         ),
         sources = listOf("Blair Enns — Pricing Creativity", "Jonathan Stark — Hourly Billing Is Nuts"),
+        breaks = """
+In some cultures, silence after a price is uncomfortable or seen as aggressive; a brief, calm explanation can be more natural. Adapt the style, keep the substance (anchor value, state price, don't discount reflexively).
+
+Scope reduction isn't always possible — sometimes the work genuinely needs the full scope. Then the honest answer is that a smaller budget can't buy the outcome, and walking away is better than under-delivering.
+
+And anchoring on the cost of the problem works only when the buyer agrees on that cost. If they don't believe the number, go back to discovery rather than pushing the price.
+""".trim(),
     ),
 
     Lesson("clo3", "Objections are questions", 6, """
@@ -304,16 +374,26 @@ Then close clearly. Ask for the decision and a start date out loud. Give a real 
             QA("Voss's accusation audit?", "Naming the other side's likely negative thoughts before they raise them."),
             QA("Reframe for 'why not an agency?'", "Agencies execute; you decide what's worth executing and hold them accountable."),
             QA("Response to 'we'll think about it'?", "\"What would you need to see to feel confident either way?\""),
+            QA("The prospect says, 'We'll think about it.' What's your response?", "'Of course. What would you need to see to feel confident either way?' — find the unresolved concern instead of leaving with a vague maybe."),
         ),
         example = """
 Maya: "We tried a consultant last year — we got a deck and nothing changed."
 You: "That's exactly the right worry. Here's the difference: the diagnostic ends with a plan, but if you continue, I'm the one running it — leading your marketer and agency, in your weekly meeting, accountable for the pipeline number. If at the end of three weeks the plan isn't something you'd act on, you don't pay the second half."
+
+Elsewhere — an objection from a PE operating partner: "We've had consultants before; they didn't move EBITDA." Answer: "Fair. That's why the plan is in dollars by VCP line with monthly checkpoints, and the first quick wins are savings you'll see in month two. If they don't show up, you'll know early."
 """.trim(),
         exercise = Exercise(
             "Write your answers to two objections you expect most in your niche, and an accusation audit you'd open a proposal call with.",
             listOf("Answers the underlying risk", "Specific, not generic", "Accusation audit is honest and disarming", "Moves toward a decision"),
         ),
         sources = listOf("Chris Voss — Never Split the Difference", "Mahan Khalsa — Let's Get Real or Let's Not Play"),
+        breaks = """
+Not every objection is a hidden question. Sometimes 'too expensive' really means no budget, and 'bad timing' really means a frozen hiring plan. Accept real constraints gracefully and stay in touch.
+
+Accusation audits can feel manipulative if overdone or insincere. Use one, honestly, when a concern is obvious — not as a script on every call.
+
+And pushing for a decision too early can kill a good deal in a complex organisation. If the buyer genuinely needs internal steps, help them map those steps (a mutual action plan) rather than forcing a yes.
+""".trim(),
     ),
 
     Lesson("clo10", "Negotiate by trading", 5, """
@@ -342,18 +422,28 @@ End every negotiation by restating the agreement clearly — price, scope, dates
             QA("The core negotiation rule for fractionals?", "Trade concessions; never discount the same scope."),
             QA("Four things to trade for a lower price?", "Narrower scope, longer commitment, prepayment, case study/referrals or performance pay."),
             QA("Voss's way to say no without 'no'?", "\"How am I supposed to do that?\""),
+            QA("A founder offers \$5k against your \$10k and says it's the final budget. What's your first move?", "A calibrated question: 'How did you land on five?' — find the real constraint, then trade scope, term or structure. Never the same scope for half the price."),
         ),
         example = """
 Karim: "Could you do four thousand?"
 You: "How did you land on four?"
 Karim: "That's what we budgeted, honestly. Maybe seven at a stretch."
 You: "Seven I can work with if we narrow it: one day a week, I own strategy and lead your new hire, and you prepay the quarter. Or nine with the full scope we discussed. Which fits better?"
+
+Elsewhere — trading with enterprise procurement (see the Spar procurement role-play): a 30% discount request became 6% off in exchange for a three-year term, a phased rollout over two quarters, net-60 payment instead of net-120, and a price lock. Total contract value rose; annual price barely moved.
 """.trim(),
         exercise = Exercise(
             "A founder offers half your retainer price. Write your response: a calibrated question, then two trade options with clear scope changes.",
             listOf("Doesn't cave", "Finds the real constraint", "Trades are coherent", "Relationship stays warm"),
         ),
         sources = listOf("Chris Voss — Never Split the Difference", "Blair Enns — Pricing Creativity"),
+        breaks = """
+Performance components look like trades but can create disputes when attribution is unclear or the client controls key levers (pricing, sales). Use them only with clean data and precise terms (Scaling track).
+
+Sometimes walking away is the right negotiation outcome, but early in your practice the opportunity cost of an empty month is real. Know your walk-away point and your cash position honestly before the call.
+
+And negotiation styles vary across cultures: some expect several rounds and would find an immediate firm answer rude. Build room for the process without giving up the principle of trading.
+""".trim(),
     ),
 
     Lesson("clo11", "Stalled deals", 5, """
@@ -382,16 +472,26 @@ Never chase with "just checking in". Every follow-up should carry something new:
             QA("What kills most stalled deals?", "Indecision — fear of choosing wrong — not competitors."),
             QA("JOLT stands for?", "Judge the indecision, Offer a recommendation, Limit exploration, Take risk off the table."),
             QA("A no-oriented revival question?", "\"Have you given up on fixing pipeline this quarter?\""),
+            QA("A deal has stalled for three weeks after a great proposal call. Value problem or fear problem — how do you tell?", "Ask: if they're unconvinced (value), they'll question outcomes and fit; if they're convinced but scared (fear), they'll ask about risk, timing and what happens if it fails. Fear needs a recommendation and risk removed, not more information."),
         ),
         example = """
 Two weeks after the proposal, Maya has gone quiet.
 "Hi Maya — have you given up on fixing the lead quality before the board meeting? If so, no problem at all. If not, I'd suggest we start with just the first week — the customer interviews — and you decide on the rest after you've seen what they say."
+
+Elsewhere — a stalled enterprise deal: the champion went quiet after security review. A no-oriented question to the champion — "Has the security review killed this for now?" — got a same-day reply: IT needed one more document. The mutual action plan was updated with an owner on both sides; signed two weeks later.
 """.trim(),
         exercise = Exercise(
             "A founder has gone quiet for two weeks after your proposal. Write your message using JOLT and a no-oriented question.",
             listOf("Diagnoses value vs fear", "Clear recommendation", "Risk removed", "Easy to answer"),
         ),
         sources = listOf("Matthew Dixon & Ted McKenna — The JOLT Effect", "Chris Voss — Never Split the Difference"),
+        breaks = """
+Graceful-close messages ('should I close the file?') work once. Used repeatedly or too early, they feel manipulative. Keep them for genuine stalls.
+
+Some stalls are real external events: budget freezes, reorganisations, a key person leaving. No technique fixes those; stay useful and patient.
+
+And JOLT's advice to 'limit exploration' assumes the buyer has enough information. If they're stuck because they genuinely lack a fact they need, give it — and only it.
+""".trim(),
     ),
 
     Lesson("clo12", "From yes to kickoff", 4, """
@@ -418,15 +518,25 @@ Finally, send a short "what to expect" note to the team you'll lead. A fractiona
             QA("What to send within 24 hours of a yes?", "Agreement, first invoice, kickoff plan with dates."),
             QA("Standard retainer payment terms?", "Monthly in advance, with a notice period."),
             QA("Why record the baseline at kickoff?", "Every result you claim later depends on it."),
+            QA("The client signed but access to data and people isn't arriving. What should you have done?", "Listed every access and person needed in the kickoff plan, sent with the agreement within 24 hours, with a named internal sponsor to unblock it before day one."),
         ),
         example = """
 Kickoff agenda (60 min): goals and measures (10) · baseline numbers (10) · the team and who decides what (10) · interview list and access (10) · weekly rhythm (5) · first two weeks (10) · questions (5).
 Week-one win: you find that 31% of demo requests are below the price threshold and propose a qualifying field on the form — live by Friday.
+
+Elsewhere — kickoff with a PE-backed company: the checklist included the fund's reporting calendar, the VCP document, the CFO's definitions for EBITDA and bookings, and the data room from the acquisition (it often contains the best customer and channel data the company has).
 """.trim(),
         exercise = Exercise(
             "Write your kickoff checklist for a new client in your niche: documents, access needed, baseline numbers to record, and your planned week-one win.",
             listOf("Complete and practical", "Right baseline metrics", "Credible week-one win", "Clear cadence and ownership"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
+        breaks = """
+Some clients take weeks to sign, then expect you to start immediately. Agree a start date that allows access to be ready; starting without access wastes your first month.
+
+Contracts vary by country and company; a large company's paper may override your simple terms. Read their terms carefully (liability, IP, payment) — and get legal review for anything unusual.
+
+And week-one wins must be real, not theatre. A 'quick win' that later turns out wrong costs more trust than it gained.
+""".trim(),
     ),
 ))
