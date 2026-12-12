@@ -27,15 +27,25 @@ Avoid the classic structures that fail: a big agency with nobody in-house to bri
             QA("The four-way split of marketing work?", "Strategy (you), owners, specialists, agents."),
             QA("Hire or outsource?", "Hire for judgment, outsource execution."),
             QA("Three failing structures?", "Agency with nobody in-house to judge it, specialists without an owner of the number, the fractional doing execution."),
+            QA("A client has a full-service agency, no in-house marketer, and nobody who can judge the agency's work. First structural fix?", "Put an owner in-house (even one strong generalist) to brief and judge the agency — an agency with nobody to direct it is the classic failing structure."),
         ),
         example = """
 ShiftWell after the redesign: you (strategy, weekly growth meeting) · Sara, marketer (owns demand gen and website) · paid search freelancer (10 h/week) · designer on retainer · agents for competitor monitoring, call-note summaries, first drafts of comparison pages, and the weekly metrics digest. The old full-service agency was ended.
+
+Elsewhere — Northline (DTC): after the redesign — you (strategy, weekly growth meeting); a retention marketer in-house (owns flows and CRM); a paid social freelancer with a creative studio on retainer; an agent stack for review mining, creative briefs from customer quotes, and weekly contribution reporting. The full-service agency's $18k retainer was ended; total cost fell 30% while output rose.
 """.trim(),
         exercise = Exercise(
             "Design the marketing team for a company in your niche at its current stage: owners, specialists, agents, and what you'd stop paying for.",
             listOf("Right-sized for stage", "Clear ownership", "Smart use of agents", "Cost-conscious"),
         ),
         sources = listOf("Andy Grove — High Output Management"),
+        breaks = """
+'Never execute' is right for a mature engagement, but in a company with nobody to execute, refusing all hands-on work can stall everything. Do the minimum execution needed to prove the plan, and make hiring or contracting the owners an early bet.
+
+Hiring for judgment early assumes good generalists are available and affordable. In some markets they aren't; a specialist agency for the core channel plus your oversight may be the realistic first structure.
+
+And agents are not free labour. They need good inputs, review and maintenance; a team that leans on unreviewed AI output ships errors under the company's name. Budget human review time.
+""".trim(),
     ),
 
     Lesson("mac4", "Hiring the first marketers", 5, """
@@ -60,6 +70,7 @@ As a fractional, your best long-term value can be hiring and developing the pers
             QA("What's in a hiring scorecard?", "Mission, 3–5 measurable outcomes, competencies."),
             QA("Why do first marketing hires fail?", "Nobody decided what they should own."),
             QA("Best assessment method?", "A real work project based on the company's situation."),
+            QA("A founder wants to hire a 'Head of Marketing' at a junior salary. What do you advise?", "Be honest about the level: hire a strong generalist with an accurate title and a growth path, or budget for real seniority. A junior with a senior title creates problems for both."),
         ),
         example = """
 Scorecard — Demand Generation Marketer, ShiftWell.
@@ -67,12 +78,21 @@ Mission: produce qualified demos from multi-practitioner clinics efficiently.
 Outcomes (6 months): qualified demos/month 12 → 30; cost per qualified demo ≤ $450; partner co-marketing live with 2 vendors.
 Competencies: paid search, landing pages, analytics, clear writing, comfort with sales.
 Trial project: "Here's last quarter's funnel data — what would you change first and why?"
+
+Elsewhere — Crewline (PE): the scorecard was for a Product Marketing Manager, not a generalist, because the value creation plan depended on upsell to the installed base and a multi-trade launch. Trial project: "Here are 30 call recordings and the upsell data — what's the story, and what would you build first?" The hire who won wrote two pages with a customer quote in every paragraph.
 """.trim(),
         exercise = Exercise(
             "Write a scorecard for the next marketing hire at a company in your niche, and the trial project you'd give candidates.",
             listOf("Outcomes are measurable", "Role fits the plan", "Trial reveals judgment", "Honest seniority"),
         ),
         sources = listOf("Geoff Smart & Randy Street — Who: The A Method for Hiring"),
+        breaks = """
+Trial projects can exclude strong candidates who are employed and short of time, and unpaid trials are unfair. Keep them short, pay for longer ones, and make them representative of the real job.
+
+'Generalist first' fits early companies. If a single channel already drives most growth and needs deep expertise (paid social for DTC, SEO for content-led SaaS), the first hire may rightly be a specialist.
+
+And hiring is not always the answer. If the plan's bets can be run by an agency plus a part-time owner for the next six months, hiring later — with a clearer role — reduces the risk of a bad hire.
+""".trim(),
     ),
 
     Lesson("mac5", "Briefing and managing agencies", 5, """
@@ -99,10 +119,13 @@ If performance doesn't improve after a clear, fair plan, change agency. Keep the
             QA("Parts of a good agency brief?", "Objective, audience, message, constraints, deliverables, success metric, deadline, approver."),
             QA("First step when an agency misses targets?", "Separate truth from excuse and fix your own side first."),
             QA("Why keep accounts in the client's name?", "So switching agencies is easy and data is never lost."),
+            QA("The agency's monthly report is 30 pages of impressions and CTR. What do you ask for?", "One page: qualified pipeline and cost per opportunity by campaign, against the targets in the brief — activity metrics only as diagnostics."),
         ),
         example = """
 Two missed months from the paid agency. Evidence: two juniors rotated onto the account; landing pages load in 5.8 seconds (client side).
 Your move: fix page speed within two weeks; ask for the original senior team back; agree a 60-day plan with cost per qualified demo ≤ $500 by day 60. If missed, you move the account.
+
+Elsewhere — Northline (DTC): the paid social agency was briefed on new-customer contribution margin, not ROAS, with past buyers excluded from prospecting. The 30/60/90 expectations were: creative testing system live (30), new-customer CAC under $60 (60), blended MER held while spend rose 20% (90). The agency hit two of three — and kept the account with a clear plan for the third.
 """.trim(),
         exercise = Exercise(
             "Write a full brief for an agency working for a company in your niche, including 30/60/90-day expectations.",
@@ -110,6 +133,13 @@ Your move: fix page speed within two weeks; ask for the original senior team bac
         ),
         template = "brief",
         sources = listOf("Andy Grove — High Output Management (task-relevant maturity)"),
+        breaks = """
+Outcome-based agency management assumes the agency controls enough to move outcomes. If landing pages, offers, sales follow-up and pricing all sit with the client, holding the agency solely to pipeline is unfair. Split the outcomes: what the agency controls, what you control.
+
+Changing agencies is expensive: ramp-up time, lost learning, creative restarts. Sometimes fixing the brief, the client's approvals and the agency team is better than moving.
+
+And for small budgets, a good freelancer often beats an agency — less overhead, more senior attention. Choose the model by budget and need, not habit.
+""".trim(),
     ),
 
     Lesson("mac2", "Honest measurement", 6, """
@@ -137,16 +167,26 @@ Be humble in reporting: show ranges and say what you don't know. Credibility com
             QA("The measurement stack?", "CRM source, self-reported attribution, simple multi-touch, incrementality tests, (MMM at scale)."),
             QA("How to prove a channel's incremental impact?", "A holdout or on/off test against a control."),
             QA("Leading vs lagging?", "Leading (meetings, pipeline) steer; lagging (revenue) judge."),
+            QA("Self-reported attribution says 30% of deals came from podcasts; the CRM says 2%. Which is right?", "Neither alone: they measure different things. Self-reported catches demand creation that tracking misses; tracking catches the capture touch. Use both, and test incrementally where spend is large."),
         ),
         example = """
 Northline paused paid social in two regions for four weeks. Revenue in those regions fell only 6% versus comparable regions — most "paid" sales would have happened anyway (returning customers).
 Decision: cut prospecting spend 30%, exclude past buyers from paid audiences, move budget to retention flows.
+
+Elsewhere — Crewline (PE): honest measurement meant reconciling marketing's numbers with finance's. Pipeline by source was rebuilt so that won revenue matched the finance system to within 2% — the operating partner trusted nothing until it did. Only then did channel P&Ls drive budget decisions.
 """.trim(),
         exercise = Exercise(
             "Design the measurement approach for a company in your niche: definitions to agree with sales, the attribution stack, and one incrementality test.",
             listOf("Clear definitions", "Appropriate stack for size", "Well-designed test", "Honest about limits"),
         ),
         sources = listOf("Les Binet & Peter Field — The Long and the Short of It", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments"),
+        breaks = """
+Incrementality tests need enough volume and a clean way to hold out: separate regions, audiences or time periods. Many small B2B companies can't run them cleanly; on/off tests with careful before/after comparison are the practical version — with honest caveats.
+
+Marketing mix modelling is often sold to companies that don't have enough spend or data history. For most fractional clients, it's premature; simpler methods give better decisions.
+
+And measurement humility can become an excuse for no accountability. 'Attribution is imperfect' is true, but you should still be able to show pipeline and revenue moving with your bets.
+""".trim(),
     ),
 
     Lesson("mac6", "One dashboard, ten numbers", 4, """
@@ -174,15 +214,25 @@ Build it where the data lives (the CRM or a simple BI tool), automate the refres
             QA("Test of a useful dashboard?", "It changes decisions."),
             QA("Each number on the dashboard shows?", "Actual, target, trend and an owner."),
             QA("The five areas of the ten numbers?", "Demand, conversion, economics, velocity, retention."),
+            QA("The CEO's dashboard has 42 metrics and no one changes anything because of it. What do you do?", "Cut to ten numbers in funnel order, each with actual, target, trend and owner — and review them weekly with decisions recorded."),
         ),
         example = """
 ShiftWell weekly dashboard (one screen): qualified demos 27 (target 30, ↑) · pipeline created $118k (↑) · demo→opp 38% (↑) · win rate 22% (→) · payback 12 mo (↓ good) · cost/opp partners $310, search $690 · cycle 41 days (↓) · coverage next quarter 3.4× (target 4×, ⚠) · churn 1.4%/mo (↓) · NRR 108%.
+
+Elsewhere — Northline (DTC): the ten numbers were different — new customers, new-customer CAC, first-order contribution, AOV, repeat rate (60/90-day), revenue per email recipient, return rate, MER, stock cover on top products, and NPS from post-purchase surveys.
 """.trim(),
         exercise = Exercise(
             "Write the ten-number dashboard for a company in your niche with targets and an owner for each, and the one number you'd watch most closely right now.",
             listOf("Right ten numbers", "Targets and owners", "Funnel order", "Smart focus number"),
         ),
         sources = listOf("Andy Grove — High Output Management (indicators)"),
+        breaks = """
+Ten numbers is a guide, not a rule. A PE board may require specific metrics; a company in crisis may need three. The test is whether each number changes decisions.
+
+Automated dashboards can hide broken data behind clean charts. Spot-check the underlying records regularly, especially after any tool change.
+
+And dashboards drive behaviour. A team measured only on demos will find ways to raise demos, including low-quality ones. Pair volume metrics with quality metrics.
+""".trim(),
     ),
 
     Lesson("mac3", "Cadence", 4, """
@@ -209,16 +259,26 @@ Good cadence turns a part-time leader into a full-time influence. Without it, yo
             QA("Weekly / monthly / quarterly rhythm?", "Dashboard and blockers / results vs plan and reallocation / strategy, bets, budget, board story."),
             QA("Why a decision log?", "It stops re-arguing old decisions and makes reasoning visible."),
             QA("Why does cadence matter so much for a fractional?", "It keeps execution moving on the days you're absent."),
+            QA("Decisions keep getting re-argued every month. What's missing?", "A decision log: what was decided, why, by whom, and when to revisit — read back at the end of each meeting."),
         ),
         example = """
 Monday growth meeting (40 min): dashboard (10) · bets: partners, search, homepage (15) · blockers (10) · decisions read back (5).
 Decision log entry: "12 Feb — stop webinar series. Why: 2 deals in 4 months, ~1 day/week effort. Owner: Sara. Revisit: Q3 if partner co-webinars request it."
+
+Elsewhere — Crewline (PE): cadence included the fund's rhythm — a monthly KPI pack to the operating partner by the 10th working day, a quarterly board meeting, and a monthly value-creation-plan review. The weekly growth meeting fed all three, so nobody built reports twice.
 """.trim(),
         exercise = Exercise(
             "Design the weekly, monthly and quarterly cadence for a client in your niche, with agendas, attendees and one example decision-log entry.",
             listOf("Complete rhythm", "Focused agendas", "Right attendees", "Good decision-log entry"),
         ),
         sources = listOf("Patrick Lencioni — Death by Meeting"),
+        breaks = """
+Cadence can turn into meeting overload, especially for a part-time leader. If a meeting doesn't produce decisions, cut it or shorten it; written updates often replace status meetings.
+
+In very small teams (one marketer and you), a weekly 30-minute session and a shared document may be all the cadence needed. Don't import big-company rituals.
+
+And a decision log only works if people use it. Keep it short, make it the first thing read in the monthly meeting, and record reversals as openly as decisions.
+""".trim(),
     ),
 
     Lesson("mac7", "Aligning marketing and sales", 5, """
@@ -244,15 +304,25 @@ Sit in on sales calls regularly. It's the fastest way to learn what customers ac
             QA("What goes in a marketing–sales SLA?", "Marketing's qualified-lead volume; sales' follow-up speed and attempts."),
             QA("Often the cheapest growth win?", "Speed to lead."),
             QA("Best way to learn what customers say?", "Sit in on sales calls."),
+            QA("Marketing and sales disagree on lead quality every week. What do you put in place first?", "Written stage definitions and an SLA on both sides, plus a disqualification-reason field reviewed weekly — most fights are definition fights."),
         ),
         example = """
 ShiftWell SLA: marketing delivers 30 qualified demo requests/month (5+ practitioners). Sales calls each within 1 business hour, 6 attempts over 10 days, and records a disqualification reason. Weekly 15-minute review of disqualified leads.
 Result after 6 weeks: median response time 2 days → 47 minutes; demo → opportunity 30% → 38%.
+
+Elsewhere — a services firm (40-person accounting practice): 'sales' was the partners. The SLA was adapted: marketing delivers qualified enquiries from owner-managed businesses over a set size; a partner calls within one working day and records the outcome; a monthly review of lost enquiries. Partners' follow-up time went from a week to a day, and new-client wins rose 30%.
 """.trim(),
         exercise = Exercise(
             "Write a marketing–sales agreement for a company in your niche: definitions, the SLA on both sides, the handoff, and the feedback loop.",
             listOf("Clear definitions", "Balanced SLA", "Practical handoff", "Real feedback loop"),
         ),
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Aaron Ross — Predictable Revenue"),
+        breaks = """
+SLAs need enforcement and capacity. If sales is short of reps, a one-hour SLA is fiction; fix capacity (or routing to self-serve) before promising speed.
+
+Speed to lead matters most for inbound, high-intent requests. For webinar sign-ups or content downloads, immediate sales calls can feel intrusive and backfire.
+
+And sitting in on calls is valuable, but don't use it to second-guess reps publicly. Share what you learn as insight for messaging, not as criticism of selling.
+""".trim(),
     ),
 ))
