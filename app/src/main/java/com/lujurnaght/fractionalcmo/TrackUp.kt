@@ -54,7 +54,7 @@ Year one: 22 of 40 groups engaged, 9 pilots, 4 signed ($360k ARR). Core motion k
         ),
         sources = listOf("Geoffrey Moore — Crossing the Chasm", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Sangram Vajre — Account-Based Marketing for Dummies"),
         withAi = """
-Enterprise buyers increasingly use AI to evaluate vendors' security documents, contracts and claims. Make enterprise-readiness materials clear and machine-readable, and expect sharper questions earlier in the cycle.
+Enterprise buyers increasingly run vendors' security questionnaires, contracts and claims through AI reviews early in the cycle. Have complete, current, downloadable security and compliance documents ready before you go upmarket — gaps that a human reviewer might wave through, an automated review flags.
 """.trim(),
         breaks = """
 Sometimes "upmarket" is an escape from a weak core: the founder is bored with small customers, or the core has a retention problem nobody wants to face. Fix the core before adding a harder motion on top.
@@ -119,7 +119,7 @@ Mutual action plan: 11 steps over 14 weeks, owners on both sides. Signed in week
         template = "discovery",
         sources = listOf("Forrester — The State of Business Buying, 2026", "Gartner — B2B buyer survey (May 2026) and research on the B2B buying journey", "Brent Adamson, Matthew Dixon & others — The Challenger Customer", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
         withAi = """
-Buying committees increasingly use AI to research vendors, summarise proposals and even run parts of procurement. Make the champion kit and proposal easy for an AI to summarise accurately, and keep human relationships with each member — trust still decides enterprise deals.
+Buying groups now use AI to research vendors, summarise proposals and prepare procurement — and Gartner finds most buyers then turn to a sales rep to check what the AI told them. Make the champion kit easy to summarise accurately, and be the person who helps the committee verify claims, not just the one who makes them.
 """.trim(),
         checked = "2026-12-12",
         breaks = """
@@ -184,7 +184,7 @@ Result: 18 new logos plus 36 of the 40 CoolBook accounts migrated; CAC 12% highe
         template = "launch",
         sources = listOf("Pankaj Ghemawat — Redefining Global Strategy (CAGE distance framework)", "Gabriel Weinberg & Justin Mares — Traction"),
         withAi = """
-AI translation and localisation have cut the cost of testing a new market: pages, ads and support content can be localised quickly. Cultural fit, regulation, partners and local trust still need human judgment and local people.
+AI translation has cut the cost of testing a market, but not of getting it right. In Quebec, French-language rules (tightened by Bill 96) cover commercial content and contracts, and regulated claims need professional review in every language. Machine-translate drafts; have a local professional approve anything customers or regulators will read.
 """.trim(),
         breaks = """
 For some businesses, international is the only path: a home market too small to sustain growth, or customers who are themselves global and expect global coverage. Then the question isn't whether but how fast — the testing logic still applies, but the timeline compresses.

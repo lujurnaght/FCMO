@@ -58,7 +58,7 @@ Not everyone wants to be an owner, and that's legitimate. A calm, high-value pra
 And predictions about AI and jobs vary widely. Plan so that you're fine whether change is fast or slow: keep the practice excellent and keep building ownership. Neither alone is the whole answer.
 """.trim(),
         withAi = """
-AI makes several ownership positions cheaper to build than ever: a newsletter, a course, a benchmark report, a niche software tool or a lean acquired business can now be run with a fraction of the people it once needed, because agents handle much of the production. The scarce inputs are the ones you bring — a trusted name in the niche, relationships, judgment about what's worth building, and distribution. Use agents to lower the cost of building owned assets; use your time for the parts that create trust.
+Agents make several ownership positions cheaper to run than ever — a newsletter, a course, a benchmark report, even a lean acquired business. The scarce inputs are yours: a trusted name in the niche, relationships, judgment about what's worth building, and distribution. Decide which position you'd build if production cost nothing — because it nearly does.
 """.trim(),
     ),
 
@@ -123,7 +123,7 @@ Some jurisdictions and employers restrict holding equity in clients, and some cl
 And private equity can stay illiquid for a very long time; secondary sales exist for some companies but are the exception. Plan for the long wait.
 """.trim(),
         withAi = """
-AI makes it easier to analyse a potential investment — summarising data rooms, modelling retention and unit economics, checking market claims — but also easier for weak companies to look polished. Use agents to do the first pass on every opportunity's numbers and documents, then spend your time on what they can't judge: how the founders behave under pressure, what customers say off the record, and whether your help would actually change the outcome.
+Ask an agent to do the first pass on every opportunity: summarise the data room, rebuild retention and unit economics from the raw numbers, and list claims that don't reconcile. It will miss what matters most — how the founders behave under pressure and what customers say off the record. And ask of every company: could AI tools replace what customers pay it for within three years?
 """.trim(),
     ),
 
@@ -240,7 +240,7 @@ Some niches are too small to support products beyond a report or toolkit. That's
 Selling courses or licences to other fractionals can create competitors in your own niche. Decide deliberately whom you teach and what you keep proprietary.
 """.trim(),
         withAi = """
-AI has cut the cost of building small tools, courses and reports dramatically — and of copying generic ones. So the products that last are built on things AI can't generate: your proprietary data, your tested method, your track record, and the trust of your audience. Use agents to build and maintain the product; put your own effort into the data and judgment that make it worth paying for.
+AI has cut the cost of building small tools, courses and reports — and of copying them. Products built on AI output alone may not be protectable by copyright. Build on what can't be copied: your proprietary data, your tested method, your track record and your audience. Use agents for production and maintenance.
 """.trim(),
         checked = "2026-12-12",
     ),
@@ -296,7 +296,7 @@ Advisory titles are sometimes handed out freely for logos on a pitch deck. An ad
 And operating-partner roles are few and competitive. Treat them as one possible outcome of excellent work with investors, not the only goal.
 """.trim(),
         withAi = """
-As AI produces more analysis and options, boards need more people who can judge them — who can tell a plausible plan from a sound one, ask the question the model didn't, and carry accountability for the decision. That makes board-level judgment and governance more valuable. Use agents to prepare: summarise board packs, test management's numbers, scan the market. Bring your own judgment and relationships into the room.
+Boards now receive more AI-generated analysis than they can absorb, which makes a director who can tell a plausible plan from a sound one valuable. Use agents to prepare — test management's numbers, scan the market — but never paste board papers into tools that aren't approved for confidential material; board packs are among a company's most sensitive documents.
 """.trim(),
     ),
 

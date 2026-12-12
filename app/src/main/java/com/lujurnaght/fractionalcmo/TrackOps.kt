@@ -113,7 +113,7 @@ Results: opportunities without source 31% → 4%. First honest finding: self-rep
         template = "revopsaudit",
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Chris Walker / Refine Labs — self-reported attribution writing"),
         withAi = """
-Agents can keep the CRM clean — deduplicating, enriching, flagging missing fields, logging activities — and draft hygiene reports. The definitions and the pipeline meeting discipline remain human responsibilities.
+Agents can keep the CRM clean — deduplicating, enriching, filling missing fields, logging calls — and send the weekly hygiene report. Set them up with write access only to fields you name, log every change, and never let one change stage or amount on an opportunity: those are judgments sales owns.
 """.trim(),
         breaks = """
 A CRM is only as good as the habits around it. If the sales leader doesn't run the pipeline meeting from the CRM, no field design will save it. Fix the meeting before the fields.

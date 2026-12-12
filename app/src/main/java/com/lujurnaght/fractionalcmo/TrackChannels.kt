@@ -253,7 +253,7 @@ Elsewhere — Crewline: the comparison page "Crewline vs [big platform] for comm
         ),
         sources = listOf("Ross Simmonds — Create Once, Distribute Forever"),
         withAi = """
-AI answers absorb many informational searches, so pages that merely repeat common knowledge lose value. Content that wins now has original data, real expertise, clear comparisons and answer-shaped structure that both people and assistants can use. Agents can draft and maintain content; your edge is the evidence and judgment in it.
+Agents can draft and refresh comparison, use-case and pricing pages, and keep them accurate when the product changes — the dull maintenance that used to let pages rot. What they can't supply is the reason to cite you: original data, a real customer example, an expert's judgment. Budget human time for those, and have an agent check monthly which of your pages assistants quote.
 """.trim(),
         checked = "2026-12-12",
         deeper = """
@@ -325,7 +325,7 @@ Elsewhere — Crewline (PE): one-to-few ABM for 120 commercial contractors with 
         ),
         sources = listOf("Aaron Ross — Predictable Revenue", "Sangram Vajre — Account-Based Marketing for Dummies"),
         withAi = """
-See 'AI in outbound and sales': automate signals, research and drafting before the reply; keep conversations human. Expect buyers — especially senior ones — to ignore anything that reads as machine-written, so relevance and credibility matter more than ever. ABM benefits most: deep account research is now cheap.
+For ABM, agents make deep account research cheap: a brief per account with triggers, buying-committee names and a hypothesis, refreshed weekly. That means every competitor's outreach now looks researched too. The edge moves to the hypothesis — a true, specific reading of the account's problem — and to verifying every fact before it's sent.
 """.trim(),
         checked = "2026-12-12",
         deeper = """
@@ -390,7 +390,7 @@ Elsewhere — Northline (DTC): the partner channel was a retailer and a trail-ru
         ),
         sources = listOf("Jay McBain — partnership ecosystem research", "Gabriel Weinberg & Justin Mares — Traction"),
         withAi = """
-Partnerships, communities and events are relationship channels — among the most resistant to AI-generated noise, because trust transfers from people buyers already know. Use agents for partner research, enablement materials and follow-up; invest your own time in the relationships.
+Partner and community channels resist AI noise because trust travels person to person. Use agents for the admin that kills partnerships: tracking referrals, preparing co-marketing material, reminding both sides of commitments, and summarising what each partner's customers ask. Keep the relationship-building — joint calls, dinners, showing up — in human hands.
 """.trim(),
         deeper = """
 Building a partner channel step by step.
@@ -460,7 +460,7 @@ Elsewhere — Northline (DTC): asked "most durable rain jacket for long hikes", 
         ),
         sources = listOf("Princeton/Georgia Tech et al. — 'GEO: Generative Engine Optimization' paper (2023)"),
         withAi = """
-This whole lesson is AI-driven and fast-moving. Re-run your question set monthly, and expect how assistants choose and cite sources to keep changing. Agents can run the monitoring for you; the fixes — consistent facts, third-party presence and original data — need your decisions.
+This is the channel agents themselves create. Run the monitoring as an agent job — a fixed set of buyer questions asked across assistants each month, logged out, several runs each, with mentions and descriptions recorded. And treat assistant ads (ChatGPT, Google AI Mode) as a separate decision from organic presence: paid placement can't fix an inaccurate description.
 """.trim(),
         checked = "2026-12-12",
         deeper = """

@@ -48,7 +48,7 @@ Day 90: all three reps pitch the same story (checked on recorded calls); win rat
         ),
         sources = listOf("April Dunford — Obviously Awesome and Sales Pitch", "Martina Lauchengco — Loved (product marketing)"),
         withAi = """
-Agents can do much of product marketing's production: competitive monitoring, win/loss synthesis, first drafts of messaging, battlecards and enablement material. The judgment — what the product should stand for, what to tell product about customers, which story sales should tell — remains the product marketer's (or yours).
+Give the competitive-monitoring and win/loss synthesis to agents: weekly digests of competitors' pricing pages, release notes, job posts and reviews, and monthly themes from call recordings. That frees product marketing for the decisions those inputs feed — what to tell product, what to change in the pitch — and for sitting with customers. Treat any claim an agent reports about a competitor as unverified until you've seen the source.
 """.trim(),
         breaks = """
 In a founder-led company before about $1–2M in revenue, the founder is the product marketer — they know the customers best and sell every deal. Formalising PMM too early produces documents nobody uses. Capture what the founder says on calls instead.
@@ -109,7 +109,7 @@ T+8 weeks: pipeline $310k (goal $250k); upgrades 9 (goal 15). Retro: customer up
         template = "launch",
         sources = listOf("Martina Lauchengco — Loved", "April Dunford — Sales Pitch", "Product Marketing Alliance — launch tiering practice"),
         withAi = """
-Launch production — pages, emails, ads, enablement decks, FAQs — can be drafted by agents in days instead of weeks, which makes the eight weeks after launch more achievable. The tiering decision, the story and the internal alignment are still human work.
+Agents can draft the whole launch kit — pages, emails, FAQs, enablement — in a day. The new risk is claims: agent-written copy states capabilities, compatibility and results with confidence. Add a claims check (product and, where relevant, legal) before anything ships, and keep a list of approved proof points the agents must use.
 """.trim(),
         breaks = """
 For a very early company, every launch is effectively Tier 1 because each one is a chance to be noticed — but the budget is tiny. Concentrate on the people most likely to care (existing users, a niche community, partners) rather than mimicking big-company launch theatre.
@@ -172,7 +172,7 @@ After two quarters: 60 small clinics a month self-serve at $34 per trial ($425 C
         ),
         sources = listOf("Wes Bush — Product-Led Growth", "Kyle Poyar / ChartMogul — The Conversion Report (2026)", "ProductLed — product-led growth benchmarks"),
         withAi = """
-AI assistants increasingly guide self-serve users through setup and answer product questions in the moment, which can lift activation. Buyers' agents may also trial and evaluate products for them. Make onboarding and documentation clear enough for both humans and machines.
+In-product AI assistants can guide self-serve users through setup and answer questions in the moment, which can lift activation. Test one like any onboarding change: against the activation metric, with a holdout, and watch for users who chat a lot but never reach the aha moment. Make docs and pricing pages clear enough that an assistant can explain them correctly.
 """.trim(),
         checked = "2026-12-12",
         breaks = """
@@ -367,7 +367,7 @@ Advocacy: 25 champions recruited at go-live milestones; reference pool tracked i
         template = "plan90",
         sources = listOf("Nick Mehta, Dan Steinman & Lincoln Murphy — Customer Success", "Madhavan Ramanujam & Georg Tacke — Monetizing Innovation (value metrics)", "David Skok — For Entrepreneurs (negative churn)"),
         withAi = """
-Agents can watch usage, support and billing signals and flag expansion and churn-risk moments for customer success. Use them to make triggers timely; keep the conversations — renewal, expansion, rescue — human, because that's where trust is decided.
+Agents can watch usage, support and billing for expansion and risk signals and alert customer success with context ('3 new practitioners added, plan limit in 2 weeks'). Two limits: keep the renewal and rescue conversations human, and check that AI support deflection isn't hiding unhappy customers from your churn signals.
 """.trim(),
         breaks = """
 NRR can flatter. A few large customers expanding can hide high logo churn among the rest; look at logo churn and NRR by segment, not just the blended number.
@@ -433,7 +433,7 @@ Enablement: two role-play sessions, call reviews every Friday, objection library
         template = "discovery",
         sources = listOf("April Dunford — Sales Pitch", "Matthew Dixon & Brent Adamson — The Challenger Sale", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
         withAi = """
-AI call analysis can show which messages and answers win, and agents can keep the objection library and battlecards current from recordings. Reps can practise against AI role-plays (as in this app). The narrative itself and the coaching relationship stay human.
+AI call analysis can show which answers win and keep the objection library current, and reps can practise against AI role-plays like the ones in this app. Know their limits: role-play scoring rewards structure and wording, not the relationship a rep builds, and buyers in a niche can tell a scripted answer. Use it to drill, then coach on real calls.
 """.trim(),
         breaks = """
 If the company sells mainly through the founder, enablement is premature; capture the founder's pitch first, then turn it into a narrative when the first salespeople arrive. Formal certification for one rep is theatre.

@@ -113,7 +113,7 @@ Elsewhere — a first call with a PE operating partner: the upfront contract inc
         template = "discovery",
         sources = listOf("David Sandler — the Sandler selling system (upfront contract)", "Chris Voss — Never Split the Difference"),
         withAi = """
-Buyers may arrive having asked an AI about you, your approach and even your likely price. Expect better-informed prospects and shorter small talk; the upfront contract and the quality of your questions matter more.
+Prospects often arrive having asked an assistant about you, your approach and even your likely fee. Ask early: 'What have you read or heard about how I work?' It surfaces assumptions — sometimes wrong ones — before they become objections.
 """.trim(),
         deeper = """
 Running the first call, minute by minute (30–45 minutes).
@@ -190,7 +190,7 @@ Elsewhere — SPIN with Northline's COO: Problem: "How much of paid social goes 
         template = "discovery",
         sources = listOf("Neil Rackham — SPIN Selling", "Chris Voss — Never Split the Difference", "Mahan Khalsa — Let's Get Real or Let's Not Play"),
         withAi = """
-AI call assistants can take notes, track talk ratio and suggest follow-up questions. Let them; keep your attention on the person. Discovery is where trust starts — the part no tool can do for you.
+AI notetakers make discovery easier to capture — get the prospect's consent before recording, and say what the recording is for. Then don't let the summary replace your attention: the moment that matters is the pause before they answer 'what happens if this isn't fixed?'.
 """.trim(),
         deeper = """
 A discovery question bank, by purpose.
@@ -260,7 +260,7 @@ Elsewhere — a live reframe for a PE-backed company: "You don't have a growth p
         ),
         sources = listOf("Matthew Dixon & Brent Adamson — The Challenger Sale", "Blair Enns — The Win Without Pitching Manifesto"),
         withAi = """
-Prospects can now get generic advice from AI for free, so a commercial insight must be specific — grounded in your benchmarks and patterns from similar companies. 'Free consulting' that an AI could have produced has no value; specific insight does.
+Prospects can now get a generic marketing plan for free in a minute. A commercial insight has to be something an assistant couldn't produce from public information: a pattern from your benchmarks, a number from their own funnel, a failure you've seen in companies just like theirs.
 """.trim(),
         deeper = """
 Developing commercial insights for your niche.
@@ -399,7 +399,7 @@ Elsewhere — a proposal to a PE-backed CEO and operating partner: the Value sec
         template = "proposal",
         sources = listOf("Alan Weiss — Million Dollar Consulting Proposals", "Blair Enns — Pricing Creativity"),
         withAi = """
-Agents can draft proposals from call notes in minutes, so speed is no longer a differentiator; clarity and the right options are. Buyers may use AI to compare proposals — make objectives, measures and value explicit so they survive summarisation.
+An agent can turn call notes into a draft proposal in minutes; speed is no longer the differentiator. Check the draft against the call — agents add generic objectives and lose the client's own words. Buyers may also have an assistant compare proposals, so make objectives, measures and value explicit enough to survive a summary.
 """.trim(),
         deeper = """
 Writing a proposal that closes.
@@ -474,7 +474,7 @@ Elsewhere — Northline's COO said, "That's more than the agency." The answer: "
         ),
         sources = listOf("Blair Enns — Pricing Creativity", "Jonathan Stark — Hourly Billing Is Nuts"),
         withAi = """
-Buyers can benchmark your price with AI instantly. Anchor on the value of the problem and the outcome, not on market rates the AI will quote back to you.
+Buyers can ask an assistant for 'typical fractional CMO rates' in seconds, and the answer will be a broad market range. Don't argue with it: anchor on the value of their problem and the cost of their real alternative, which no general range includes.
 """.trim(),
         deeper = """
 Handling price conversations with confidence.
@@ -612,7 +612,7 @@ Elsewhere — advising ShiftWell's enterprise group deal (see the Spar procureme
         ),
         sources = listOf("Chris Voss — Never Split the Difference", "Blair Enns — Pricing Creativity"),
         withAi = """
-In enterprise deals, procurement may use AI to negotiate or set terms. Stay calm, trade for value, and insist on a human counterpart for final terms.
+Negotiation with a founder is a human exchange, and it should stay one. Where AI helps is preparation: have an agent list your tradeable items, model what each option is worth to you, and role-play the founder's likely counters before the call.
 """.trim(),
         deeper = """
 Negotiating like a professional.

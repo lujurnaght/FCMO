@@ -244,7 +244,7 @@ Plan: keep total spend flat; move about 35% ($75k) into brand — a recurring vi
         template = "plan90",
         sources = listOf("Les Binet & Peter Field — The Long and the Short of It (IPA)", "Les Binet & Peter Field — The 5 Principles of Growth in B2B Marketing (LinkedIn B2B Institute)", "Peter Field — Effectiveness in Context (IPA)"),
         withAi = """
-Share of voice increasingly includes share of AI answers and recommendations, which no media plan buys directly. Brand spend still builds the memory and third-party presence that assistants reflect. Track AI mentions alongside share of search as a leading indicator.
+Share of voice now has a new, unpriced component: how often assistants name the brand for category questions. You can't buy most of it, but brand spend shapes it through the memory and third-party mentions assistants draw on. Track it next to share of search, and remember that ChatGPT and AI Mode ads are activation, not brand.
 """.trim(),
         checked = "2026-12-12",
         breaks = """
@@ -390,7 +390,7 @@ Two sentences for the board: "More clinic managers now know us and think of us i
         template = "board",
         sources = listOf("Jenni Romaniuk — Better Brand Health", "Les Binet — writing on share of search (IPA)", "Les Binet & Peter Field — The Long and the Short of It"),
         withAi = """
-Add AI visibility to brand measurement: how often assistants mention the brand for category questions and how they describe it. Agents can run brand surveys, code open answers and monitor search and mentions cheaply. Keep the commercial layer — known vs unknown prospects' win rates — as the proof.
+Agents can run the brand survey, code open answers, and monitor share of search and AI mentions cheaply each quarter. Keep the commercial layer — known vs unknown prospects' win rates, compared within the same lead sources — as the proof that matters to the CFO.
 """.trim(),
         checked = "2026-12-12",
         breaks = """

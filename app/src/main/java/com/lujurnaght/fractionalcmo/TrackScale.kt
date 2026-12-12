@@ -228,7 +228,7 @@ Counter-offer: $8,000 a month plus 0.25% vesting over 24 months, with accelerati
         ),
         sources = listOf("Founder Institute — FAST (Founder/Advisor Standard Template), version 3", "Holloway — Guide to Equity Compensation", "Brad Feld & Jason Mendelson — Venture Deals"),
         withAi = """
-AI may change which companies win, and fast. When evaluating equity, ask how AI could strengthen or undercut the business; prefer companies whose advantage lies in data, distribution, relationships or regulation rather than in work AI can replicate.
+When equity is part of your pay, ask the AI question about the company specifically: does its revenue depend on work AI could soon do for its customers, or on data, distribution, relationships or regulation? Prefer kickers in the second kind. The first may look great today and be worth nothing at exit.
 """.trim(),
         checked = "2026-12-12",
         deeper = """

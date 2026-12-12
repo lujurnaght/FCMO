@@ -42,7 +42,7 @@ Elsewhere — Northline (DTC): CAC payback is measured in orders, not months. Pa
         ),
         sources = listOf("David Skok — For Entrepreneurs (SaaS metrics)", "Bessemer Venture Partners — State of the Cloud reports"),
         withAi = """
-Agents can pull spend, CRM and finance data and calculate CAC, payback and LTV by channel and segment automatically every month. Make sure the definitions are agreed with finance first, then let the agent do the arithmetic and flag changes. Your job moves from calculating to interpreting: why a channel's payback moved and what to do about it.
+Have an agent rebuild CAC and payback by channel and segment every month from the CRM and finance exports, using the definitions you agreed with the CFO written into its instructions. The value isn't the arithmetic; it's catching the month a channel's payback drifts from 14 to 22 months while the blended number looks fine. Check one channel by hand each quarter — an agent will happily join the wrong date fields.
 """.trim(),
         deeper = """
 Getting CAC right in practice.
@@ -183,7 +183,7 @@ Elsewhere — Northline (DTC): retention is repeat purchase, not churn. Cohort c
         ),
         sources = listOf("Lincoln Murphy — Customer Success (Sixteen Ventures)", "David Skok — For Entrepreneurs"),
         withAi = """
-Cohort tables, NRR bridges and churn-reason coding can be automated, and agents can spot early churn signals in usage and support data. Use that to act sooner. But fixing churn usually needs human work: conversations with customers, product changes and changes to whom you acquire.
+Health-scoring agents now watch usage, support tickets and billing and flag at-risk accounts weekly. Two cautions for marketing: AI support deflection can hide frustration that used to show up as tickets, so look at what customers ask the bot as a churn signal too; and a model trained on last year's churners learns last year's customer mix — retrain it when you change the ICP.
 """.trim(),
         deeper = """
 Analysing retention properly.
@@ -254,7 +254,7 @@ Elsewhere — Northline (DTC): no pipeline to forecast, so the forecast is built
         ),
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
         withAi = """
-Agents can assemble the forecast, check pipeline health (age, slippage, coverage) and draft the variance explanation. Forecast credibility still rests on you: honest stage definitions, judgment about which deals are real, and owning the explanation when numbers miss.
+An agent can produce the forecast pack in minutes: pipeline by stage and age, slippage, coverage and a first-draft variance note. What it can't judge is which deals are real. Use it to flag the risky ones (no activity in 21 days, close date moved twice, no economic buyer logged) and spend your forecast meeting on those.
 """.trim(),
         deeper = """
 Running the forecast every month.
@@ -329,7 +329,7 @@ Elsewhere — Crewline (PE): the board watches EBITDA, not burn multiple. The ef
         ),
         sources = listOf("David Sacks — 'The Burn Multiple' (Craft Ventures)", "Bessemer Venture Partners — State of the Cloud"),
         withAi = """
-AI can calculate efficiency metrics and benchmark them instantly. Boards will increasingly ask for them — and ask harder questions about why they moved. Spend your preparation time on the explanation and the plan, not the arithmetic.
+AI tooling and agent costs now sit inside sales and marketing spend — seats, usage fees, data enrichment. They change the magic number and burn multiple, sometimes by a lot. Agree with the CFO how to classify them (S&M or R&D, people or software) before the board sees a trend, and show what the tools replaced so a rising cost line comes with a falling one.
 """.trim(),
         deeper = """
 Using efficiency metrics in board conversations.
@@ -465,7 +465,7 @@ Elsewhere — Crewline (field-service software): gross margin was 74%, but the i
         ),
         sources = listOf("Common Thread Collective — writing on DTC contribution margin"),
         withAi = """
-AI can read a P&L and model scenarios quickly, which helps you speak the CFO's language from week one. Use it to prepare, then verify with finance — model output on messy small-company accounts can be confidently wrong.
+AI features carry running costs that classic software didn't: model usage can take software gross margins from the 80s toward 50–65%. That lowers contribution per customer and therefore the CAC the company can afford. When a client adds AI features, recompute margin per segment before you set acquisition targets — and ask product what the inference cost per active customer is.
 """.trim(),
         deeper = """
 Reading a P&L as a CMO.

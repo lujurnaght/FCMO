@@ -40,7 +40,7 @@ Elsewhere — Northline (DTC): after the redesign — you (strategy, weekly grow
         ),
         sources = listOf("Andy Grove — High Output Management"),
         withAi = """
-This is the lesson where the agent layer is most concrete: design the organisation as strategy (you), owners, specialists and agents, with human review on anything customer-facing. Expect fewer people doing production and more people judging and directing it; hire for judgment accordingly.
+When you design the organisation, put each recurring task in a column — human owner, specialist, agent, or agent with human review — and make the reviewer a named person with time in their week for it. Organisations that add agents without reviewers end up with more output and less quality. Expect fewer production roles and more roles that brief, judge and own outcomes.
 """.trim(),
         checked = "2026-12-12",
         deeper = """
@@ -177,7 +177,7 @@ Elsewhere — Northline (DTC): the paid social agency was briefed on new-custome
         template = "brief",
         sources = listOf("Andy Grove — High Output Management (task-relevant maturity)"),
         withAi = """
-Agencies are restructuring around AI, and research suggests companies expect agencies to carry less of the creative and media work. Brief agencies on outcomes and ask how they use AI; pay for strategy, judgment and results rather than production hours that agents now do cheaply.
+Agencies are restructuring around AI: production that took days now takes hours. Ask an agency to show how its fee splits between strategy, production and media management, and what it now automates. Pay for thinking, judgment and results; don't pay 2022 production rates for work its agents now do.
 """.trim(),
         deeper = """
 Managing agencies for results.
@@ -244,7 +244,7 @@ Elsewhere — Crewline (PE): honest measurement meant reconciling marketing's nu
         ),
         sources = listOf("Les Binet & Peter Field — The Long and the Short of It", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments"),
         withAi = """
-AI assistants and agents create new invisible touchpoints: buyers research in chatbots before visiting your site. Self-reported attribution ('found you through ChatGPT') and AI-visibility tracking become more important parts of honest measurement. Agents can code self-reported answers and run analyses; incrementality tests still need careful human design.
+Self-reported attribution matters more now: buyers increasingly research in assistants that leave no trace in analytics. Add 'an AI assistant (which one?)' to the 'how did you hear about us?' options, and let an agent code the free-text answers monthly. Incrementality tests still need careful human design.
 """.trim(),
         checked = "2026-12-12",
         deeper = """
@@ -384,7 +384,7 @@ Elsewhere — Crewline (PE): cadence included the fund's rhythm — a monthly KP
         ),
         sources = listOf("Patrick Lencioni — Death by Meeting"),
         withAi = """
-Written updates, decision logs and sprint retros can be drafted by agents from the week's activity, so the cadence costs less to run. The decisions, the trade-offs and the team's commitment still happen between people — protect that time.
+Agents can draft the weekly written update and keep the decision log from meeting transcripts, so the cadence costs less to run. Check the log they write: models summarise a discussion as a decision when nobody actually decided. Read back the decisions at the end of each meeting, as before.
 """.trim(),
         deeper = """
 Installing the operating cadence in a client.
@@ -457,7 +457,7 @@ Elsewhere — a services firm (40-person accounting practice): 'sales' was the p
         ),
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Aaron Ross — Predictable Revenue"),
         withAi = """
-Agents can route leads, respond instantly to inbound requests and book meetings, which fixes speed to lead cheaply. Sales and marketing still need shared definitions and trust; AI makes the handoff faster, not the alignment automatic.
+AI assistants can respond to inbound requests instantly and book meetings — the fastest fix for speed to lead. But faster handoffs don't create alignment: sales and marketing still need shared definitions and an SLA. Disclose that the assistant is automated and hand off to a person as soon as the lead is qualified.
 """.trim(),
         deeper = """
 Aligning marketing and sales, step by step.

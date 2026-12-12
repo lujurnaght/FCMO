@@ -44,7 +44,7 @@ Elsewhere — Northline (DTC): switch interviews with ten recent first-time buye
         ),
         sources = listOf("Rob Fitzpatrick — The Mom Test", "Bob Moesta — Demand-Side Sales 101", "Clayton Christensen — Competing Against Luck"),
         withAi = """
-Agents can transcribe, summarise and code dozens of interviews and call recordings into forces, triggers and exact quotes. That lets you research far more customers than before. But the interview itself — building trust, following an unexpected thread, hearing what isn't said — stays human. Run the conversations yourself; let agents handle the synthesis, then read the raw quotes before deciding.
+Use agents to transcribe interviews and pull every quote that mentions a trigger, an alternative or a fear into a forces grid — then read three full transcripts yourself before trusting it. Summaries flatten the anxiety and habit forces, because people express them indirectly (hesitation, jokes, 'we'd have to retrain everyone'), and those are exactly the forces deals die on. Never let an AI conduct the interview: people don't tell a bot what they tell a curious person.
 """.trim(),
         deeper = """
 Running a switch interview, step by step.
@@ -188,7 +188,7 @@ Elsewhere — Northline (DTC): the 'ICP' was a customer segment, not a firmograp
         template = "positioning",
         sources = listOf("April Dunford — Obviously Awesome (best-fit customers)", "Geoffrey Moore — Crossing the Chasm (beachhead segment)"),
         withAi = """
-Agents can enrich and analyse your customer data — firmographics, usage, retention — to propose an ICP in hours, and they make account research for targeting almost free. The risk shifts: an ICP built only from data that's easy to scrape can miss the situational triggers and pains that interviews reveal. Combine both, and keep the anti-ICP decision in human hands.
+Ask an agent to enrich your best and worst 50 customers (size, specialty, software used, hiring, number of sites) and test which attributes actually separate them. It finds firmographic patterns fast. It can't see the situation — 'opened a second room', 'office manager just left' — which only interviews and call notes reveal, and which is usually what makes the ICP sharp. Use the enrichment to target; use the interviews to define.
 """.trim(),
         deeper = """
 Building an ICP from data, step by step.
@@ -262,7 +262,7 @@ Elsewhere — Crewline: value proposition "Never miss a maintenance visit on a c
         ),
         sources = listOf("April Dunford — Sales Pitch", "Geoffrey Moore — Crossing the Chasm", "Donald Miller — Building a StoryBrand"),
         withAi = """
-Agents can draft hundreds of headline and copy variants from your messaging hierarchy and test them quickly. That makes the hierarchy itself more important: it's the brief every variant must follow. Keep proof real (agents will happily invent numbers), keep a human editor on the value proposition, and use agents to check every page and ad against the hierarchy before launch.
+A good messaging hierarchy is now a prompt: paste it into every content, ad and outbound agent as the brief, with proof points marked 'use only these numbers'. Then run a weekly check — an agent compares live pages, ads and sales emails against the hierarchy and flags drift. The failure to watch for is invented proof: models fill gaps with plausible statistics and customer names.
 """.trim(),
         deeper = """
 Building a messaging hierarchy that the whole company uses.

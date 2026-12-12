@@ -168,7 +168,7 @@ Day 60: $760k of spend cut, $410k of it reallocated to partners, paid search and
         template = "plan90",
         sources = listOf("Michael Watkins — The First 90 Days", "Bain & Company — Global Private Equity Report 2026"),
         withAi = """
-Agents compress the first 30 days: channel P&Ls, price waterfalls and cohort analyses can be drafted from the data in days. Use the time saved for interviews and quick wins. Verify every number before it reaches the operating partner.
+In the first 30 days, agents can draft the channel P&L, price waterfall and cohort analyses from raw exports. Before any number reaches the operating partner, reconcile it with finance — data-room exports are messy, and an agent will present a broken join as a finding. The time saved goes to interviews and the quick wins.
 """.trim(),
         breaks = """
 If the company has no reliable data — common in founder-owned businesses just bought by PE — your first 30 days are about building the baseline, not ranking channels precisely. Say so early, use directional estimates and self-reported attribution, and set up tracking before making irreversible cuts.
@@ -229,7 +229,7 @@ Six months later: average discount 14%, free month only on prepaid deals (about 
         template = "proposal",
         sources = listOf("Michael Marn & Robert Rosiello — 'Managing Price, Gaining Profit' (Harvard Business Review, 1992)", "Michael Marn, Eric Roegner & Craig Zawada — The Price Advantage", "Madhavan Ramanujam & Georg Tacke — Monetizing Innovation"),
         withAi = """
-Buyers' AI agents increasingly compare prices and negotiate quotes, and AI can analyse discount patterns by rep and segment instantly. Pricing discipline and clear value stories become more important as negotiations get more automated on the buyer's side.
+Use agents to analyse every closed deal's discount by rep, segment and deal size and to flag exceptions weekly once approval bands exist. On seat-priced products, also have them track seat counts by cohort: if customers are automating work, seats can shrink while value rises — a pricing problem to fix before renewals do it for you.
 """.trim(),
         checked = "2026-12-12",
         breaks = """
@@ -287,7 +287,7 @@ Results at 12 months: CoolBook churn unchanged from pre-deal levels; invoicing a
         template = "brandaudit",
         sources = listOf("David Aaker & Erich Joachimsthaler — Brand Leadership (brand relationship spectrum)", "Jenni Romaniuk — Building Distinctive Brand Assets", "Bain & Company — writing on buy-and-build strategies"),
         withAi = """
-AI helps integrations: mapping and merging customer data, testing brand architecture options with buyers, and drafting migration communication. The decisions on brands and customer continuity stay human, because customers judge them on trust.
+AI helps integrations with the grunt work: matching and merging customer records across CRMs, drafting migration emails, and testing brand-name options with buyers. The decisions — which brands stay, how customers are told, what changes for them — are trust decisions. Make them with people, and have a person review every customer-facing message.
 """.trim(),
         breaks = """
 When the acquired brand is weak, confusing, or carries a bad reputation, a quick migration is often right — every month you keep it costs money and splits attention. Evidence can point to speed as well as caution.

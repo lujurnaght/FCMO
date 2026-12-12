@@ -111,7 +111,7 @@ Elsewhere — leading an agency-heavy team at Northline: no direct reports, just
         ),
         sources = listOf("Kim Scott — Radical Candor", "Andy Grove — High Output Management"),
         withAi = """
-Teams fear AI will replace them. Lead openly: explain which work agents will do, what new skills people will build (briefing, reviewing, owning outcomes), and how roles will change. People who learn to direct agents become more valuable.
+Many teams now fear AI will replace them. Name it in your first one-to-ones: which tasks agents will take, which skills will matter more (briefing, reviewing, owning outcomes), and how each person's role could grow. People who learn to direct agents become more valuable; people left guessing resist.
 """.trim(),
         deeper = """
 Leading a team you didn't hire.
@@ -244,7 +244,7 @@ Elsewhere — the PE version (see the Spar 'monthly review you missed' role-play
         ),
         sources = listOf("Kim Scott — Radical Candor"),
         withAi = """
-Agents can spot misses earlier (anomaly detection on pipeline and spend). Use the earlier warning to raise issues sooner; the conversation and accountability remain yours.
+Set up an agent to watch the leading numbers weekly — pipeline created, demo-to-opportunity rate, cost per opportunity — and alert you when any moves more than 15% from plan. You'll see a miss four to six weeks earlier, which is the difference between a recovery plan and an apology.
 """.trim(),
         deeper = """
 Delivering bad news, step by step.
@@ -484,7 +484,7 @@ Month four: all nine CSMs active; upsell pipeline back on plan.
         ),
         sources = listOf("John Kotter — Leading Change", "Chip Heath & Dan Heath — Switch", "William Bridges — Managing Transitions"),
         withAi = """
-AI is itself one of the biggest changes you'll lead. Apply the same tools: urgency from evidence, a coalition, specific first steps, changes to the environment, and respect for what people lose. Treat fear about jobs seriously and honestly.
+AI adoption is a change like any other — use the same tools: urgency from evidence, a coalition, a first step small enough to try, changes to the environment (the agent built into the workflow, not a separate tool), and respect for what people lose. Pilot with volunteers and let their results do the persuading.
 """.trim(),
         breaks = """
 Not every change needs a programme. Small adjustments — a new report, a tweak to a process — need a clear explanation and a good reason, not eight steps. Save the full approach for changes that affect how people work, what they own or what they lose.
