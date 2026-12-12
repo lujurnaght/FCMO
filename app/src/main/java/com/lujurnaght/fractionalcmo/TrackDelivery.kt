@@ -25,8 +25,8 @@ A CEO who trusts your judgment renews and refers. One who has to check your work
             "Bring options with a recommendation.",
         ),
         listOf(
-            QA("The core rules for the CEO relationship?", "Weekly 1:1, no surprises, disagree privately/commit publicly, options with a recommendation, revenue language."),
-            QA("How to change a founder's past decision?", "With evidence and respect for why it worked before."),
+            QA("Your CEO learns about a bad week from the dashboard before hearing it from you. Which rules for the CEO relationship broke?", "No surprises and the weekly 1:1 — the rules: weekly 1:1, no surprises, disagree privately/commit publicly, options with a recommendation, revenue language."),
+            QA("The founder built the business on trade shows; you want to cut them. How do you change a past decision?", "With evidence, and respect for why it worked before."),
             QA("The CEO publicly overrules your recommendation in front of the team. What do you do?", "Commit in public, disagree in private: support the decision in the room, then raise your concerns one-to-one with evidence and a checkpoint to revisit."),
         ),
         example = """
@@ -69,9 +69,9 @@ Handle resistance directly and kindly: ask what's behind it. Usually it's fear o
             "Credit the team publicly; own misses yourself.",
         ),
         listOf(
-            QA("First move with an inherited team?", "One-to-ones: what's working, what's frustrating, what they'd change."),
-            QA("Why let people help set targets?", "People commit to goals they shaped."),
-            QA("Fastest performance gain often?", "Removing obstacles."),
+            QA("You inherit a demotivated team of three. What's your first move?", "One-to-ones: what's working, what's frustrating, what they'd change."),
+            QA("You set ambitious targets alone and the team ignores them. What went wrong?", "People commit to goals they helped shape — involve them in setting targets."),
+            QA("The team is slow. What's often the fastest way to raise performance?", "Removing obstacles."),
             QA("A team member quietly ignores the plan and runs their own projects. First move?", "A direct, private conversation: ask what's behind it (disagreement, fear, overload), listen, then agree ownership and a target they help set."),
         ),
         example = """
@@ -117,9 +117,9 @@ Turn each case into several assets: a one-page PDF, a LinkedIn post, a talk sect
             "Ask for the testimonial at the win, and offer to draft it.",
         ),
         listOf(
-            QA("Structure of a case study?", "Situation, what you did (key decisions), results with time frame, a quote."),
-            QA("When to ask for a testimonial?", "At the moment of a win."),
-            QA("How to make testimonials easy?", "Offer to draft the quote for their approval."),
+            QA("Your case study is a list of activities. What structure should it follow?", "Situation, what you did (key decisions), results with a time frame, and a quote."),
+            QA("When is the best moment to ask a client for a testimonial?", "At the moment of a win."),
+            QA("The client says yes to a testimonial but never writes it. How do you make it easy?", "Offer to draft the quote for their approval."),
             QA("Your best result has no baseline recorded. Can you still use it as a case study?", "Only carefully — reconstruct the baseline from data the client can verify, or describe it qualitatively. Then record baselines on day one for every future client."),
         ),
         example = """
@@ -163,9 +163,9 @@ Handled well, a crisis builds more trust than a smooth quarter.
             "Own your part; never blame the team in public.",
         ),
         listOf(
-            QA("Structure for delivering bad news?", "What happened, why (including your part), the plan, what you need."),
-            QA("One bad month vs three?", "One may be variance; three is a pattern."),
-            QA("Better than missing a target silently?", "Revising it early with a clear reason."),
+            QA("Pipeline missed by 25%. How do you structure the message to the CEO?", "What happened, why (including your part), the plan, and what you need."),
+            QA("One month of pipeline is down 20%. Pattern or variance?", "One month may be variance; three is a pattern — investigate, but don't overreact yet."),
+            QA("You can see you'll miss the quarterly target. Better than missing silently?", "Revise it early with a clear reason."),
             QA("You realise mid-month you'll miss the quarter's pipeline target by 25%. When do you tell the CEO?", "Now — before the dashboard or sales tells them — with facts, your honest diagnosis including your part, the recovery plan with dates, and what you need from them."),
         ),
         example = """
@@ -206,9 +206,9 @@ When you leave: a handover document (strategy, decisions, dashboards, access, op
             "Leave with a handover, a final review, and referrals.",
         ),
         listOf(
-            QA("Three reasons retainers end?", "Goals reached with nothing new, weakened relationship, invisible value."),
-            QA("The best way to end an engagement?", "Hire and onboard your full-time replacement."),
-            QA("What to leave behind at exit?", "Handover document, final review vs baseline, case study and referral requests."),
+            QA("A client ends a retainer after hitting every goal. Which of the three classic reasons is it, and how could you have prevented it?", "Goals reached with nothing new (others: weakened relationship, invisible value). Agree the next goals before the current ones are met."),
+            QA("The CEO asks how you'd ideally end the engagement. What's the best answer?", "By hiring and onboarding my full-time replacement."),
+            QA("Your last week with a client. What do you leave behind?", "A handover document, a final review against the baseline, and case-study and referral requests."),
             QA("Goals were hit and the client is considering ending the retainer. Is that a failure?", "Not necessarily — plan the exit well (hire your replacement, hand over, step down to advisory). A great ending produces referrals and often a return later."),
         ),
         example = """

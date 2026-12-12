@@ -26,10 +26,10 @@ The fear is always "I'll miss opportunities." You won't — you'll still take th
             "Name the 3–5 competitors you'd lose to. If you can't, narrow further.",
         ),
         listOf(
-            QA("The three dimensions of a niche?", "Industry (who), stage (when), problem (what's broken)."),
-            QA("Four things a niche buys you?", "Easy referrals, sharp content, transferable proof, higher prices."),
-            QA("Baker's test for real positioning?", "You can name the few competitors you'd lose to."),
-            QA("Where to look for your niche?", "Where unfair insight, access, and ability to pay overlap."),
+            QA("Your niche is 'B2B companies'. Which three dimensions should define it?", "Industry (who), stage (when), problem (what's broken)."),
+            QA("You're torn about narrowing your niche. What four things does it buy you?", "Easier referrals, sharper content, transferable proof and higher prices."),
+            QA("How do you know your positioning is real, per David Baker?", "You can name the few competitors you'd lose to."),
+            QA("Three possible niches. How do you choose?", "Where your unfair insight, your access to buyers and their ability to pay overlap."),
             QA("You've niched to 'B2B SaaS, \$2–10M ARR, post founder-led sales', but a great DTC brand wants to hire you. Take it?", "Possibly — a niche controls what you're known for, not what you may accept. Take it if you can deliver well and it doesn't pull your content and positioning away from the niche."),
         ),
         example = """
@@ -77,10 +77,10 @@ Finally, make the first result arrive fast. Something tangible in week one — a
             "Promise one tangible result in week one.",
         ),
         listOf(
-            QA("Hormozi's value equation?", "(Dream outcome × perceived likelihood) ÷ (time delay × effort and sacrifice)."),
-            QA("The fractional offer ladder?", "Front-door diagnostic → core retainer → advisory tier."),
-            QA("Why name the diagnostic?", "A name turns a service into a product that can be forwarded and bought."),
-            QA("Four ways to raise an offer's value?", "Concrete outcome, more proof/confidence, faster first result, less client effort."),
+            QA("Your offer isn't converting. Which four parts of Hormozi's value equation can you work on?", "Raise dream outcome and perceived likelihood; cut time delay and effort/sacrifice."),
+            QA("A prospect wants to start small. Walk them up your offer ladder.", "Front-door diagnostic → core retainer → advisory tier."),
+            QA("Your diagnostic is called 'Initial consultation'. Why rename it?", "A name turns a service into a product that can be forwarded and bought."),
+            QA("The price is right but prospects hesitate. Four ways to raise perceived value?", "A concrete outcome, more proof, a faster first result, and less effort for the client."),
             QA("A prospect says your diagnostic sounds great but asks to skip straight to the retainer. What do you do?", "Make the diagnostic phase one of the retainer — skipping diagnosis is how engagements fail in month three."),
         ),
         example = """
@@ -133,10 +133,10 @@ Early on, the right move is often a lower price with a case-study agreement: a r
             "Raise prices for new clients once you close almost everything.",
         ),
         listOf(
-            QA("Three anchors for your price?", "The alternative's cost, the value of the problem, the market."),
-            QA("Why not bill hourly?", "It punishes efficiency and turns conversations into time instead of value."),
-            QA("Signal that you're underpriced?", "You win almost every deal or are fully booked."),
-            QA("Legitimate early discount?", "A reduced fee in exchange for a published case study and testimonial."),
+            QA("A prospect asks how you set your fee. What three anchors do you use?", "The cost of the alternative, the value of the problem, and the market."),
+            QA("A client asks for an hourly rate. Why avoid it?", "Hourly billing punishes efficiency and turns conversations into time instead of value."),
+            QA("You won nine of your last ten proposals and you're fully booked. What does it signal?", "You're underpriced."),
+            QA("Early in your practice, a prospect asks for a discount. When is one legitimate?", "In exchange for a published case study and testimonial — limited and in writing."),
             QA("You've won 9 of your last 10 proposals. What does that tell you?", "You're probably underpriced (or over-qualifying). Raise prices for new clients and watch the win rate settle lower."),
         ),
         example = """
@@ -183,10 +183,10 @@ Finally, protect the flow. Fractionals tend to stop prospecting when busy, then 
             "Keep a prospecting block in your calendar even when fully booked.",
         ),
         listOf(
-            QA("Order of your own reverse funnel?", "Revenue target → clients → proposals → calls → conversations → touches."),
-            QA("Hormozi's Rule of 100?", "100 primary actions a day (outreach or content) for 100 days."),
-            QA("Your two key leading indicators?", "Conversations started and discovery calls held."),
-            QA("The feast-and-famine trap?", "Stopping prospecting when busy, then starving when engagements end."),
+            QA("You want 3 clients this year. In what order do you build your own reverse funnel?", "Revenue target → clients → proposals → calls → conversations → touches."),
+            QA("You keep sending 'a few notes when I have time'. What does Hormozi's Rule of 100 prescribe?", "100 primary actions a day — outreach or content — for 100 days."),
+            QA("Revenue is lagging. Which two leading indicators show whether pipeline is coming?", "Conversations started and discovery calls held."),
+            QA("You're fully booked and stop prospecting. What happens in four months?", "The feast-and-famine trap: engagements end and the pipeline is empty."),
             QA("You need 60 touches a week but manage 20. Which rate would you try to improve first, and how?", "Usually conversation → call: better targeting (triggers), sharper notes, and warm outreach first. Doubling that rate halves the touches you need."),
         ),
         example = """
@@ -239,9 +239,9 @@ The test: a founder in your niche lands on the profile and, within ten seconds, 
             "Rewrite experience bullets as outcomes with numbers.",
         ),
         listOf(
-            QA("Formula for a strong headline?", "Who you help + the result + how."),
-            QA("The arc of a strong About section?", "Their problem → why it happens → what you do → proof → how to start."),
-            QA("The ten-second test?", "A founder in your niche knows you're for them and what to do next."),
+            QA("Your headline is 'Marketing leader | Growth | Strategy'. Rewrite the formula.", "Who you help + the result + how."),
+            QA("Your About section is a CV. What arc should it follow?", "Their problem → why it happens → what you do → proof → how to start."),
+            QA("How do you know your profile works?", "The ten-second test: a founder in your niche knows you're for them and what to do next."),
             QA("Your headline lists five skills separated by pipes. What's wrong?", "It describes you, not the buyer: no 'who', no result, no 'how'. Rewrite as who you help + the result + how."),
         ),
         example = """
@@ -292,9 +292,9 @@ Measure resonance with the right signals: replies and DMs from your niche, profi
             "Comment on five posts by founders in your niche every day.",
         ),
         listOf(
-            QA("Content goal: reach or resonance?", "Resonance with the few hundred people who could buy."),
-            QA("Most powerful content formats?", "Teardowns, numbers from the work, frameworks, contrarian claims, mistake stories."),
-            QA("How to measure content in sales terms?", "DMs from the niche, founder profile visits, prospects mentioning posts on calls."),
+            QA("A post reaches 50,000 marketers and no founders. Reach or resonance — which matters?", "Resonance with the few hundred people who could buy."),
+            QA("You need a week of posts that sell your expertise. Which formats work best?", "Teardowns, numbers from the work, frameworks, contrarian claims and mistake stories."),
+            QA("How do you know content is producing business?", "DMs from the niche, founder profile visits, and prospects mentioning your posts on calls."),
             QA("A post gets 50,000 views, mostly from other marketers, and zero DMs from founders. Success?", "No — that's reach without resonance. Measure DMs from the niche, founder profile visits and prospects mentioning your posts."),
         ),
         example = """
@@ -339,9 +339,9 @@ Keep a hook bank: every time a client, prospect or spar says something sharp, wr
             "Keep a hook bank of sharp sentences you hear.",
         ),
         listOf(
-            QA("The four strongest kinds of hook?", "A number, a tension, a counterintuitive claim, or a scene."),
-            QA("Why specificity in posts?", "It's credibility: it signals you've actually done the thing."),
-            QA("What kind of CTA works in posts?", "Soft: a question inviting experience or a low-key resource offer."),
+            QA("Your post opens 'Marketing is changing.' Give four stronger hook types.", "A number, a tension, a counterintuitive claim, or a scene."),
+            QA("Why write '\$47k of pipeline in 6 weeks' rather than 'great results'?", "Specificity is credibility — it signals you've done the work."),
+            QA("Your posts end 'DM me for a consultation'. Better CTA?", "A soft one: a question inviting their experience, or a low-key resource offer."),
             QA("Your best-performing post was a vague motivational quote. Should you write more?", "Only if it brought niche conversations. Engagement from the wrong audience trains the algorithm and your reputation in the wrong direction; stay specific."),
         ),
         example = """
@@ -390,9 +390,9 @@ Keep the list alive in Field → Pipeline: move people through stages and note t
             "Find one specific observation per Tier 1 account before writing.",
         ),
         listOf(
-            QA("What's a buying trigger?", "A 'why now' event: funding, new sales leader, marketing job post, launch, key person leaving."),
-            QA("The three tiers of a target list?", "Tier 1 fit + trigger (full research), Tier 2 fit (personalised line), Tier 3 lighter touch."),
-            QA("Rule for AI-assisted research?", "Use it for the first pass, verify every fact yourself."),
+            QA("You have 200 target companies and time to research 20 deeply. How do you choose?", "Prioritise those with a buying trigger — funding, new sales leader, marketing job post, launch, key person leaving."),
+            QA("How do you tier the 200?", "Tier 1: fit plus trigger (full research). Tier 2: fit (a personalised line). Tier 3: lighter touch."),
+            QA("Your AI agent wrote a great first line about a founder's podcast. What do you do before sending?", "Verify the fact yourself — use AI for the first pass, never send unverified claims."),
             QA("Your AI research agent says a target founder 'recently raised a Series B'. What do you do before using it?", "Verify it yourself — one wrong fact in the first line destroys credibility."),
         ),
         example = """
@@ -442,10 +442,10 @@ Hormozi's core four apply to you too: warm outreach (people who know you), cold 
             "Prefer interest-based asks for cold founders.",
         ),
         listOf(
-            QA("Structure of an outbound note?", "Observation, hypothesis, proof, small ask."),
-            QA("Why interest-based asks?", "Saying yes costs nothing, so they start conversations more often."),
-            QA("Hormozi's core four lead getters?", "Warm outreach, cold outreach, content, paid ads."),
-            QA("Three outbound sins?", "Talking about yourself first, attaching a deck, asking for time to 'introduce services'."),
+            QA("Your cold note starts with your bio. In what order should a note go?", "Observation, hypothesis, proof, small ask."),
+            QA("'Can we book 30 minutes?' vs 'Want me to send it?' — which and why?", "The interest-based ask: saying yes costs nothing, so it starts more conversations."),
+            QA("You're relying only on LinkedIn content. What are Hormozi's core four lead getters?", "Warm outreach, cold outreach, content and paid ads."),
+            QA("A note introduces your services, attaches a deck and asks for a call. How many outbound sins?", "Three: talking about yourself first, attaching a deck, and asking for time to 'introduce services'."),
             QA("Your outbound note opens with three sentences about your experience. What happens?", "It gets deleted. Lead with a specific, true observation about them and a hypothesis — proof of you comes third, in one line."),
         ),
         example = """
@@ -494,9 +494,9 @@ Track replies by touch number. If almost all replies come from touch 1, your fol
             "Move non-replies to nurture and re-open on a new trigger.",
         ),
         listOf(
-            QA("The four-touch cadence?", "Day 0 note, day 3 value-add, day 7 new angle, day 14 polite close."),
-            QA("What makes a good follow-up?", "It adds value and stands alone."),
-            QA("What does 'no reply' usually mean?", "Not now — nurture and re-open on a new trigger."),
+            QA("You sent one note two weeks ago. What should the four-touch cadence have looked like?", "Day 0 note, day 3 value-add, day 7 new angle, day 14 polite close."),
+            QA("Your follow-up says 'just bumping this up'. What makes a good follow-up?", "It adds value and stands alone."),
+            QA("No reply after four touches. What does it usually mean and what do you do?", "Not now — move them to nurture and re-open on a new trigger."),
             QA("Almost all your replies come from touch 4, the close-out. What does that suggest?", "Your first note is weak (or timing is the issue). Rework touch 1's observation and hypothesis; the close-out is doing the work the opener should."),
         ),
         example = """
@@ -540,9 +540,9 @@ Close the loop: always tell the referrer what happened and thank them, whether i
             "Give partners a forwardable blurb and always close the loop.",
         ),
         listOf(
-            QA("Three deliberate referral sources?", "Clients, other fractionals, capital and advisors (VCs, PE operating partners)."),
-            QA("Why specific referral asks?", "Specific asks produce names; vague ones produce 'I'll keep you in mind'."),
-            QA("How to win VC/PE partners?", "Offer value first: workshops, office hours, teardowns for their founders."),
+            QA("All your work comes from your network. What three referral sources should you build deliberately?", "Clients, other fractionals, and capital and advisors (VCs, PE operating partners)."),
+            QA("A happy client says 'I'll keep you in mind'. Why, and what should you have asked?", "The ask was vague; specific asks ('who do you know running a [niche] company facing [problem]?') produce names."),
+            QA("You want a VC firm to refer portfolio companies. How do you start?", "Offer value first: workshops, office hours or teardowns for their founders."),
             QA("A happy client says, 'I'll keep you in mind if anyone needs help.' What went wrong and how do you fix it?", "The ask was vague. Ask specifically: 'Who else do you know running a [niche] company facing [problem]?' — and offer a forwardable blurb."),
         ),
         example = """

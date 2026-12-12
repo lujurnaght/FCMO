@@ -25,9 +25,9 @@ Record the exact words. "We were drowning in double bookings" is a homepage head
             "Collect customers' exact words for messaging.",
         ),
         listOf(
-            QA("The Mom Test's three rules?", "Talk about their life not your idea, ask about specific past events, talk less."),
-            QA("The four forces of progress (JTBD)?", "Push of the situation, pull of the new, anxiety of the new, habit of the present."),
-            QA("Who to interview?", "Recent wins, losses, and churned customers."),
+            QA("Your customer interview opens with, 'Would you use a feature that…?' Which Mom Test rule are you breaking, and what are the three rules?", "Asking about your idea. The rules: talk about their life, ask about specific past events, and talk less."),
+            QA("A switch interview reveals: a broken spreadsheet, a friend's recommendation, fear of migration, and 'we've always done it this way'. Name the four forces.", "Push of the situation, pull of the new, anxiety about the new, habit of the present."),
+            QA("You can only do eight interviews. Whom do you pick?", "Recent wins, recent losses and recently churned customers — not long-time fans."),
             QA("A customer says, 'I'd definitely pay more for better reporting.' How much weight do you give it?", "Almost none — it's an opinion about the future. Ask about the last time reporting cost them something and what they did about it."),
         ),
         example = """
@@ -78,9 +78,9 @@ Symptoms of broken positioning: each salesperson pitches differently, long cycle
             "Check whether the homepage could belong to a competitor.",
         ),
         listOf(
-            QA("Dunford's five components of positioning?", "Competitive alternatives, unique attributes, value, best-fit customers, market category."),
-            QA("Dunford's three positioning styles?", "Head to head, big fish small pond, create a new game."),
-            QA("Symptoms of broken positioning?", "Inconsistent pitches, long cycles, losing to 'do nothing', price pressure, generic homepage."),
+            QA("A client's positioning workshop starts with 'what makes us great?' What should it start with, and what are Dunford's five components?", "Competitive alternatives first. The five: alternatives, unique attributes, value, best-fit customers, market category."),
+            QA("A \$2M challenger in a market dominated by a giant asks how to position. Which of Dunford's three styles fits best?", "Usually big fish, small pond — own a subsegment — rather than head-to-head or creating a new game."),
+            QA("Four reps pitch four ways, deals drag, and they lose to 'do nothing'. Diagnosis?", "Broken positioning: inconsistent pitches, long cycles, losses to no decision, price pressure and a generic homepage are the symptoms."),
             QA("Your client's homepage headline would work equally well for its two main competitors. What does that tell you?", "Positioning is broken or unexpressed: the unique attributes and value aren't on the page. Go back to alternatives → attributes → value → best-fit customers."),
         ),
         example = """
@@ -129,9 +129,9 @@ Then operationalise: a scored target account list, qualifying questions on forms
             "Put the ICP into forms, scoring and messaging.",
         ),
         listOf(
-            QA("Three layers of an ICP?", "Firmographics, situation (triggers), pain."),
-            QA("How to derive an ICP from data?", "Compare what the top and bottom customers share on retention, expansion, speed, margin."),
-            QA("Why write an anti-ICP?", "It frees sales time and makes forecasts honest."),
+            QA("A client's ICP is 'mid-sized healthcare companies'. What two layers are missing?", "Situation (the trigger that makes them buy now) and pain — firmographics alone don't make an ICP."),
+            QA("With 300 customers in the CRM, how do you find the real ICP?", "Compare what the top and bottom customers share on retention, expansion, sales speed and margin."),
+            QA("Sales resists writing an anti-ICP. What's the business case?", "It frees sales time from deals that rarely close or quickly churn, and makes forecasts honest."),
             QA("Sales pushes back: 'If we stop selling to small clinics, we'll miss our number this quarter.' How do you handle the anti-ICP?", "Phase it: route small clinics to self-serve or a lighter motion now, show the win-rate and churn data, and agree a quarter-by-quarter shift — don't switch off revenue overnight."),
         ),
         example = """
@@ -179,9 +179,9 @@ Every channel should then use the same hierarchy. Consistency is what turns mess
             "Test messages cheaply before scaling them.",
         ),
         listOf(
-            QA("The messaging hierarchy?", "Value proposition, three pillars, proof, objection handling."),
-            QA("Moore's positioning statement?", "For [target] who [need], [product] is a [category] that [benefit]. Unlike [alternative], we [differentiator]."),
-            QA("Quick test of a message?", "Show it to five customers and ask them to say what the company does."),
+            QA("The homepage lists twelve features. What structure should the messaging have instead?", "A value proposition, three supporting pillars, proof for each, and objection handling."),
+            QA("Write the skeleton you'd use to force a crisp positioning statement for a new client.", "Moore's: For [target] who [need], [product] is a [category] that [benefit]. Unlike [alternative], we [differentiator]."),
+            QA("You've rewritten the homepage. What's the cheapest test before launch?", "Show it to five customers and ask them to say what the company does — if answers vary, the message isn't landing."),
             QA("Five customers read the new homepage and describe the company five different ways. What next?", "The message isn't landing: simplify to one value proposition in customer language, put proof right under it, and test again before scaling."),
         ),
         example = """
@@ -227,9 +227,9 @@ Change pricing carefully: grandfather existing customers or give long notice, te
             "Test pricing on new customers first; grandfather existing ones.",
         ),
         listOf(
-            QA("What's a value metric?", "The pricing unit that grows with customer value, so revenue expands as they succeed."),
-            QA("Good-better-best design rule?", "Each tier serves a distinct segment; the middle is the obvious choice."),
-            QA("Van Westendorp asks about?", "Prices that feel too expensive, too cheap, expensive but acceptable, and a bargain."),
+            QA("A SaaS client charges a flat fee while customers grow from 5 to 50 users. What's missing in the pricing?", "A value metric — a pricing unit that grows with the customer's value, so revenue expands as they succeed."),
+            QA("Most customers pick the cheapest of three tiers. What design rule is probably broken?", "Each tier should serve a distinct segment and the middle should be the obvious choice — the tiers probably differ by features nobody values."),
+            QA("You need a quick read on willingness to pay. What four questions does Van Westendorp ask?", "At what price it's too expensive, too cheap to trust, expensive but acceptable, and a bargain."),
             QA("A client wants to cut prices 20% to win more deals. What do you check first?", "Win/loss reasons and discounting: are deals lost on price, or on value and fit? Cutting list price rarely fixes a value or targeting problem and drops straight off margin."),
         ),
         example = """
@@ -272,9 +272,9 @@ And never trash competitors publicly. It lowers trust. Be precise and fair; let 
             "Reframe comparisons around your segment's needs.",
         ),
         listOf(
-            QA("Three layers of the competitive landscape?", "Direct competitors, indirect alternatives, the status quo."),
-            QA("What's in a good battlecard?", "When we win/lose, their claims and our answers, landmines, proof."),
-            QA("The most valuable competitive intelligence?", "Win/loss interviews with recent buyers."),
+            QA("A client's competitive slide lists only three rival vendors. What two layers are missing?", "Indirect alternatives and the status quo (doing nothing / spreadsheets) — often the biggest competitor."),
+            QA("Sales asks for a battlecard against the main rival. What goes in it?", "When we win and lose, their claims with our answers, landmine questions, and proof."),
+            QA("You have budget for one competitive research method. Which gives the most value?", "Win/loss interviews with recent buyers."),
             QA("Win/loss shows 60% of lost deals go to 'no decision'. Where should competitive effort go?", "Into the status quo: sharper cost-of-inaction, a smaller first step, and risk reversal (JOLT) — not more battlecards against named competitors."),
         ),
         example = """
@@ -325,9 +325,9 @@ CEOs and boards trust a plan they can read in two minutes and argue with. They d
             "Keep the strategy to one page.",
         ),
         listOf(
-            QA("Rumelt's kernel of strategy?", "Diagnosis, guiding policy, coherent actions."),
-            QA("Four marks of bad strategy (Rumelt)?", "Fluff, not facing the challenge, goals mistaken for strategy, bad objectives."),
-            QA("The test of a real strategy?", "It says what you will not do."),
+            QA("A plan says 'grow 40%' and lists twelve initiatives. Using Rumelt's kernel, what's missing?", "A diagnosis of the real challenge and a guiding policy; then a few coherent actions instead of twelve."),
+            QA("A strategy deck is full of buzzwords and ambitious targets but never names the obstacle. Which marks of bad strategy is it showing?", "Fluff, failure to face the challenge, goals mistaken for strategy, and bad objectives."),
+            QA("How do you know a one-page strategy is real?", "It says clearly what the company will not do."),
             QA("The CEO's 'strategy' is: grow 50%, launch in two markets, and improve the brand. What's missing?", "A diagnosis and a guiding policy — that's a list of goals. Rumelt's test: what's the challenge, what's the approach, and what will we stop?"),
         ),
         example = """

@@ -22,9 +22,9 @@ Your job is often to stop the company doing too many things badly.
             "Test three, scale one, keep one experiment running.",
         ),
         listOf(
-            QA("Balfour's four fits?", "Product–market, product–channel, channel–model, model–market."),
-            QA("What decides viable channels most?", "Deal size and how the buyer buys."),
-            QA("The Bullseye method?", "Brainstorm all channels, test the top three cheaply, focus on the winner."),
+            QA("A \$4,000-a-year product with a field sales team is losing money on every deal. Which of Balfour's four fits is broken?", "Channel–model fit (the channel's cost doesn't fit the price). The four: product–market, product–channel, channel–model, model–market."),
+            QA("Two companies in the same industry: one sells \$500/year, one \$150k/year. Why can't they use the same channels?", "Deal size and how the buyer buys decide which channels are viable — the first needs self-serve and low-cost channels, the second can afford sales and ABM."),
+            QA("The CEO wants to try eight channels at once. What does the Bullseye method suggest?", "Brainstorm all channels, test the top three cheaply, then focus on the one that works."),
             QA("A \$3,000-a-year product wants to add field sales and trade-show booths. Your view?", "Channel–model mismatch: the deal size can't pay for field sales. Look at self-serve, search, partners and marketplaces instead."),
         ),
         example = """
@@ -67,9 +67,9 @@ The common mistake is cutting creation because "it doesn't show in attribution" 
             "Never cut creation only because last-click can't see it.",
         ),
         listOf(
-            QA("The 95:5 rule?", "Only ~5% of B2B buyers are in-market at a time; 95% are future buyers."),
-            QA("How to measure demand creation?", "Self-reported attribution, branded search, direct traffic, share of voice, prospect mentions."),
-            QA("Risk of only capturing?", "Growth flattens once available intent is harvested and capture costs rise."),
+            QA("Only a handful of target accounts are buying this quarter. What does the 95:5 rule say about the rest?", "About 95% are future buyers — reach them now so you're on the shortlist when they enter the market."),
+            QA("The CFO says demand creation 'can't be measured'. What signals do you show?", "Self-reported attribution, branded search, direct traffic, share of voice and prospects mentioning your content."),
+            QA("A company spends everything on search and retargeting. What happens over 12–18 months?", "Growth flattens once available intent is harvested, and capture costs rise."),
             QA("The CFO wants to cut all spend that doesn't show in last-click attribution. What happens six months later?", "Capture costs rise and volume flattens as fewer future buyers know the brand — the demand creation that fed search is gone."),
         ),
         example = """
@@ -113,10 +113,10 @@ Scale gradually; most platforms punish sudden big jumps in budget. And keep paid
             "Track paid to CRM pipeline, not platform conversions.",
         ),
         listOf(
-            QA("Where does your maximum CAC come from?", "Gross margin and payback targets."),
-            QA("Why is creative 'the targeting' now?", "Algorithms find audiences; distinct creative angles tell them whom to find."),
-            QA("Why can a ROAS of 3 lose money?", "Thin margins or mostly existing customers re-acquired."),
-            QA("Max CAC is $6,000; 5% of demos become customers. An angle costs $350 per demo. Keep it?", "No: $350 ÷ 0.05 = $7,000 implied CAC, above the $6,000 limit. Max cost per demo is $6,000 × 0.05 = $300."),
+            QA("ARPA \$630, 80% margin, target 12-month payback. What's the maximum CAC?", "\$630 × 0.8 × 12 = \$6,048."),
+            QA("Your targeting options shrink on every ad platform. What drives who sees your ads now?", "The creative: algorithms find audiences, and distinct creative angles tell them whom to find."),
+            QA("Meta reports ROAS of 3.0 on a 30%-margin product. Making money?", "Probably not: with thin margins, and many sales from existing customers re-acquired, a ROAS of 3 can lose money."),
+            QA("Max CAC is \$6,000; 5% of demos become customers. An angle costs \$350 per demo. Keep it?", "No: \$350 ÷ 0.05 = \$7,000 implied CAC, above the \$6,000 limit. Max cost per demo is \$6,000 × 0.05 = \$300."),
             QA("Platform-reported ROAS is 4.0; a geo holdout shows almost no drop in revenue when ads pause. What's going on?", "The platform is claiming sales that would have happened anyway — mostly existing customers or brand searchers. Incrementality, not attribution, is the truth."),
         ),
         example = """
@@ -167,9 +167,9 @@ Measure what matters: conversions and pipeline from organic, rankings for high-i
             "Measure organic pipeline and AI citations, not traffic.",
         ),
         listOf(
-            QA("Content priority order?", "Comparison/alternatives → use-case/problem → pricing/integration → broad education."),
-            QA("Why bottom-funnel first?", "Small volumes, high conversion, fastest payback."),
-            QA("Right content metrics?", "Organic pipeline, rankings on high-intent terms, AI citations."),
+            QA("A client's blog has 80 'ultimate guides' and no comparison pages. What order should content follow?", "Comparison/alternatives → use-case/problem → pricing/integration → broad education."),
+            QA("A CEO prefers big-volume keywords. Why start with bottom-funnel topics?", "Small volumes but high conversion and the fastest payback."),
+            QA("The SEO agency reports 'traffic up 40%'. What should it report instead?", "Organic pipeline, rankings on high-intent terms, and AI citations."),
             QA("Organic traffic is down 25% year on year, but demos from organic are up. Problem?", "Probably not: AI answers and summaries absorb low-intent clicks while high-intent pages still convert. Report pipeline from organic, not traffic."),
         ),
         example = """
@@ -215,9 +215,9 @@ Protect deliverability and reputation: authenticated domains, sensible daily vol
             "Measure target accounts, not leads.",
         ),
         listOf(
-            QA("Three ABM tiers?", "One-to-one, one-to-few, one-to-many."),
-            QA("What AI changes in outbound?", "Personalisation is cheap, so relevance is the only edge."),
-            QA("How to measure ABM?", "Account coverage, engagement, meetings, pipeline and win rate on target accounts."),
+            QA("You have 5 dream accounts, 40 similar mid-market accounts and 500 smaller ones. Which ABM tier for each?", "One-to-one, one-to-few, one-to-many."),
+            QA("Every competitor now sends AI-personalised emails. What's your edge?", "Relevance — a true observation and a real hypothesis for this account — because personalisation is cheap now."),
+            QA("The CEO asks if ABM is working after one quarter. What do you show?", "Coverage of target accounts and buying committees, engagement, meetings, pipeline and win rate on target accounts."),
             QA("An SDR team sends 2,000 AI-personalised emails a week with a 0.3% reply rate. Fix?", "Shrink the list to the ICP with real triggers, raise relevance (a true observation and hypothesis), and protect deliverability — volume without relevance is now worthless."),
         ),
         example = """
@@ -259,9 +259,9 @@ All three create relationships that attribution struggles to see. Track sourced 
             "Prefer curated dinners and meeting plans over booths.",
         ),
         listOf(
-            QA("Three partner types?", "Referral, integration, reseller."),
-            QA("What makes a partnership work?", "Clear value for the partner, simple enablement, one owner on each side."),
-            QA("Better than a trade-show booth for high-value deals?", "Small curated dinners or roundtables for target buyers."),
+            QA("A practice-management vendor, an agency and a distributor all want to partner. Which partner type is each?", "Integration, referral and reseller."),
+            QA("A partnership signed six months ago has produced nothing. What three things are usually missing?", "Clear value for the partner, simple enablement, and one owner on each side."),
+            QA("You have \$30k for events targeting \$100k+ deals. Booth or something else?", "Small curated dinners or roundtables for target buyers usually beat a booth."),
             QA("A partnership was signed six months ago and has produced nothing. What's usually missing?", "Clear value for the partner, simple enablement, and one owner on each side with targets — signatures without operating cadence produce nothing."),
         ),
         example = """
@@ -304,9 +304,9 @@ This changes fast. Treat specifics as hypotheses to test, not rules — and keep
             "Add 'how did you hear about us?' to every form.",
         ),
         listOf(
-            QA("What drives visibility in AI answers?", "Answer-shaped pages, third-party mentions, consistent facts, citable original data."),
-            QA("How to measure AI-search visibility?", "Track mentions in AI answers to category questions, plus self-reported attribution."),
-            QA("What happens to traffic?", "Some falls, but visitors who arrive are better informed — report pipeline, not traffic."),
+            QA("An AI assistant describes your client inaccurately. What drives visibility and accuracy in AI answers?", "Answer-shaped pages, third-party mentions, consistent facts everywhere, and citable original data."),
+            QA("The CEO asks if you're showing up in AI search. How do you measure it?", "Track mentions in AI answers to a fixed set of category questions, plus self-reported attribution."),
+            QA("Organic traffic fell 20% after AI summaries rolled out. Panic?", "Not yet — visitors who arrive are better informed; report organic pipeline, not traffic."),
             QA("Three AI assistants describe your client as 'a general scheduling tool'. What's the fix?", "Consistent descriptions of category, audience and differentiators across your site, partners, reviews and profiles; answer-shaped pages; and citable original data — then re-check monthly."),
         ),
         example = """
@@ -353,9 +353,9 @@ Beware vanity wins: a higher click-through rate that brings worse leads is a los
             "Log every result, including failures.",
         ),
         listOf(
-            QA("Hypothesis format?", "If we [change], then [metric] will [move], because [reason]."),
-            QA("What's ICE?", "Impact, confidence, ease — a prioritisation score."),
-            QA("Low B2B volume means?", "Test bigger changes, and fewer at once."),
+            QA("A teammate says 'let's try a new headline'. Rewrite it as a proper hypothesis.", "If we [change the headline to X], then [demo conversion] will [rise by Y], because [buyers care about Z]."),
+            QA("You have twelve test ideas and capacity for three. How do you choose?", "Score them with ICE — impact, confidence, ease — and run the top three."),
+            QA("A B2B site gets 40 demo requests a month. How should that change your testing?", "Test bigger changes and fewer at once — small tweaks will never reach significance."),
             QA("A landing-page test shows +40% conversion after three days and 60 conversions. Ship it?", "Not yet: the sample is too small and the window too short — novelty and noise. Run to the pre-set size or duration, and check lead quality downstream."),
         ),
         example = """

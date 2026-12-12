@@ -24,8 +24,8 @@ Audit your own offer: list everything you do, mark what AI could do well tomorro
             "Position AI as leverage, not as a discount.",
         ),
         listOf(
-            QA("Six things AI doesn't own in a CMO's job?", "Accountability, judgment under ambiguity, taste, trust, organisational influence, access."),
-            QA("Where does a CMO's value move?", "From producing to deciding, directing and being accountable."),
+            QA("A prospect asks what you do that AI can't. Name the six things AI doesn't own.", "Accountability, judgment under ambiguity, taste, trust, organisational influence and access."),
+            QA("As AI takes over production, where does a CMO's value move?", "From producing to deciding, directing and being accountable."),
             QA("A prospect says, 'Why pay a fractional CMO when AI can write our plan?' Your answer?", "AI can draft a plan; it can't own the number, make trade-offs with real stakes, earn the CEO's trust, or get the team to change how they work. You deliver a team's output with accountable judgment."),
         ),
         example = """
@@ -73,9 +73,9 @@ Measure the gain: hours saved and quality maintained. That's what lets you serve
             "Agree with each client what data can go into which tools.",
         ),
         listOf(
-            QA("Your role in an agent stack?", "Own the inputs (strategy, voice, data, brief) and review the outputs."),
-            QA("Why document workflows?", "Repeatable, teachable to the client, and part of your moat."),
-            QA("Confidentiality rule?", "Agree with each client what data can go into which tools."),
+            QA("Your agents produce off-brand, generic output. What's your role in fixing it?", "Own the inputs — strategy, voice, data, briefs — and review the outputs."),
+            QA("Why write down each agent workflow?", "It makes it repeatable, teachable to the client, and part of your moat."),
+            QA("A client's sales data would make your agents better. What must you agree first?", "What data can go into which tools — agreed with each client."),
             QA("An agent drafts a competitor brief with a confident claim about the competitor's pricing. What do you do before using it?", "Verify against a primary source. Agents invent plausible facts; one wrong claim in front of a CEO costs more credibility than the time saved."),
         ),
         example = """
@@ -121,8 +121,8 @@ Your approach: pick two or three use cases tied to the plan's bets, set quality 
             "Address how buyers use AI to choose, not just how the team uses it.",
         ),
         listOf(
-            QA("Where AI creates marketing value now?", "Research, content ops, personalisation, analysis, controlled assistants."),
-            QA("Four AI risks in marketing?", "Generic content, published errors, data/privacy issues, over-automation."),
+            QA("A client asks where to start with AI in marketing. Where is the value now?", "Research, content operations, personalisation, analysis, and controlled assistants."),
+            QA("The client wants to automate all content with AI. Which four risks do you raise?", "Generic content, published errors, data and privacy issues, and over-automation."),
             QA("A client wants to publish 200 AI-written blog posts next month. Your advice?", "Don't: generic, unedited content erodes the brand and rarely ranks or gets cited. Pick a few high-intent topics, add original data and expertise, and set review rules."),
         ),
         example = """
@@ -164,8 +164,8 @@ Review your moat every quarter: what did each client add? If the answer is "only
             "Review what each client added to your moat every quarter.",
         ),
         listOf(
-            QA("Five sources of a fractional's moat?", "Named method, proprietary data, proof, relationships, reputation."),
-            QA("Why benchmarks matter?", "After many clients you know what 'normal' looks like better than anyone."),
+            QA("After two years, why would a client choose you over a cheaper fractional? Name five sources of a moat.", "A named method, proprietary data, proof, relationships and reputation."),
+            QA("Why bother keeping anonymised benchmarks from clients?", "After many clients you know what 'normal' looks like better than anyone — that's a selling point."),
             QA("After a year, every client has added revenue but nothing else to your practice. What's the risk?", "You're renting time, not building a moat: no refined method, benchmarks, case studies, relationships or reputation compounding. Make each engagement add at least two."),
         ),
         example = """
@@ -206,9 +206,9 @@ Keep a judgment journal: the decision, your reasoning, your prediction and confi
             "Treat each spar and case like a real client hour.",
         ),
         listOf(
-            QA("How is taste trained?", "Exposure and critique: teardowns and a swipe file."),
-            QA("How is judgment trained?", "Predictions with confidence, scored later (decisions as bets)."),
-            QA("What separates decision quality from outcome?", "Luck — judge the decision by the information and reasoning at the time."),
+            QA("You want sharper creative taste. How is taste trained?", "Exposure and critique: teardowns and a swipe file."),
+            QA("How do you train judgment deliberately?", "Make predictions with confidence levels, score them later — decisions as bets."),
+            QA("A well-reasoned bet failed. Was it a bad decision?", "Not necessarily — luck separates decision quality from outcome; judge the decision by the information and reasoning at the time."),
             QA("You were 80% confident in a prediction that turned out wrong. Was it a bad decision?", "Not necessarily — judge the decision by the information and reasoning at the time. Check whether 80% calibrated well across many predictions, and what you'd change in the reasoning."),
         ),
         example = """

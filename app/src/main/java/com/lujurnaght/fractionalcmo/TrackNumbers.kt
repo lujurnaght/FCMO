@@ -22,10 +22,10 @@ Careful with LTV for young companies: churn data is thin, so LTV is a guess. Pay
             "Distrust LTV when churn data is young; prefer payback.",
         ),
         listOf(
-            QA("CAC payback formula?", "CAC ÷ (monthly revenue per customer × gross margin)."),
-            QA("LTV formula?", "Average revenue per account × gross margin ÷ churn rate."),
-            QA("Classic healthy LTV:CAC?", "About 3:1."),
-            QA("Why compute CAC per channel?", "Blended CAC hides channels that lose money."),
+            QA("CAC is \$7,500, ARPA \$630/month, gross margin 80%. What's payback?", "\$7,500 ÷ (\$630 × 0.8) = about 14.9 months."),
+            QA("ARPA \$630/month, 80% margin, 2% monthly churn. What's LTV?", "\$630 × 0.8 ÷ 0.02 = \$25,200."),
+            QA("LTV is \$25,200 and CAC \$7,500. Healthy by the classic rule?", "Yes — about 3.4:1, above the classic ~3:1."),
+            QA("Blended CAC looks fine, but one channel costs \$14,800 per customer. Why compute CAC per channel?", "Blended CAC hides channels that lose money; per-channel CAC shows where to cut and where to scale."),
             QA("Blended CAC is \$7,500 and payback 15 months — 'fine'. What's your next question?", "CAC and payback by channel and segment. Blended numbers can hide a channel with a 29-month payback behind a cheap referral channel."),
         ),
         example = """
@@ -73,9 +73,9 @@ Build it in a sheet with assumptions in one place so you can change a rate and s
             "Fix the worst conversion step before buying more volume.",
         ),
         listOf(
-            QA("Reverse-funnel order?", "Revenue → deals → opportunities → qualified leads → leads → traffic/touches."),
-            QA("How does the sales cycle change the plan?", "Leads must be created one cycle before the revenue is needed."),
-            QA("Where to invest first?", "In the biggest conversion bottleneck."),
+            QA("The CEO wants \$1M of new ARR. In what order do you build the reverse funnel?", "Revenue → deals → opportunities → qualified leads → leads → traffic or touches."),
+            QA("The sales cycle is 90 days and revenue is needed in Q3. When must the leads arrive?", "One cycle earlier — in Q2 — because leads become revenue a cycle later."),
+            QA("Lead→opp is 12%, opp→win 30%, visit→lead 2%. Where do you invest first?", "In the biggest bottleneck relative to benchmarks — here probably lead → opportunity — before buying more volume."),
             QA("The reverse funnel says you need 2,400 qualified leads; you get 1,400. The CEO says 'buy more leads'. Your answer?", "First check the weakest conversion step: raising one step (e.g. lead → opportunity from 30% to 40%) can close much of the gap more cheaply than buying volume."),
         ),
         example = """
@@ -125,9 +125,9 @@ Look at churn reasons by segment. You'll often find that churned customers match
             "Treat onboarding and expansion as marketing work.",
         ),
         listOf(
-            QA("What is NRR?", "Revenue now from last year's customers ÷ their revenue last year; above 100% means expansion beats churn."),
-            QA("What do flattening retention curves mean?", "A loyal core of customers — good fit."),
-            QA("Where does most churn start?", "At acquisition: wrong customers sold the wrong promise."),
+            QA("Last year's customers paid \$2M; the same customers pay \$2.3M now. What's NRR and what does it mean?", "115%: expansion outweighs churn and contraction."),
+            QA("A cohort's retention curve drops for six months, then flattens at 70%. Good or bad sign?", "Good: a loyal core of well-fit customers; the early drop is usually poor-fit acquisition."),
+            QA("Churn is high in the first 90 days. Where should you look first?", "At acquisition: wrong customers sold the wrong promise — not at retention campaigns."),
             QA("NRR is 115% but logo churn is 30% a year. Healthy?", "Not necessarily: a few big customers expanding can mask many small ones leaving. Look at logo churn and NRR by segment before celebrating."),
         ),
         example = """
@@ -169,9 +169,9 @@ Forecasts are always wrong; good ones are explained. Write the assumptions next 
             "Write assumptions next to every forecast and explain variances.",
         ),
         listOf(
-            QA("Sales velocity formula?", "(Opportunities × win rate × deal size) ÷ cycle length."),
-            QA("Pipeline coverage needed at a 25% win rate?", "About 4× the target."),
-            QA("What makes a forecast trustworthy?", "Stated assumptions, monthly updates, explained variances."),
+            QA("60 opportunities, 22% win rate, \$7,560 deals, 45-day cycle. What's the sales velocity?", "(60 × 0.22 × \$7,560) ÷ 45 ≈ \$2,218 per day."),
+            QA("Win rate is 25% and next quarter's target is \$500k. How much pipeline do you need?", "About 4× — roughly \$2M."),
+            QA("The board stopped trusting marketing's forecasts. What makes a forecast trustworthy?", "Stated assumptions, monthly updates, and variances explained — not just a number."),
             QA("Pipeline coverage for next quarter is 2.1× at a 25% win rate, eight weeks out. What do you say and do?", "Raise it now: coverage implies roughly half the target. Present the gap, the realistic recovery (which deals, which sources), and reset expectations if needed — before the quarter, not after."),
         ),
         example = """
@@ -216,9 +216,9 @@ A CMO fluent in these numbers is treated as an executive. One who reports only l
             "Explain lagging metrics before the board asks.",
         ),
         listOf(
-            QA("Magic number?", "Net new ARR in a quarter ÷ prior quarter's S&M spend; ~0.75+ is efficient."),
-            QA("Burn multiple?", "Net burn ÷ net new ARR; under 1 excellent, above 2 worrying."),
-            QA("Rule of 40?", "Growth rate + profit margin ≥ 40%."),
+            QA("Net new ARR last quarter \$190k on prior-quarter S&M of \$240k. Magic number, and is it efficient?", "0.79 — above ~0.75, efficient."),
+            QA("Net burn \$300k, net new ARR \$190k. Burn multiple, and verdict?", "1.58 — acceptable but heading toward worrying (under 1 excellent, above 2 worrying)."),
+            QA("Growth 25%, profit margin 10%. Does the company pass the Rule of 40?", "No — 35%."),
             QA("Magic number is 0.4 and the board is alarmed. What context do you bring?", "Which spend is new (channels that haven't matured yet), seasonality, and the sales cycle lag — then the plan to raise it. A low magic number with a clear explanation is survivable; an unexplained one isn't."),
         ),
         example = """
@@ -265,9 +265,9 @@ Prepare the CEO before the meeting. A board meeting should never be the first ti
             "Brief the CEO before every board meeting.",
         ),
         listOf(
-            QA("The 70/20/10 budget?", "70% proven channels, 20% promising, 10% experiments."),
-            QA("What boards want from marketing?", "Pipeline and revenue by source vs plan, efficiency trend, what changed, next bets."),
-            QA("Rule before board meetings?", "The CEO hears your numbers first."),
+            QA("You're splitting a \$600k budget. How does 70/20/10 allocate it?", "\$420k to proven channels, \$120k to promising ones, \$60k to experiments."),
+            QA("What does the board want on marketing's one slide?", "Pipeline and revenue by source vs plan, efficiency trend, what changed, and the next bets."),
+            QA("You've found a 30% pipeline miss two days before the board meeting. Who hears first?", "The CEO — never surprise the CEO in front of the board."),
             QA("A founder asks, 'What percentage of revenue should we spend on marketing?' What's your answer?", "There's no right percentage: build bottom-up from the pipeline the plan needs and the cost per opportunity by channel, then sanity-check against benchmarks for the stage and growth target."),
         ),
         example = """
@@ -314,9 +314,9 @@ Ask for the P&L in the diagnostic. Founders sometimes hesitate; explain that you
             "For DTC, check first-order contribution and repeat rate.",
         ),
         listOf(
-            QA("Why does gross margin matter to a CMO?", "It sets how much you can afford to pay for a customer."),
-            QA("What's contribution margin?", "Revenue minus all variable costs, including marketing per order."),
-            QA("Plan vs runway rule?", "A plan's payback must fit inside the company's runway."),
+            QA("Two products: 80% and 40% gross margin. Why does the CMO care?", "Gross margin sets how much you can afford to pay for a customer — the low-margin product supports far less CAC."),
+            QA("A DTC order of \$96 at 58% margin, with \$62 ad cost. What's its contribution after marketing?", "\$96 × 0.58 − \$62 = −\$6.32 — the first order loses money."),
+            QA("Your plan pays back in 18 months; runway is 12 months. What do you do?", "Change the plan: a plan's payback must fit inside the runway (unless new funding is certain)."),
             QA("A founder refuses to share the P&L during the diagnostic. What do you do?", "Explain you can't recommend spend without margin and runway; offer a confidentiality agreement or ranges. If they still refuse, it's a signal about trust and fit — consider walking away."),
         ),
         example = """

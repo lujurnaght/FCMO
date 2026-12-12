@@ -24,9 +24,9 @@ Avoid the classic structures that fail: a big agency with nobody in-house to bri
             "Never be the one executing day to day.",
         ),
         listOf(
-            QA("The four-way split of marketing work?", "Strategy (you), owners, specialists, agents."),
-            QA("Hire or outsource?", "Hire for judgment, outsource execution."),
-            QA("Three failing structures?", "Agency with nobody in-house to judge it, specialists without an owner of the number, the fractional doing execution."),
+            QA("Map the work: positioning decisions, running paid search, writing 40 ad variants, and owning pipeline. Who does what in the four-way split?", "Strategy (you) decides positioning; owners own pipeline; specialists run paid search; agents produce variants."),
+            QA("The client asks whether to hire a content writer or an agency. Rule of thumb?", "Hire for judgment, outsource execution."),
+            QA("A client has an agency, two specialists and you doing their execution. Which failing structures are present?", "Agency with nobody in-house to judge it, specialists without an owner of the number, and the fractional doing execution."),
             QA("A client has a full-service agency, no in-house marketer, and nobody who can judge the agency's work. First structural fix?", "Put an owner in-house (even one strong generalist) to brief and judge the agency — an agency with nobody to direct it is the classic failing structure."),
         ),
         example = """
@@ -67,9 +67,9 @@ As a fractional, your best long-term value can be hiring and developing the pers
             "Hire a generalist first; specialists for proven channels.",
         ),
         listOf(
-            QA("What's in a hiring scorecard?", "Mission, 3–5 measurable outcomes, competencies."),
-            QA("Why do first marketing hires fail?", "Nobody decided what they should own."),
-            QA("Best assessment method?", "A real work project based on the company's situation."),
+            QA("The job description for a first marketing hire is a list of tasks. What should the scorecard have instead?", "A mission, three to five measurable outcomes, and the competencies that predict them."),
+            QA("The last two marketing hires left within a year. Most likely cause?", "Nobody decided what they should own."),
+            QA("Three good candidates, great interviews. How do you choose?", "A real work project based on the company's situation."),
             QA("A founder wants to hire a 'Head of Marketing' at a junior salary. What do you advise?", "Be honest about the level: hire a strong generalist with an accurate title and a growth path, or budget for real seniority. A junior with a senior title creates problems for both."),
         ),
         example = """
@@ -116,9 +116,9 @@ If performance doesn't improve after a clear, fair plan, change agency. Keep the
             "Keep ad accounts and data in the client's name.",
         ),
         listOf(
-            QA("Parts of a good agency brief?", "Objective, audience, message, constraints, deliverables, success metric, deadline, approver."),
-            QA("First step when an agency misses targets?", "Separate truth from excuse and fix your own side first."),
-            QA("Why keep accounts in the client's name?", "So switching agencies is easy and data is never lost."),
+            QA("The agency says the brief was unclear. What should a good brief contain?", "Objective, audience, message, constraints, deliverables, success metric, deadline and approver."),
+            QA("The agency missed targets two months running. First step?", "Separate truth from excuse and fix your own side first (brief, approvals, landing pages)."),
+            QA("The agency owns the ad accounts. Why does it matter?", "Keep accounts in the client's name so switching agencies is easy and data is never lost."),
             QA("The agency's monthly report is 30 pages of impressions and CTR. What do you ask for?", "One page: qualified pipeline and cost per opportunity by campaign, against the targets in the brief — activity metrics only as diagnostics."),
         ),
         example = """
@@ -164,9 +164,9 @@ Be humble in reporting: show ranges and say what you don't know. Credibility com
             "Agree definitions with sales in writing.",
         ),
         listOf(
-            QA("The measurement stack?", "CRM source, self-reported attribution, simple multi-touch, incrementality tests, (MMM at scale)."),
-            QA("How to prove a channel's incremental impact?", "A holdout or on/off test against a control."),
-            QA("Leading vs lagging?", "Leading (meetings, pipeline) steer; lagging (revenue) judge."),
+            QA("The CEO asks how you'll measure marketing honestly. Name the layers of the measurement stack.", "CRM source, self-reported attribution, simple multi-touch, incrementality tests — and MMM only at scale."),
+            QA("The agency claims LinkedIn drives 40% of pipeline. How do you prove its real impact?", "A holdout or on/off test against a control."),
+            QA("Revenue is lagging but meetings are up 30%. How do leading and lagging indicators guide you?", "Leading indicators (meetings, pipeline) steer; lagging (revenue) judge — stay the course if leading indicators hold and the cycle explains the lag."),
             QA("Self-reported attribution says 30% of deals came from podcasts; the CRM says 2%. Which is right?", "Neither alone: they measure different things. Self-reported catches demand creation that tracking misses; tracking catches the capture touch. Use both, and test incrementally where spend is large."),
         ),
         example = """
@@ -211,9 +211,9 @@ Build it where the data lives (the CRM or a simple BI tool), automate the refres
             "Review it weekly; write the conclusions yourself.",
         ),
         listOf(
-            QA("Test of a useful dashboard?", "It changes decisions."),
-            QA("Each number on the dashboard shows?", "Actual, target, trend and an owner."),
-            QA("The five areas of the ten numbers?", "Demand, conversion, economics, velocity, retention."),
+            QA("The dashboard looks beautiful and nobody acts on it. What's the test of a useful dashboard?", "It changes decisions."),
+            QA("A dashboard shows 'MQLs: 412'. What's missing next to it?", "Target, trend and an owner."),
+            QA("You can show ten numbers. Which five areas should they cover?", "Demand, conversion, economics, velocity and retention."),
             QA("The CEO's dashboard has 42 metrics and no one changes anything because of it. What do you do?", "Cut to ten numbers in funnel order, each with actual, target, trend and owner — and review them weekly with decisions recorded."),
         ),
         example = """
@@ -256,9 +256,9 @@ Good cadence turns a part-time leader into a full-time influence. Without it, yo
             "Send a short written update on days you're not there.",
         ),
         listOf(
-            QA("Weekly / monthly / quarterly rhythm?", "Dashboard and blockers / results vs plan and reallocation / strategy, bets, budget, board story."),
-            QA("Why a decision log?", "It stops re-arguing old decisions and makes reasoning visible."),
-            QA("Why does cadence matter so much for a fractional?", "It keeps execution moving on the days you're absent."),
+            QA("Every meeting covers everything. How do you split the weekly, monthly and quarterly rhythm?", "Weekly: dashboard and blockers. Monthly: results vs plan and reallocation. Quarterly: strategy, bets, budget and the board story."),
+            QA("The team re-argues the same channel decision every month. Fix?", "A decision log: what, why, who, and when to revisit."),
+            QA("You're in the client two days a week. Why does cadence matter even more for you?", "It keeps execution moving on the days you're absent."),
             QA("Decisions keep getting re-argued every month. What's missing?", "A decision log: what was decided, why, by whom, and when to revisit — read back at the end of each meeting."),
         ),
         example = """
@@ -301,9 +301,9 @@ Sit in on sales calls regularly. It's the fastest way to learn what customers ac
             "Listen to sales calls every week.",
         ),
         listOf(
-            QA("What goes in a marketing–sales SLA?", "Marketing's qualified-lead volume; sales' follow-up speed and attempts."),
-            QA("Often the cheapest growth win?", "Speed to lead."),
-            QA("Best way to learn what customers say?", "Sit in on sales calls."),
+            QA("Marketing and sales blame each other for missed pipeline. What does an SLA commit each side to?", "Marketing to a volume of qualified leads; sales to follow-up speed and a number of attempts."),
+            QA("Leads wait two days for a response. What's often the cheapest growth win?", "Speed to lead."),
+            QA("You want to know how buyers describe their problem. Fastest way?", "Sit in on sales calls."),
             QA("Marketing and sales disagree on lead quality every week. What do you put in place first?", "Written stage definitions and an SLA on both sides, plus a disqualification-reason field reviewed weekly — most fights are definition fights."),
         ),
         example = """

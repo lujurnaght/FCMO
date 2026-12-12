@@ -24,9 +24,9 @@ Disqualifying isn't rude. "Honestly, I don't think I'm the right fit yet — at 
             "Disqualify generously — with advice — when it's not a fit.",
         ),
         listOf(
-            QA("Khalsa's principle on answers?", "'No' is a fine answer; 'maybe' is the expensive one."),
-            QA("Four things to qualify?", "Pain, fit, power, means."),
-            QA("Three red flags in a prospect?", "Strategy + execution for a junior's price, churn of several marketers, no access to data or customers."),
+            QA("A prospect has been 'very interested' for three months but never commits. What does Khalsa say about this?", "'No' is a fine answer; 'maybe' is the expensive one — push for a clear decision or close the file."),
+            QA("Ten minutes into a call, how do you know if this is a real opportunity? Name the four things to qualify.", "Pain, fit, power and means."),
+            QA("The prospect wants strategy plus execution for a junior's salary, has churned three marketers, and won't share data. What do you do?", "Three red flags — disqualify politely, or reframe the engagement before going further."),
             QA("A founder can't say what success would look like but 'definitely wants marketing'. Qualify or disqualify?", "Red flag: no clear pain or outcome. Ask what happens if nothing changes in six months; if there's still no answer, disqualify kindly with advice."),
         ),
         example = """
@@ -72,9 +72,9 @@ Avoid: presenting a deck, listing services, giving away your full diagnosis on t
             "End with a dated next step.",
         ),
         listOf(
-            QA("Parts of an upfront contract?", "Time, purpose, agenda, and the possible outcomes (including no)."),
-            QA("Why give permission to say no?", "It lowers their guard and makes a real yes more likely."),
-            QA("What not to give away on a first call?", "The full diagnosis and plan — show you see the problem, save the solution for paid work."),
+            QA("The call starts with small talk and no agenda. What upfront contract should you set?", "Time, purpose, agenda and the possible outcomes — including no."),
+            QA("Why tell a prospect at the start that 'no' is a fine outcome?", "It lowers their guard and makes a real yes more likely."),
+            QA("The founder asks you to lay out your full plan on the first call. What do you hold back?", "The full diagnosis and plan — show you see the problem, save the solution for paid work."),
             QA("The founder opens with, 'So, tell me about yourself.' What do you do?", "Answer in one sentence, then set the frame: propose the upfront contract (time, purpose, agenda, outcomes including no) and start with questions about their situation."),
         ),
         example = """
@@ -123,10 +123,10 @@ Write the recap the same day in their words. A recap that says exactly what they
             "Map who decides and by when, then recap in their words.",
         ),
         listOf(
-            QA("SPIN stands for?", "Situation, Problem, Implication, Need-payoff."),
-            QA("The key fractional discovery question?", "\"What happens if this isn't fixed in six months?\""),
-            QA("Voss's three tools for guarded founders?", "Labels, calibrated how/what questions, mirrors."),
-            QA("What must the recap use?", "Their exact words."),
+            QA("You've asked about their team and tools for 20 minutes. Which SPIN questions are missing?", "Problem, Implication and Need-payoff — you've stayed in Situation."),
+            QA("The founder describes the pain but sounds unhurried. What's the one question that tests urgency?", "\"What happens if this isn't fixed in six months?\""),
+            QA("A guarded founder gives one-line answers. Which Voss tools open them up?", "Labels ('It sounds like…'), calibrated how/what questions, and mirrors."),
+            QA("You summarise the call in your own polished words. What should the recap use instead?", "Their exact words."),
             QA("After 25 minutes of discovery you know the pain but not who decides or the timeline. What do you ask now?", "'Besides you, who'll weigh in, and what would they need to see?' and 'When would you want someone starting?' — the money and the decision map matter as much as the pain."),
         ),
         example = """
@@ -177,9 +177,9 @@ If they push for answers: "I could guess, but you'd be paying for my guess. The 
             "Turn 'tell me what to do' into the case for the diagnostic.",
         ),
         listOf(
-            QA("What's a commercial insight?", "A reframe that changes how the buyer sees their own problem."),
-            QA("Enns's name for giving the prescription away?", "Free consulting."),
-            QA("How to answer 'just tell me what to do'?", "I could guess, but you'd pay for a guess — the diagnostic replaces guessing."),
+            QA("The founder thinks their problem is 'not enough leads'. What's a commercial insight here?", "A reframe that changes how they see their own problem — e.g. 'you have enough leads; you're losing them in the two days before follow-up.'"),
+            QA("You sent a detailed plan after the first call and never heard back. What did Enns call that mistake?", "Free consulting — giving the prescription away before the diagnosis is paid for."),
+            QA("'Just tell me what to do.' How do you answer?", "\"I could guess, but you'd be paying for a guess — the diagnostic replaces guessing.\""),
             QA("The prospect asks, 'What would you do about our ads?' on the first call. How much do you share?", "One reframe backed by a number and the three areas you'd examine — the shape of the answer, not the plan."),
         ),
         example = """
@@ -223,9 +223,9 @@ Credit the fee: many fractionals credit part of the diagnostic fee against the f
             "Ask for a start date, then stay silent.",
         ),
         listOf(
-            QA("How to frame the diagnostic?", "As risk reduction: make sure we solve the right problem before committing."),
-            QA("Handling 'let's skip to the retainer'?", "Make the diagnostic phase one of the retainer."),
-            QA("Removing the 'paying twice' objection?", "Credit part of the diagnostic fee against the first retainer month."),
+            QA("The founder doesn't see why they should pay for a diagnostic. How do you frame it?", "As risk reduction: make sure we solve the right problem before committing to months of work."),
+            QA("'Let's skip the diagnostic and start the retainer.' Your response?", "Make the diagnostic phase one of the retainer."),
+            QA("'So I'd pay for the diagnostic and then the retainer?' How do you remove the objection?", "Credit part of the diagnostic fee against the first retainer month."),
             QA("The founder says, 'Why pay for a diagnostic? Just start.' What do you say?", "Frame it as their risk reduction: make sure we solve the right problem before committing to months of work — and offer it as phase one of the retainer, with the fee credited."),
         ),
         example = """
@@ -273,9 +273,9 @@ On that call, ask: "Which option feels closest to what you need?" — then adjus
             "Walk through every proposal live within 48 hours.",
         ),
         listOf(
-            QA("Weiss's proposal structure?", "Situation, objectives, measures, value, options, what you need, timing and terms."),
-            QA("Three jobs of three options?", "Anchor the middle, catch price-sensitive buyers, turn 'whether' into 'which'."),
-            QA("How to deliver a proposal?", "Within 48 hours, walked through live on a call."),
+            QA("Your proposal starts with your bio and services. In what order should it go (Weiss)?", "Situation, objectives, measures, value, options, what you need, timing and terms."),
+            QA("Why offer three options instead of one price?", "They anchor the middle, catch price-sensitive buyers, and turn 'whether' into 'which'."),
+            QA("You emailed the proposal a week after the call. What should you have done?", "Sent it within 48 hours and walked through it live on a call."),
             QA("You emailed a proposal a week ago and hear nothing. What should you have done?", "Booked a 20-minute walkthrough when you agreed to send it — unexplained proposals die in inboxes."),
         ),
         example = """
@@ -323,9 +323,9 @@ Practise saying your numbers out loud until they sound boring to you. Hesitation
             "Change scope, never the price for the same scope.",
         ),
         listOf(
-            QA("What to do right after saying the price?", "Stop talking and let them respond."),
-            QA("Answer to 'more than we expected'?", "\"Expected compared to what?\""),
-            QA("Enns's rule when budget is limited?", "Reduce scope, never the price for the same scope."),
+            QA("You say '\$9,000 a month' and feel the urge to explain. What do you do?", "Stop talking and let them respond."),
+            QA("'That's more than we expected.' Your first reply?", "\"Expected compared to what?\""),
+            QA("The budget is \$6k, your price \$9k. What does Enns say?", "Reduce the scope, never the price for the same scope."),
             QA("You say your price and the founder goes silent for ten seconds. What do you do?", "Stay silent. Let them respond first — filling the silence with discounts or justifications signals doubt."),
         ),
         example = """
@@ -370,10 +370,10 @@ Then close clearly. Ask for the decision and a start date out loud. Give a real 
             "Always ask for the decision and a start date out loud.",
         ),
         listOf(
-            QA("What's underneath most objections?", "A question about risk."),
-            QA("Voss's accusation audit?", "Naming the other side's likely negative thoughts before they raise them."),
-            QA("Reframe for 'why not an agency?'", "Agencies execute; you decide what's worth executing and hold them accountable."),
-            QA("Response to 'we'll think about it'?", "\"What would you need to see to feel confident either way?\""),
+            QA("'We need to think about the timing.' What's usually underneath objections like this?", "A question about risk."),
+            QA("You suspect the CEO thinks fractionals are part-time and distracted. What's Voss's move?", "An accusation audit: name it first — 'You're probably thinking a part-timer can't be close enough to the business…'"),
+            QA("'Why not just hire an agency?' Reframe.", "Agencies execute; you decide what's worth executing and hold them accountable."),
+            QA("'We'll think about it.' Your response?", "\"What would you need to see to feel confident either way?\""),
             QA("The prospect says, 'We'll think about it.' What's your response?", "'Of course. What would you need to see to feel confident either way?' — find the unresolved concern instead of leaving with a vague maybe."),
         ),
         example = """
@@ -419,9 +419,9 @@ End every negotiation by restating the agreement clearly — price, scope, dates
             "Decide your walk-away point before the call.",
         ),
         listOf(
-            QA("The core negotiation rule for fractionals?", "Trade concessions; never discount the same scope."),
-            QA("Four things to trade for a lower price?", "Narrower scope, longer commitment, prepayment, case study/referrals or performance pay."),
-            QA("Voss's way to say no without 'no'?", "\"How am I supposed to do that?\""),
+            QA("The founder asks for 20% off the same scope. What's the core rule?", "Trade concessions; never discount the same scope."),
+            QA("What can you trade for a lower price?", "Narrower scope, a longer commitment, prepayment, a case study or referrals, or performance pay."),
+            QA("The founder insists on a price you can't accept. How do you say no without saying 'no'?", "\"How am I supposed to do that?\""),
             QA("A founder offers \$5k against your \$10k and says it's the final budget. What's your first move?", "A calibrated question: 'How did you land on five?' — find the real constraint, then trade scope, term or structure. Never the same scope for half the price."),
         ),
         example = """
@@ -469,9 +469,9 @@ Never chase with "just checking in". Every follow-up should carry something new:
             "Revive with a no-oriented question or a graceful close.",
         ),
         listOf(
-            QA("What kills most stalled deals?", "Indecision — fear of choosing wrong — not competitors."),
-            QA("JOLT stands for?", "Judge the indecision, Offer a recommendation, Limit exploration, Take risk off the table."),
-            QA("A no-oriented revival question?", "\"Have you given up on fixing pipeline this quarter?\""),
+            QA("A deal stalls after a great call, and no competitor is involved. What's usually killing it?", "Indecision — fear of choosing wrong."),
+            QA("The buyer keeps asking for more case studies and options. Which JOLT steps apply?", "Judge the indecision, Offer a recommendation, Limit exploration, Take risk off the table."),
+            QA("Three weeks of silence. What's a no-oriented question to revive the deal?", "\"Have you given up on fixing pipeline this quarter?\""),
             QA("A deal has stalled for three weeks after a great proposal call. Value problem or fear problem — how do you tell?", "Ask: if they're unconvinced (value), they'll question outcomes and fit; if they're convinced but scared (fear), they'll ask about risk, timing and what happens if it fails. Fear needs a recommendation and risk removed, not more information."),
         ),
         example = """
@@ -515,9 +515,9 @@ Finally, send a short "what to expect" note to the team you'll lead. A fractiona
             "Deliver something tangible in week one.",
         ),
         listOf(
-            QA("What to send within 24 hours of a yes?", "Agreement, first invoice, kickoff plan with dates."),
-            QA("Standard retainer payment terms?", "Monthly in advance, with a notice period."),
-            QA("Why record the baseline at kickoff?", "Every result you claim later depends on it."),
+            QA("The founder just said yes on a call. What goes out within 24 hours?", "The agreement, the first invoice, and a kickoff plan with dates."),
+            QA("A client wants to pay at the end of each month with no notice period. What's standard?", "Monthly in advance, with a notice period."),
+            QA("Why record the baseline at kickoff, even if it's embarrassing?", "Every result you claim later depends on it."),
             QA("The client signed but access to data and people isn't arriving. What should you have done?", "Listed every access and person needed in the kickoff plan, sent with the agreement within 24 hours, with a named internal sponsor to unblock it before day one."),
         ),
         example = """

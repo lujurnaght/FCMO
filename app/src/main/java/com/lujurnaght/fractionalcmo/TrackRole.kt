@@ -22,9 +22,9 @@ The best description of the job: you make the company's growth predictable. Ever
             "Frame the job as making growth predictable.",
         ),
         listOf(
-            QA("The three things a fractional CMO is bought for?", "A strategy that holds, an engine that executes it, accountability for a number."),
-            QA("The buyer's four alternatives?", "A full-time CMO, an agency, promoting a junior, the founder keeping marketing."),
-            QA("The job in one line?", "Making the company's growth predictable."),
+            QA("A CEO asks what they'd actually get from you that a strong marketing manager couldn't give them. Answer in three parts.", "A strategy that holds up under scrutiny, an engine (people, agencies, agents) that executes it, and accountability for a commercial number."),
+            QA("A founder is weighing you against hiring a full-time CMO. What are the four alternatives you should be ready to compare yourself with?", "A full-time CMO, an agency, promoting a junior, or the founder keeping marketing — know the cost and risk of each for this company."),
+            QA("Mid-pitch, the founder says 'so basically you do marketing?' Give the one-line job description that reframes it.", "My job is to make your growth predictable — and to own the number that proves it."),
             QA("A founder says: 'We just need someone to run our LinkedIn and ads.' Do you take it?", "Only if you can reframe it: they're describing execution. Ask what outcome they need and who owns the number — if they truly only want execution, refer a freelancer or agency."),
         ),
         example = """
@@ -75,9 +75,9 @@ Your niche should sit where one buyer type meets one or two triggers. That combi
             "Avoid pre-revenue and execution-only buyers.",
         ),
         listOf(
-            QA("Four main fractional CMO buyer types?", "Founder-led post-PMF, VC-backed between rounds, PE-backed, profitable bootstrapped."),
-            QA("Six buying triggers?", "Stall after founder-led sales, funding with growth target, marketing leader leaves, struggling first hire, launch or price change, board questions."),
-            QA("Who buys a fractional CMO poorly?", "Pre-revenue startups, execution-only buyers, companies that won't give data or authority."),
+            QA("You have time for one outreach campaign. Which four company types do you target, and why those?", "Founder-led companies past product–market fit, VC-backed between rounds, PE-backed, and profitable bootstrapped — each has a real growth problem, budget and authority to act."),
+            QA("Scanning LinkedIn, you see six companies with different news. Which events are buying triggers worth acting on this week?", "Growth stalling after founder-led sales, a funding round with a growth target, a marketing leader leaving, a struggling first marketing hire, a launch or price change, and board questions about pipeline."),
+            QA("A prospect is pre-revenue, wants 'someone to run our ads', and won't share data. How many red flags, and what do you do?", "Three — pre-revenue, execution-only, no data or authority. Decline kindly, or offer a small, fixed project if one fits."),
             QA("A pre-revenue founder with a fresh seed round asks for a CMO retainer. Good fit?", "Usually not: they need customer discovery and founder-led sales first. Offer a short, fixed go-to-market project if there's a hard launch date — or advise them to come back after their first ten customers."),
         ),
         example = """
@@ -123,9 +123,9 @@ Mix shapes deliberately. A healthy fractional business often looks like two or t
             "Handle scope creep as a trade-off, out loud.",
         ),
         listOf(
-            QA("The four engagement shapes?", "Diagnostic, retainer, interim, advisory."),
-            QA("Why lead with the diagnostic?", "Easy to buy, proves your thinking, produces the roadmap the retainer executes."),
-            QA("How to handle scope creep?", "Say yes to the outcome and name the trade-off: time, priority or fee."),
+            QA("A new prospect, a long-term retainer client, a company whose CMO just quit, and a founder who wants monthly coaching. Which engagement shape fits each?", "Diagnostic, retainer, interim and advisory respectively."),
+            QA("A prospect hesitates at a \$9k/month retainer. Why offer the diagnostic first, and what does it do for both of you?", "It's easy to buy, proves your thinking, and produces the roadmap the retainer then executes — lowering their risk and qualifying the client for you."),
+            QA("Month two: the CEO asks you to also run the website rebuild. Same fee, same goals. What do you say?", "Yes to the outcome, and name the trade-off: what moves down the priority list, what timeline changes, or what the extra fee is."),
             QA("A client asks you to drop from two days a week to one 'to save money', with the same goals. What do you do?", "Treat it as a scope change: keep the fee per day, cut responsibilities or extend timelines explicitly — never the same goals for half the time."),
         ),
         example = """
@@ -169,9 +169,9 @@ Keep a weekly CEO review of your own business: pipeline, cash, client health (gr
             "Review your own pipeline, cash and client health weekly.",
         ),
         listOf(
-            QA("How many retainers can a fractional serve well?", "Usually three or four at once."),
-            QA("What to agree as boundaries?", "Response times, channels, and what counts as urgent."),
-            QA("Your weekly business review covers?", "Pipeline, cash, client health, one method improvement."),
+            QA("You're offered a fifth retainer while running four. What's the usual capacity limit, and what do you do?", "Three or four at once is the usual limit for full-scope work. Decline, raise the price, wait for a slot, or add an associate with oversight."),
+            QA("A new client starts messaging you at 22:00 and expecting a reply. What should you have agreed at kickoff?", "Boundaries: response times, which channels, and what counts as urgent (with an emergency route)."),
+            QA("It's Friday afternoon. What four things does your weekly business review cover?", "Your own pipeline, cash, each client's health, and one improvement to your method."),
             QA("You have four retainers and quality is slipping. What's the right move?", "Raise prices for new clients, stop selling until one ends, or add an associate with oversight — not a fifth client or longer weeks."),
         ),
         example = """
@@ -215,9 +215,9 @@ Present it live, to the CEO first, then to the team. The test of a good diagnost
             "Present to the CEO first, then the team.",
         ),
         listOf(
-            QA("Who to interview in a diagnostic?", "CEO, sales individually, customer success, the marketer, 5–8 customers including losses and churned."),
-            QA("The one-page diagnosis contains?", "What's happening, why (evidence), what it costs, three bets."),
-            QA("The test of a good diagnostic?", "The CEO says 'that's exactly it' and asks what it takes for you to run it."),
+            QA("Day 1 of a diagnostic: you've booked the CEO and the marketer only. Who's missing from the interview list?", "Sales individually, customer success, and 5–8 customers — including losses and churned customers."),
+            QA("Your diagnostic draft is 14 slides. What should the one-page diagnosis contain instead?", "What's happening, why (with evidence), what it costs, and three bets."),
+            QA("You've presented a diagnosis. What reaction tells you it landed?", "The CEO says 'that's exactly it' and asks what it takes for you to run it."),
             QA("Week two of the diagnostic: the CEO pushes you to 'just tell us the answer'. What do you say?", "Share the emerging hypotheses with their evidence, say what week three will confirm, and keep the plan for the readout — a premature plan built on half the evidence is the deck that failed them last time."),
         ),
         example = """
@@ -263,9 +263,9 @@ At day 90, present a short review: baseline vs now, what worked, what didn't, an
             "Present a day-90 review against the baseline.",
         ),
         listOf(
-            QA("The three phases of the first 90 days?", "Listen and diagnose; decide and win early; install the machine."),
-            QA("What makes a good quick win?", "It saves money or fixes a leak, rather than adding work."),
-            QA("What renews retainers at day 90?", "A review of baseline vs now, what worked, and next quarter's bets."),
+            QA("Week one, the CEO wants a full plan by Friday. Which phase are you in, and what are the three phases of the first 90 days?", "Listen and diagnose (days 1–30), decide and win early (31–60), install the machine (61–90) — a plan on Friday skips the first."),
+            QA("Two quick-win options: launch a new campaign, or cut a sponsorship with no pipeline. Which is the better quick win and why?", "Cutting the sponsorship — good quick wins save money or fix a leak rather than adding work."),
+            QA("Day 85. What meeting makes the retainer renew, and what's in it?", "A day-90 review: baseline vs now, what worked and what didn't, and next quarter's bets."),
             QA("Day 20: the CEO wants a new campaign launched next week. Your diagnosis isn't done. What do you do?", "Offer a quick win that saves money or fixes a leak this week, and protect the diagnosis — launching campaigns before understanding why customers buy is the classic failure."),
         ),
         example = """
@@ -307,9 +307,9 @@ Executive presence comes from preparation: knowing the numbers better than anyon
             "Tell the CEO uncomfortable truths, with evidence.",
         ),
         listOf(
-            QA("Director vs CMO?", "A director delivers campaigns; a CMO owns a commercial outcome and its trade-offs."),
-            QA("How to decide without perfect data?", "State assumptions, decide, set a checkpoint, adjust."),
-            QA("Where does executive presence come from?", "Preparation: knowing the numbers, having a view, staying calm."),
+            QA("Two candidates for the same client: one delivers great campaigns, the other changes which campaigns exist. Who's the director and who's the CMO?", "The director delivers campaigns; the CMO owns a commercial outcome and makes the trade-offs to reach it."),
+            QA("You need to choose a channel bet but data is weak. How do you decide without stalling?", "State the assumptions, decide, set a checkpoint date and a kill criterion, and adjust when the data arrives."),
+            QA("You're nervous before your first board meeting with a client. Where does executive presence actually come from?", "Preparation: knowing the numbers cold, having a clear view, and staying calm under questioning."),
             QA("The CEO asks for your opinion on a decision outside marketing — a sales hire. Do you give it?", "Yes, as an owner of the number would — with evidence and clearly labelled as outside your remit. Silence on things that affect pipeline isn't neutrality."),
         ),
         example = """
