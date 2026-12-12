@@ -30,6 +30,7 @@ The fear is always "I'll miss opportunities." You won't — you'll still take th
             QA("Four things a niche buys you?", "Easy referrals, sharp content, transferable proof, higher prices."),
             QA("Baker's test for real positioning?", "You can name the few competitors you'd lose to."),
             QA("Where to look for your niche?", "Where unfair insight, access, and ability to pay overlap."),
+            QA("You've niched to 'B2B SaaS, \$2–10M ARR, post founder-led sales', but a great DTC brand wants to hire you. Take it?", "Possibly — a niche controls what you're known for, not what you may accept. Take it if you can deliver well and it doesn't pull your content and positioning away from the niche."),
         ),
         example = """
 Too wide: "I help B2B companies grow with strategic marketing."
@@ -37,12 +38,21 @@ Better: "I help B2B SaaS companies grow pipeline."
 Owned: "I help B2B SaaS companies between $2M and $10M ARR build a repeatable pipeline after founder-led sales stops scaling."
 
 Why the last one works: a VC partner reading it instantly thinks of three portfolio companies whose founders are still closing every deal themselves. A founder reading it recognises the exact moment they're in. And your competitors shrink from "every marketer" to a handful of specialists — whom you can study and out-position.
+
+Elsewhere — a different fractional's niche: "I help commercial trades software companies backed by private equity hit their value creation plan in the first 100 days." Industry (trades software), stage/situation (newly PE-acquired), problem (commercial value creation fast). Competitors they'd lose to: two PE-focused growth consultancies and a handful of ex-operating partners — few, nameable, beatable.
 """.trim(),
         exercise = Exercise(
             "Write your niche in one sentence (industry × stage × problem). Then list three real companies that fit it, and the competitors you'd most likely lose to.",
             listOf("Specificity of industry, stage and problem", "Real companies named that truly fit", "Credible competitor awareness", "Commercial viability (they can pay)"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "April Dunford — Obviously Awesome (best-fit customers)", "Blair Enns — The Win Without Pitching Manifesto (specialisation)"),
+        breaks = """
+Some people build strong practices on a functional niche (pricing, PLG, product marketing) rather than an industry. If your unfair insight is a problem type that cuts across industries, niche on the problem.
+
+A niche can be too narrow to sustain a practice: if there are only 40 possible clients and buying triggers are rare, you'll starve. Check access and volume before committing.
+
+And niches age. Industries consolidate, problems get solved by tools, funding dries up. Review your niche every year: are triggers still frequent, can clients still pay, are you still the obvious choice?
+""".trim(),
     ),
 
     Lesson("pip4", "Design an offer they can say yes to", 7, """
@@ -71,6 +81,7 @@ Finally, make the first result arrive fast. Something tangible in week one — a
             QA("The fractional offer ladder?", "Front-door diagnostic → core retainer → advisory tier."),
             QA("Why name the diagnostic?", "A name turns a service into a product that can be forwarded and bought."),
             QA("Four ways to raise an offer's value?", "Concrete outcome, more proof/confidence, faster first result, less client effort."),
+            QA("A prospect says your diagnostic sounds great but asks to skip straight to the retainer. What do you do?", "Make the diagnostic phase one of the retainer — skipping diagnosis is how engagements fail in month three."),
         ),
         example = """
 "Pipeline Diagnostic — 3 weeks, $6,000.
@@ -82,6 +93,8 @@ If the plan isn't useful, you don't pay the second half.
 Then, if you want me to run it: Growth Lead retainer — $9,000/month, two days a week, I own the plan, lead your marketer and agency, weekly sync, monthly board metrics."
 
 Every value lever is visible: outcome (a plan and narrative), likelihood (a method and interviews), time (three weeks), effort (they give interviews, you do the rest).
+
+Elsewhere — an offer ladder for PE-backed companies: "100-Day Commercial Plan — 4 weeks, $28k: channel P&L, price waterfall, installed-base opportunity, dollar-sized plan mapped to the VCP." Then: "Value Creation Lead — $18k/month, two days a week, owning the marketing lines of the VCP with monthly reporting to the operating partner."
 """.trim(),
         exercise = Exercise(
             "Write your own offer ladder: a named diagnostic (scope, duration, price, deliverables, risk reversal) and a retainer (responsibilities, cadence, outcomes, price). Make it specific to your niche.",
@@ -89,6 +102,13 @@ Every value lever is visible: outcome (a plan and narrative), likelihood (a meth
         ),
         template = "offer",
         sources = listOf("Alex Hormozi — \$100M Offers (value equation, offer design)", "Alan Weiss — Million Dollar Consulting", "Blair Enns — Pricing Creativity (offers and options)"),
+        breaks = """
+Risk-reversal guarantees can attract the wrong clients — those looking for free work — and can be hard to judge ('useful' is subjective). Use them when you're confident in your process and your qualification, and define the terms clearly.
+
+The ladder assumes clients buy in sequence. Some buyers want only advisory, or only interim cover; forcing them through a diagnostic loses deals. Keep the ladder as a default, not a gate.
+
+And Hormozi's value equation is a heuristic from consumer and small-business offers. In enterprise and PE sales, risk reduction, proof and buying-committee comfort often matter more than speed or dream outcome.
+""".trim(),
     ),
 
     Lesson("pip5", "Pricing yourself", 6, """
@@ -117,6 +137,7 @@ Early on, the right move is often a lower price with a case-study agreement: a r
             QA("Why not bill hourly?", "It punishes efficiency and turns conversations into time instead of value."),
             QA("Signal that you're underpriced?", "You win almost every deal or are fully booked."),
             QA("Legitimate early discount?", "A reduced fee in exchange for a published case study and testimonial."),
+            QA("You've won 9 of your last 10 proposals. What does that tell you?", "You're probably underpriced (or over-qualifying). Raise prices for new clients and watch the win rate settle lower."),
         ),
         example = """
 A founder says: "What's your rate?"
@@ -124,12 +145,21 @@ Weak: "I charge $150 an hour."
 Strong: "I don't bill by the hour — it would make me slower to help you. Most clients start with a three-week Pipeline Diagnostic at $6,000. If you want me to run the plan afterwards, the retainer is $9,000 a month; some clients add sales alignment for $13,000. For context, a full-time CMO search alone usually takes months before anyone starts."
 
 The founder now compares you with a full-time hire and with the cost of their stuck pipeline — not with a freelancer's hourly rate.
+
+Elsewhere — PE pricing: a PE-backed client's operating partner compared the fractional with an interim executive at $1,500–2,500 a day, not with a freelancer. The 100-Day Commercial Plan was priced against the value at stake: identifying $1M of EBITDA is worth about $12M at a 12× exit multiple, which made $28k an easy decision.
 """.trim(),
         exercise = Exercise(
             "Set your three price points (diagnostic, core retainer, premium) and write the two or three sentences you'd say when a founder asks \"what's your rate?\".",
             listOf("Anchored on value or alternatives, not time", "Three coherent options", "Confident, specific wording", "Realistic for the niche"),
         ),
         sources = listOf("Jonathan Stark — Hourly Billing Is Nuts", "Alan Weiss — Value-Based Fees", "Blair Enns — Pricing Creativity"),
+        breaks = """
+Market rates vary by country, industry and seniority. A price that's standard in New York or London may be unaffordable for good clients elsewhere — and vice versa. Anchor on value and alternatives, but check what your specific buyers pay.
+
+The case-study discount can trap you if it becomes your normal price. Limit it to the first two or three clients, in writing, with a date when standard pricing applies.
+
+And value-based pricing requires that the client believes the value. Early in your practice, before proof exists, a lower price with clear scope can be the honest way to earn that belief.
+""".trim(),
     ),
 
     Lesson("pip11", "Your own pipeline math", 5, """
@@ -157,6 +187,7 @@ Finally, protect the flow. Fractionals tend to stop prospecting when busy, then 
             QA("Hormozi's Rule of 100?", "100 primary actions a day (outreach or content) for 100 days."),
             QA("Your two key leading indicators?", "Conversations started and discovery calls held."),
             QA("The feast-and-famine trap?", "Stopping prospecting when busy, then starving when engagements end."),
+            QA("You need 60 touches a week but manage 20. Which rate would you try to improve first, and how?", "Usually conversation → call: better targeting (triggers), sharper notes, and warm outreach first. Doubling that rate halves the touches you need."),
         ),
         example = """
 Target: $27,000/month → 3 clients at $9,000.
@@ -166,12 +197,21 @@ Conversation → call: 25% → 72 conversations.
 Touch → conversation: 10% → 720 touches.
 
 Spread over 12 weeks: 60 touches a week, about 12 a day. That's why the outreach target in Field is 60 a week and 12 a day — and every rate you improve lowers it.
+
+Elsewhere — a referral-led practice: after two years, a fractional's funnel was 70% referrals from two VC partners and past clients. Their math changed: 3 clients a year needed about 6 proposals, 10 calls, and roughly 15 qualified introductions — so the leading indicator became 'introductions requested and received per month', not touches.
 """.trim(),
         exercise = Exercise(
             "Write your own reverse funnel from your monthly target down to weekly outreach, with the conversion rates you're assuming and which rate you'll try to improve first, and how.",
             listOf("Correct arithmetic", "Realistic assumptions", "Clear weekly activity number", "A smart choice of rate to improve"),
         ),
         sources = listOf("Alex Hormozi — \$100M Leads (Rule of 100, core four)", "Aaron Ross — Predictable Revenue"),
+        breaks = """
+Hormozi's Rule of 100 assumes a market large enough for high volume. In a narrow niche with 300 target companies, a hundred touches a day would exhaust the list in weeks and burn your reputation. Use depth over volume: fewer, better-researched touches.
+
+Conversion rates in your own funnel are small-sample numbers in year one. Don't over-read a month; look at 90-day trends.
+
+And volume can't compensate for a weak position. If touch → conversation is under 2% after a few hundred well-targeted notes, the niche, offer or message is wrong — fix that before sending more.
+""".trim(),
     ),
 
     Lesson("pip7", "Your profile is a landing page", 5, """
@@ -202,18 +242,28 @@ The test: a founder in your niche lands on the profile and, within ten seconds, 
             QA("Formula for a strong headline?", "Who you help + the result + how."),
             QA("The arc of a strong About section?", "Their problem → why it happens → what you do → proof → how to start."),
             QA("The ten-second test?", "A founder in your niche knows you're for them and what to do next."),
+            QA("Your headline lists five skills separated by pipes. What's wrong?", "It describes you, not the buyer: no 'who', no result, no 'how'. Rewrite as who you help + the result + how."),
         ),
         example = """
 Before: "Marketing Executive | Growth | Brand | Demand Gen | Ex-Agency"
 After: "Fractional CMO for B2B SaaS ($2–10M ARR) · Pipeline after founder-led sales · Pipeline Diagnostic in 3 weeks"
 
 About, first lines: "Your first $2M came from you selling. The next $8M won't — and hiring a full-time CMO to fix it takes six months you don't have. I come in two days a week, find where pipeline really comes from, and build the machine that replaces you as the only salesperson."
+
+Elsewhere — a PE-focused profile: "Fractional CMO for PE-backed software · Commercial value creation in the first 100 days · Ex-VP Marketing, two exits." Featured: a one-page 100-Day Commercial Plan, an anonymised EBITDA bridge, and a post explaining price waterfalls to operating partners.
 """.trim(),
         exercise = Exercise(
             "Write your new LinkedIn headline, the first four sentences of your About section, and one experience bullet rewritten as an outcome.",
             listOf("Headline: who + result + how", "About speaks the niche's language", "Outcome-based proof", "Clear next step"),
         ),
         sources = listOf("April Dunford — Sales Pitch (leading with context)", "Alex Hormozi — \$100M Leads (warm audience)"),
+        breaks = """
+LinkedIn matters less in some markets and industries — trades, healthcare, parts of Europe and Asia — where buyers rely on associations, events or other networks. Put your 'landing page' effort where your buyers actually look.
+
+An over-optimised profile can read as salesy. Founders want a person, not a funnel; keep some of your real story, voice and point of view.
+
+And the profile only converts attention you've already earned. It's not a substitute for content, outreach and referrals — fix it once, then spend your time on those.
+""".trim(),
     ),
 
     Lesson("pip2", "The authority engine", 6, """
@@ -245,10 +295,13 @@ Measure resonance with the right signals: replies and DMs from your niche, profi
             QA("Content goal: reach or resonance?", "Resonance with the few hundred people who could buy."),
             QA("Most powerful content formats?", "Teardowns, numbers from the work, frameworks, contrarian claims, mistake stories."),
             QA("How to measure content in sales terms?", "DMs from the niche, founder profile visits, prospects mentioning posts on calls."),
+            QA("A post gets 50,000 views, mostly from other marketers, and zero DMs from founders. Success?", "No — that's reach without resonance. Measure DMs from the niche, founder profile visits and prospects mentioning your posts."),
         ),
         example = """
 Spar result: you lost points for not quantifying the cost of flat growth.
 Post: "A founder told me growth had been flat for three quarters. I asked about channels. Wrong question. The right one: 'What did your board plan for these nine months?' $3.2M ARR growing at plan would be ~$4.2M. That gap — a million dollars — is the real problem. Marketing tactics are just the answer to it. Price your help against the gap, not against an agency."
+
+Elsewhere — authority for a PE niche looked different: fewer LinkedIn posts, more depth. A quarterly benchmark report on commercial performance in trades software, a talk at a PE operating partners' conference, and two guest pieces in a PE newsletter. Three operating partners introduced portfolio companies within a year.
 """.trim(),
         exercise = Exercise(
             "Write one post for your niche: a hook line, one specific claim, proof (a number or story), the lesson, and a soft call to action.",
@@ -256,6 +309,13 @@ Post: "A founder told me growth had been flat for three quarters. I asked about 
         ),
         template = "post",
         sources = listOf("Alex Hormozi — \$100M Leads (content as lead getter)", "Matthew Dixon & Brent Adamson — The Challenger Sale (teaching insight)"),
+        breaks = """
+Three posts a week is a guide; some top fractionals post weekly or less and win on depth (reports, talks, newsletters). Choose the format your buyers consume and you can sustain.
+
+Teardowns of real companies can offend if they feel like public criticism. Anonymise, ask permission, or focus on generous observations; a founder who feels mocked won't hire you.
+
+And content doesn't replace direct outreach in year one. It compounds slowly; most new fractionals need warm and cold outreach to bring in the first clients while the authority engine builds.
+""".trim(),
     ),
 
     Lesson("pip8", "Posts that pull", 5, """
@@ -282,18 +342,28 @@ Keep a hook bank: every time a client, prospect or spar says something sharp, wr
             QA("The four strongest kinds of hook?", "A number, a tension, a counterintuitive claim, or a scene."),
             QA("Why specificity in posts?", "It's credibility: it signals you've actually done the thing."),
             QA("What kind of CTA works in posts?", "Soft: a question inviting experience or a low-key resource offer."),
+            QA("Your best-performing post was a vague motivational quote. Should you write more?", "Only if it brought niche conversations. Engagement from the wrong audience trains the algorithm and your reputation in the wrong direction; stay specific."),
         ),
         example = """
 Weak hook: "Lead response time matters."
 Strong hook: "A founder lost $340k of pipeline last year to a 2-day reply time. Nobody noticed."
 Body: three short lines on how you found it (demo requests vs. first reply timestamps), what changed (10-minute routing), the result.
 CTA: "How fast does your team answer a demo request? Honest answers only."
+
+Elsewhere — a hook for a PE audience: "One discount policy change was worth $9M of enterprise value." Body: the price waterfall from 70% to 82% of list, the approval bands, win rate unchanged. CTA: "Operating partners — does your portfolio track pocket price, or only list price?"
 """.trim(),
         exercise = Exercise(
             "Write five different hooks for the same insight from your niche, then pick the best one and explain in one line why it's best.",
             listOf("Variety of hook types", "Specificity", "Speaks the niche's language", "Sound judgment in the pick"),
         ),
         sources = listOf("Alex Hormozi — \$100M Leads (hooks, retain, reward)"),
+        breaks = """
+Hook formulas wear out: when every post opens with a shocking number, readers learn to scroll past. Rotate hook types and keep the substance stronger than the hook.
+
+Specific numbers from client work need permission and care. Anonymise and round, and never publish anything that could identify a client's confidential data.
+
+And 'no hard pitches' doesn't mean never mentioning your offer. An occasional clear post about what you do and how to start is useful; readers need to know you're available.
+""".trim(),
     ),
 
     Lesson("pip6", "Target list and account research", 5, """
@@ -323,17 +393,27 @@ Keep the list alive in Field → Pipeline: move people through stages and note t
             QA("What's a buying trigger?", "A 'why now' event: funding, new sales leader, marketing job post, launch, key person leaving."),
             QA("The three tiers of a target list?", "Tier 1 fit + trigger (full research), Tier 2 fit (personalised line), Tier 3 lighter touch."),
             QA("Rule for AI-assisted research?", "Use it for the first pass, verify every fact yourself."),
+            QA("Your AI research agent says a target founder 'recently raised a Series B'. What do you do before using it?", "Verify it yourself — one wrong fact in the first line destroys credibility."),
         ),
         example = """
 Tier 1 entry: "Ledgerly — fintech tool for agencies, ~40 people, raised a seed extension in September. Founder Karim posted last week that 'outbound isn't working anymore'. Job post for a 'Growth Marketer' (junior, broad remit — they don't know what they need yet). Homepage leads with features, not the problem."
 
 Observation for the first line: "Saw your post on outbound and the Growth Marketer opening — usually when both show up together, the real gap is the plan above the hire, not the hire."
+
+Elsewhere — targeting PE-backed companies: the list came from PE fund portfolio pages filtered by sector and acquisition date (12 months or less). Triggers: a new CEO appointed by the fund, an add-on acquisition announced, a marketing leader departure. Tier 1 research included the fund's stated thesis from its own press release.
 """.trim(),
         exercise = Exercise(
             "Pick one real company in your niche. Write its Tier 1 research note (stage signals, decision-maker, trigger) and the one observation you'd open with.",
             listOf("Real, specific research", "A genuine trigger", "Observation would make the founder reply", "Accuracy and plausibility"),
         ),
         sources = listOf("Aaron Ross — Predictable Revenue (targeting and outbound)"),
+        breaks = """
+Lists built from databases are often stale: wrong headcount, departed founders, acquired companies. Spot-check before sequences, especially for Tier 1.
+
+Triggers can be overused: every outreach tool now flags funding rounds, so newly funded founders get dozens of messages. A less obvious trigger (a job post, a founder's specific post) often stands out more.
+
+And some niches don't have public signals — private, quiet companies in traditional industries. Use associations, events, partners and referrals rather than database triggers.
+""".trim(),
     ),
 
     Lesson("pip3", "Outbound founders answer", 6, """
@@ -366,12 +446,15 @@ Hormozi's core four apply to you too: warm outreach (people who know you), cold 
             QA("Why interest-based asks?", "Saying yes costs nothing, so they start conversations more often."),
             QA("Hormozi's core four lead getters?", "Warm outreach, cold outreach, content, paid ads."),
             QA("Three outbound sins?", "Talking about yourself first, attaching a deck, asking for time to 'introduce services'."),
+            QA("Your outbound note opens with three sentences about your experience. What happens?", "It gets deleted. Lead with a specific, true observation about them and a hypothesis — proof of you comes third, in one line."),
         ),
         example = """
 "Hi Karim — saw your post that outbound stopped working, and the Growth Marketer role on your site.
 When both show up together, the gap is usually the plan above the hire: nobody's decided which channel the next $1M comes from, so the new hire inherits the guesswork.
 Last year I helped a fintech at a similar stage go from founder-only sales to 60% of pipeline from marketing in two quarters.
 Want me to send the three things I'd look at before you hire?"
+
+Elsewhere — a note to a PE operating partner: "Saw [fund] completed its third add-on in field-service software this year. In buy-and-build plays I've worked on, the commercial value often hides in brand architecture and cross-sell between the acquired bases — rarely in the first-year plan. I put a short checklist together on what to decide in the first 100 days. Want it?"
 """.trim(),
         exercise = Exercise(
             "Write a first outbound note to a real founder in your niche using observation → hypothesis → proof → small ask. Under 90 words.",
@@ -379,6 +462,13 @@ Want me to send the three things I'd look at before you hire?"
         ),
         template = "outreach",
         sources = listOf("Alex Hormozi — \$100M Leads (warm and cold outreach)", "Aaron Ross — Predictable Revenue"),
+        breaks = """
+In some cultures and industries, a short, direct cold note reads as rude; a more formal introduction or a mutual connection works better. Adapt tone to the market.
+
+Interest-based asks can generate replies that never become meetings. If 'want me to send it?' gets many yeses and few calls, follow the resource with a specific, relevant question that opens a conversation.
+
+And outreach rules differ by jurisdiction (consent, opt-outs, data protection). Know the rules where your prospects are before scaling sequences.
+""".trim(),
     ),
 
     Lesson("pip9", "Follow-up and cadence", 4, """
@@ -407,10 +497,13 @@ Track replies by touch number. If almost all replies come from touch 1, your fol
             QA("The four-touch cadence?", "Day 0 note, day 3 value-add, day 7 new angle, day 14 polite close."),
             QA("What makes a good follow-up?", "It adds value and stands alone."),
             QA("What does 'no reply' usually mean?", "Not now — nurture and re-open on a new trigger."),
+            QA("Almost all your replies come from touch 4, the close-out. What does that suggest?", "Your first note is weak (or timing is the issue). Rework touch 1's observation and hypothesis; the close-out is doing the work the opener should."),
         ),
         example = """
 Day 3: "One thing I noticed on your pricing page: the demo button sits below three feature blocks. In most of the SaaS funnels I've audited, moving the primary CTA above the fold lifts demo requests by a meaningful margin. Free to steal."
 Day 14: "I'll assume now isn't the time. If 'where does the next $1M of pipeline come from' lands on your desk this year, I'm one message away. Good luck with the launch."
+
+Elsewhere — a longer cadence for PE operating partners: touch 1 (note with a checklist offer), touch 2 at day 7 (a short case on a price waterfall), touch 3 at day 21 (an invitation to a small roundtable), then quarterly value-add touches. Operating partners move slowly, but they remember who was useful.
 """.trim(),
         exercise = Exercise(
             "Write touches 2, 3 and 4 that would follow your first note to the same founder.",
@@ -418,6 +511,13 @@ Day 14: "I'll assume now isn't the time. If 'where does the next $1M of pipeline
         ),
         template = "outreach",
         sources = listOf("Aaron Ross — Predictable Revenue"),
+        breaks = """
+Four touches in 14 days suits busy founders in fast markets. In slower, relationship-driven markets (enterprise, PE, traditional industries), compressing touches feels pushy; space them out and add more value per touch.
+
+Multi-channel follow-up can feel like being chased everywhere. Keep it proportionate, and stop immediately when someone says no.
+
+And nurture lists decay: people change roles, companies change situations. Re-check before re-opening a conversation months later.
+""".trim(),
     ),
 
     Lesson("pip10", "Referral and partner engine", 6, """
@@ -443,14 +543,24 @@ Close the loop: always tell the referrer what happened and thank them, whether i
             QA("Three deliberate referral sources?", "Clients, other fractionals, capital and advisors (VCs, PE operating partners)."),
             QA("Why specific referral asks?", "Specific asks produce names; vague ones produce 'I'll keep you in mind'."),
             QA("How to win VC/PE partners?", "Offer value first: workshops, office hours, teardowns for their founders."),
+            QA("A happy client says, 'I'll keep you in mind if anyone needs help.' What went wrong and how do you fix it?", "The ask was vague. Ask specifically: 'Who else do you know running a [niche] company facing [problem]?' — and offer a forwardable blurb."),
         ),
         example = """
 To a fractional CFO in your circle: "When you see a SaaS company where the board keeps asking why pipeline is flat and the founder is still the main closer — that's exactly my sweet spot. Here's a two-line blurb you can forward. And if I meet a company whose numbers are a mess before a raise, you're my first call."
+
+Elsewhere — Northline's COO (from the Spar referral role-play) introduced two DTC founders from his founders' group after a specific ask: "Which brands in your group are complaining about paid social costs?" plus a two-line blurb and a draft testimonial he approved in five minutes.
 """.trim(),
         exercise = Exercise(
             "Name three referral partners you could approach (types or real people), write the forwardable two-line blurb about you, and the first message to one partner.",
             listOf("Well-chosen partners", "Blurb is specific and forwardable", "Message offers value first", "Reciprocity built in"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting (referrals)", "David C. Baker — The Business of Expertise"),
+        breaks = """
+Referral partners with financial incentives (agencies, tool vendors paying commissions) can create conflicts. Disclose any fees to clients and refer on merit (Scaling track).
+
+VC and PE partners are protective of their founders' time. One poor engagement from a partner's referral can end the relationship. Be selective about which referred clients you take.
+
+And referral engines take years to compound. In year one, don't wait for referrals; build them alongside outreach and content.
+""".trim(),
     ),
 ))
