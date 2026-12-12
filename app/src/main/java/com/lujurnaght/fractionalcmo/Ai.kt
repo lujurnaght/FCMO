@@ -184,7 +184,8 @@ Criteria, in this order: Diagnosis; Prioritisation; Use of the numbers; Actionab
         val prompt = """${you()}
 Lesson: ${l.title}
 Lesson content (what they were taught):
-${l.body.take(2500)}
+${l.body.take(6000)}
+${if (l.breaks.isNotBlank()) "When the lesson's rule is wrong:\n${l.breaks.take(2000)}\n" else ""}
 
 Exercise: ${ex.prompt}
 Criteria, in this order: ${ex.rubric.joinToString("; ")}.
@@ -212,8 +213,9 @@ Grade it as a real client-facing document. In "elite", rewrite its weakest secti
     suspend fun askLesson(l: Lesson, history: List<Msg>): String {
         val system = """You are a top-1% fractional CMO coaching a protégé. ${you()}
 They are studying this lesson: "${l.title}".
-${l.body.take(3000)}
-Worked example: ${l.example.take(1200)}
+${l.body.take(6000)}
+Worked example: ${l.example.take(2000)}
+${if (l.breaks.isNotBlank()) "When the rule is wrong: ${l.breaks.take(2000)}" else ""}
 Answer their question directly and concretely, with numbers or examples from their niche where possible. Be honest when something is uncertain or depends on context. Plain prose, at most 180 words, no markdown headings."""
         return chat(system, history, temperature = 0.5, effort = "medium")
     }

@@ -165,7 +165,7 @@ Call → proposal: 50% → 18 discovery calls.
 Conversation → call: 25% → 72 conversations.
 Touch → conversation: 10% → 720 touches.
 
-Spread over 12 weeks: 60 touches a week, about 12 a day. That's the number the "5 outreach a day" move on Today is building toward — and every rate you improve lowers it.
+Spread over 12 weeks: 60 touches a week, about 12 a day. That's why the outreach target in Field is 60 a week and 12 a day — and every rate you improve lowers it.
 """.trim(),
         exercise = Exercise(
             "Write your own reverse funnel from your monthly target down to weekly outreach, with the conversion rates you're assuming and which rate you'll try to improve first, and how.",

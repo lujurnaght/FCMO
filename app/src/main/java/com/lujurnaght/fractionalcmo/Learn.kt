@@ -115,6 +115,14 @@ fun LessonScreen(id: String, nav: Nav) {
         Gap(10)
         Bullets(l.moves)
         Gap(24)
+        if (l.breaks.isNotBlank()) {
+            Column(Modifier.fillMaxWidth().border(1.5.dp, P.ink, Sharp).padding(18.dp)) {
+                Label("When this is wrong", color = P.ink)
+                Gap(10)
+                l.breaks.split("\n\n").forEach { p -> Text(p.trim(), style = T.body.copy(fontSize = 15.sp, lineHeight = 23.sp)); Gap(10) }
+            }
+            Gap(24)
+        }
         l.exercise?.let { ex ->
             val res = Store.st.exercises[l.id]
             InkPanel {

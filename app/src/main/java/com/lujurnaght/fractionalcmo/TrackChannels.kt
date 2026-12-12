@@ -75,7 +75,7 @@ Decision: keep the content, add self-reported attribution to every form, and rep
     Lesson("ch4", "Paid acquisition without burning cash", 6, """
 Paid channels are the fastest way to buy growth — and the fastest way to burn money. Run them like an investor.
 
-Start from economics: the most you can pay per customer comes from gross margin and payback targets, not from the platform's suggested bids.
+Start from economics: the most you can pay per customer comes from gross margin and payback targets, not from the platform's suggested bids. Then carry that number down the funnel. Platforms report cost per lead or per demo, not per customer, so multiply your maximum CAC by the conversion from that step to a closed deal: that's the most a lead or demo is worth. Skip this step and you will happily scale "cheap" leads that never become profitable customers.
 
 Test properly: a clear hypothesis, one variable at a time where possible, enough budget to reach meaningful numbers, and kill criteria set in advance ("if cost per qualified demo is above $400 after $3,000, we stop").
 
@@ -88,7 +88,7 @@ For e-commerce, watch contribution margin, not ROAS alone: a ROAS of 3 can lose 
 Scale gradually; most platforms punish sudden big jumps in budget. And keep paid as one part of the mix — a company entirely dependent on one ad platform is one policy change from a crisis.
 """.trim(),
         listOf(
-            "Set the maximum CAC from margin and payback before bidding.",
+            "Set the maximum CAC from margin and payback, then carry it down the funnel to a max cost per lead or demo.",
             "Write kill criteria before every test.",
             "Track paid to CRM pipeline, not platform conversions.",
         ),
@@ -96,15 +96,17 @@ Scale gradually; most platforms punish sudden big jumps in budget. And keep paid
             QA("Where does your maximum CAC come from?", "Gross margin and payback targets."),
             QA("Why is creative 'the targeting' now?", "Algorithms find audiences; distinct creative angles tell them whom to find."),
             QA("Why can a ROAS of 3 lose money?", "Thin margins or mostly existing customers re-acquired."),
+            QA("Max CAC is $6,000; 5% of demos become customers. An angle costs $350 per demo. Keep it?", "No: $350 ÷ 0.05 = $7,000 implied CAC, above the $6,000 limit. Max cost per demo is $6,000 × 0.05 = $300."),
         ),
         example = """
 ShiftWell max CAC for 12-month payback: $504 × 12 = $6,048.
+Carry it down the funnel: qualified demo → opportunity 30%, opportunity → won 22%, so 6.6% of qualified demos become customers. Max cost per qualified demo = $6,048 × 0.066 ≈ $400.
 Test: high-intent search, $4,000 budget, 3 angles (double bookings / room utilisation / insurance rejections).
-Kill criteria: cost per qualified demo > $600 after $3,000.
-Result: "double bookings" angle at $410 per qualified demo; others above $900 — killed. Scale the winner by ~20% a week.
+Kill criteria: cost per qualified demo > $400 after $3,000.
+Result: "double bookings" angle at $340 per qualified demo (implied CAC ≈ $5,150, inside the limit); the other two above $900 — killed. Scale the winner by ~20% a week, and re-check the implied CAC as volume grows, because the next demos usually cost more.
 """.trim(),
         exercise = Exercise(
-            "Design a paid test for a company in your niche: max CAC (show the math), hypothesis, three creative angles from customer pains, budget and kill criteria.",
+            "Design a paid test for a company in your niche: max CAC and the max cost per lead or demo it implies (show the math), hypothesis, three creative angles from customer pains, budget and kill criteria.",
             listOf("Correct economics", "Clear hypothesis", "Angles from real pains", "Firm kill criteria"),
         ),
         sources = listOf("Gabriel Weinberg & Justin Mares — Traction", "Common Thread Collective — paid social and contribution margin writing"),

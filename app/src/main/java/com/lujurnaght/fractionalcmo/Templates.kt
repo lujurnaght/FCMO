@@ -104,6 +104,14 @@ object Toolkit {
             Slot("Success metric and checkpoints", "What good looks like at 30, 60, 90 days.", 3),
             Slot("Approver and deadline", "Who signs off, by when.", 2),
         )),
+        Template("brandaudit", "Brand audit: assets and entry points", "Which cues make buyers think of the brand, and in which situations — the base of every brand plan.", listOf(
+            Slot("Category and competitors", "The segment you compete in, and the 3–5 brands buyers compare you with.", 2),
+            Slot("Distinctive assets", "Each asset (colour, logo, character, sound, device…) with fame and uniqueness — use, invest, avoid or ignore.", 5),
+            Slot("Assets to own", "The one or two you'll build for two years, and the rules for using them.", 3),
+            Slot("Category entry points", "Eight buying situations in buyers' words (why, when, where, with whom, with what, feeling), by buying role.", 6),
+            Slot("CEPs to build", "The four you'll own — common, unowned, credible — and one piece of work for each.", 4),
+            Slot("Measures", "Baseline and target: awareness, CEP links, share of search, 'heard of us' on deals.", 3),
+        )),
         Template("case", "Case study", "Proof that sells the next client. Under 200 words.", listOf(
             Slot("Situation", "The company (anonymised if needed) and the problem, in numbers.", 3),
             Slot("Diagnosis", "What was really going on.", 3),

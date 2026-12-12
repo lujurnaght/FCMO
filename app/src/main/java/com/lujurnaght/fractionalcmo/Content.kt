@@ -5,11 +5,13 @@ data class Exercise(val prompt: String, val rubric: List<String>)
 data class Lesson(
     val id: String, val title: String, val minutes: Int, val body: String, val moves: List<String>, val cards: List<QA>,
     val example: String = "", val exercise: Exercise? = null, val template: String? = null, val sources: List<String> = emptyList(),
+    /** When the lesson's rule fails: the exceptions a senior operator knows. */
+    val breaks: String = "",
 )
 data class Track(val id: String, val title: String, val blurb: String, val lessons: List<Lesson>)
 
 object Curriculum {
-    val tracks = listOf(ROLE, POSITION, NUMBERS, CHANNELS, MACHINE, PIPELINE, CLOSING, DELIVERY, AI_TRACK)
+    val tracks = listOf(ROLE, POSITION, NUMBERS, CHANNELS, BRAND, MACHINE, PIPELINE, CLOSING, DELIVERY, AI_TRACK)
 
     val allLessons: List<Lesson> = tracks.flatMap { it.lessons }
     fun lesson(id: String) = allLessons.first { it.id == id }

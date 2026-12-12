@@ -180,6 +180,7 @@ object Coach {
         val warm = s.prospects.filter { it.stage == 1 }.maxByOrNull { it.monthly }
         if (warm != null && s.weekCount("call") < 2) return MoveSpec(false, "Book a call with ${warm.name}", "Field · ${s.weekCount("call")} of 2 calls this week") { it.tab(3) }
         val out = s.todayCount("outreach")
-        return MoveSpec(out >= 5, "Send 5 outreach notes", "Field · $out of 5 today") { it.tab(3) }
+        val goal = ACTIONS.first { it.kind == "outreach" }.daily
+        return MoveSpec(out >= goal, "Send $goal outreach notes", "Field · $out of $goal today") { it.tab(3) }
     }
 }
