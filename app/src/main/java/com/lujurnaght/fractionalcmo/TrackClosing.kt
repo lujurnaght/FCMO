@@ -3,7 +3,7 @@ package com.lujurnaght.fractionalcmo
 /** Track: Selling & closing. From first call to signed retainer. */
 val CLOSING = Track("closing", "Selling & closing", "Qualify, diagnose, propose, negotiate, sign.", listOf(
 
-    Lesson("clo4", "Qualify fast, disqualify faster", 5, """
+    Lesson("clo4", "Qualify fast, disqualify faster", 7, """
 Your scarcest resource is selling time. The best closers spend it only on deals that can close, and they say no early and kindly to the rest.
 
 Mahan Khalsa's principle: "no" is a fine answer — "maybe" is the expensive one. A quick no frees you; a long maybe eats weeks.
@@ -40,6 +40,25 @@ Elsewhere — qualifying a PE-backed prospect: pain = the VCP's commercial lines
             listOf("Questions are sharp and natural", "Covers pain, fit, power, means", "Budget asked directly", "Disqualification builds trust"),
         ),
         sources = listOf("Mahan Khalsa — Let's Get Real or Let's Not Play", "David Sandler — the Sandler selling system (pain, budget, decision)"),
+        deeper = """
+Qualifying in practice, step by step.
+
+Before the call: check fit from public information (size, stage, industry, signs of the problem). If they're clearly outside your niche or can't afford you, decide whether the call is worth taking.
+
+During discovery, gather evidence for each of the four:
+- Pain: what's broken, what it costs, what happens if it continues. Without real pain, there's no urgency.
+- Fit: are they your kind of client — niche, stage, problem you solve well, willingness to share data and give authority?
+- Power: who decides, who influences, who signs? Is the person you're talking to able to buy?
+- Means: is there a budget, or can one be found if the case is strong? What are they comparing you with?
+
+Score and decide: after the call, rate each from 1 to 3. If any is a 1, either resolve it in a follow-up or disqualify. A clear no is a success — it saves both sides time.
+
+How to disqualify gracefully: be honest about why ('I don't think I'm the right fit for where you are'), offer something useful (a resource, a referral to someone better suited, advice on what to do first), and leave the door open for later.
+
+Keeping your forecast honest: only count opportunities with confirmed pain, fit and power, and a next step on the calendar. 'Maybes' go into nurture, not your pipeline numbers.
+
+Common mistakes: taking every call; avoiding the budget question; ignoring red flags because you need the work; and confusing interest with intent.
+""".trim(),
         breaks = """
 Disqualifying fast is right when your pipeline is healthy. When you're new and have few conversations, a 'maybe' can be worth nurturing — just keep it out of your forecast and limit the time you give it.
 
@@ -49,7 +68,7 @@ And some red flags are context: a company that churned through marketers may hav
 """.trim(),
     ),
 
-    Lesson("clo5", "Run the first call like a pro", 5, """
+    Lesson("clo5", "Run the first call like a pro", 7, """
 The first two minutes decide who leads the call. If you don't set the frame, the founder will — usually as "so, tell me about yourself", which turns you into a vendor pitching.
 
 Open with an upfront contract (from the Sandler system): agree time, purpose, agenda, and the possible outcomes.
@@ -90,6 +109,21 @@ Elsewhere — a first call with a PE operating partner: the upfront contract inc
         ),
         template = "discovery",
         sources = listOf("David Sandler — the Sandler selling system (upfront contract)", "Chris Voss — Never Split the Difference"),
+        deeper = """
+Running the first call, minute by minute (30–45 minutes).
+
+0–3: upfront contract. Thank them, confirm time, state your purpose ('understand your situation and see whether I can help'), propose the agenda (their situation, your questions, how you work, next steps), and the possible outcomes including no.
+3–25: discovery. Open with 'What made you reach out now?' then follow the pain: what's happening, why, what it costs, what they've tried, what happens if it continues, who else is involved. Use SPIN and Voss techniques from the next lessons. Take notes in their words.
+25–32: recap and reframe. Summarise their situation in their words; check you've got it right. Offer one insight or reframe that shows you see the problem clearly.
+32–40: how you work. Briefly explain your approach (usually the diagnostic as a first step), what it produces and what it costs, or that you'll send a proposal.
+40–45: next step. Agree a concrete next step with a date: a proposal walkthrough, a meeting with the other decision-maker, or a polite close if it's not a fit.
+
+Preparing: research the company and the person; prepare three hypotheses about their problem; prepare the questions you'll ask; know your price and options.
+
+After the call: send a recap within 24 hours, in their words, with the next step. Update your CRM. Note what you learned about the niche.
+
+Common mistakes: talking about yourself first; pitching before understanding; no agenda; ending without a next step; and giving away a full plan.
+""".trim(),
         breaks = """
 Some buyers find a formal upfront contract scripted, especially senior people who've been sold to many times. Make it conversational and short — the substance (time, purpose, outcomes) matters, not the ritual.
 
@@ -99,7 +133,7 @@ And 'don't give away the diagnosis' can make you look evasive. Share enough insi
 """.trim(),
     ),
 
-    Lesson("clo1", "Discovery that finds the money", 7, """
+    Lesson("clo1", "Discovery that finds the money", 9, """
 Discovery is diagnosis. The goal is to understand the problem better than the founder does — and to put a number on it.
 
 Work through layers, like Rackham's SPIN: Situation (facts), Problem (what's not working), Implication (what it causes), Need-payoff (what fixing it is worth).
@@ -147,6 +181,27 @@ Elsewhere — SPIN with Northline's COO: Problem: "How much of paid social goes 
         ),
         template = "discovery",
         sources = listOf("Neil Rackham — SPIN Selling", "Chris Voss — Never Split the Difference", "Mahan Khalsa — Let's Get Real or Let's Not Play"),
+        deeper = """
+A discovery question bank, by purpose.
+
+Opening: 'What made you reach out now?' 'What would make this conversation worthwhile for you?'
+Situation (keep brief, research beforehand): 'How is pipeline generated today?' 'Who's on the marketing team, and which agencies do you use?'
+Problem: 'What's not working the way you'd like?' 'Where does it break down — leads, conversion, follow-up?' 'What have you tried?'
+Implication: 'What does that cost you each quarter?' 'How does it affect the raise / the board / the sales team?' 'What happens if it's the same in six months?'
+Need-payoff: 'If pipeline doubled from the right customers, what would that change?' 'What would success look like in a year?'
+Decision: 'Besides you, who'll be involved in deciding?' 'How have you made decisions like this before?' 'What's your timeline?' 'Have you set aside a budget, or would we need to build the case?'
+
+Voss techniques in practice:
+- Labels: 'It sounds like you've been burned by marketing hires before.' Then pause.
+- Mirrors: repeat the last few words as a question ('…the board's losing patience?') to invite more.
+- Calibrated questions: 'How would you like this to work?' 'What's the biggest obstacle?'
+
+Listening: let silences run; follow up on emotional words ('frustrated', 'embarrassing'); write down exact phrases you'll use in the recap and proposal.
+
+The recap: 'Let me make sure I've understood. Pipeline flattened after the founder stopped selling full-time; leads come mostly from referrals; your first marketer left after eight months; and the board wants a plan before the next raise. Did I miss anything?' Getting a 'that's right' is the goal.
+
+Common mistakes: too many situation questions; leading questions; moving to solutions too early; skipping the decision process; and recapping in your own jargon.
+""".trim(),
         breaks = """
 Heavy questioning frustrates buyers who arrive informed and want a point of view. If they've done their research, shorten discovery, share an insight, and ask fewer, sharper questions.
 
@@ -156,7 +211,7 @@ And putting a number on the pain is harder in some businesses — non-profits, e
 """.trim(),
     ),
 
-    Lesson("clo6", "Diagnose live, without giving it away", 5, """
+    Lesson("clo6", "Diagnose live, without giving it away", 7, """
 Founders buy from the person who sees their problem most clearly. On the call, you need to show that clarity — without handing over the full solution for free.
 
 The technique: reflect a sharp diagnosis, reveal the shape of the answer, and hold back the plan.
@@ -193,6 +248,23 @@ Elsewhere — a live reframe for a PE-backed company: "You don't have a growth p
             listOf("Reframe genuinely changes perspective", "Backed by a number", "Shape of answer without giving it away", "Creates desire for the diagnostic"),
         ),
         sources = listOf("Matthew Dixon & Brent Adamson — The Challenger Sale", "Blair Enns — The Win Without Pitching Manifesto"),
+        deeper = """
+Developing commercial insights for your niche.
+
+What makes a good insight: it's true (backed by evidence or strong patterns), surprising to the buyer, relevant to their situation, and it points toward a different approach — one you happen to be good at.
+
+Where they come from: patterns across clients ('companies at this stage usually lose most pipeline between demo request and first call'); benchmarks from your work; research and data in your niche; and the gap between what buyers believe and what evidence shows.
+
+Building a set: write five to ten insights for your niche, each with the evidence and a question that lets the buyer check it in their own business ('How long does a demo request wait before someone calls?'). Use them in content, outreach, first calls and proposals.
+
+Using them in a call: after discovery, offer the most relevant insight as a reframe: 'Can I share a pattern I see a lot? …' Let the buyer test it against their situation. If it lands, they'll want to know how to fix it — which is where the diagnostic comes in.
+
+Giving enough, not too much: show you understand the problem and its likely causes; don't hand over the full diagnosis and plan. The line: insight and direction are free; the specific analysis and plan for their company are the paid work.
+
+When a buyer pushes for free work: acknowledge the request, explain what the diagnostic provides that a guess can't, and offer a small, clearly scoped paid first step.
+
+Common mistakes: insights that are just opinions; delivering insights as lectures; giving away detailed plans in proposals; and refusing to share any thinking, which makes you look like you have none.
+""".trim(),
         breaks = """
 Holding back the plan can backfire with buyers who've been burned by consultants hiding behind process. If trust is low, a slightly fuller preview — still not the full plan — can be what wins the deal.
 
@@ -202,7 +274,7 @@ And 'free consulting' is fine in small doses when it's strategic: a workshop for
 """.trim(),
     ),
 
-    Lesson("clo7", "Selling the diagnostic", 4, """
+    Lesson("clo7", "Selling the diagnostic", 6, """
 The diagnostic is easier to sell than a retainer because it's a small, safe decision. Your job on the call is to make it the obvious next step.
 
 Position it as risk reduction for them, not a sales tactic for you: "Before either of us commits to months of work, let's make sure we're solving the right problem."
@@ -238,6 +310,24 @@ Elsewhere — selling a 100-Day Commercial Plan to a PE operating partner: tied 
             listOf("Framed as their risk reduction", "Concrete deliverables and price", "Real deadline tie-in", "Clear, confident close"),
         ),
         sources = listOf("Blair Enns — The Win Without Pitching Manifesto (diagnose before prescribing)", "Alan Weiss — Million Dollar Consulting"),
+        deeper = """
+Selling the diagnostic, step by step.
+
+1. Earn it in discovery: the buyer should already feel that the problem is real, costly and not fully understood.
+2. Frame it as the safest next step: 'Before you commit to months of work or a hire, let's make sure we're solving the right problem. In three weeks, you'll know where pipeline really comes from, what's being wasted, and the three bets I'd make.'
+3. Make it concrete: name, timeline, what you'll need from them, what they'll receive (diagnosis, plan, board slide), price.
+4. Remove obstacles: credit part of the fee against the retainer; offer to start on a specific date; keep paperwork simple.
+5. Close with a direct question: 'Would it make sense to start on the 3rd?'
+
+Handling common pushback:
+- 'We already know the problem.' → 'Then the diagnostic will confirm it quickly and give you a plan with numbers the board can check.'
+- 'Too expensive for a report.' → 'It's not a report — it's the plan you'll run for the next quarter, built on your data. Compared with three months of misdirected spend or a wrong hire, it's the cheapest part of the decision.'
+- 'Can we do a smaller version?' → offer a reduced scope (fewer interviews, one segment) at a lower price, never the same scope cheaper.
+
+The readout as a sales moment: present findings to the decision-makers, propose the 90-day plan, and present the retainer as the way to run it. Many diagnostics convert in the readout meeting itself.
+
+Common mistakes: making the diagnostic too cheap (it signals low value); too long; vague deliverables; and not proposing the retainer at the end.
+""".trim(),
         breaks = """
 Some buyers (government, large corporates) can't buy a diagnostic quickly; procurement treats any paid work as a full engagement. Then the diagnostic becomes a scoped first phase in a larger contract.
 
@@ -247,7 +337,7 @@ And a diagnostic sold too hard becomes a cheap front door clients use for free s
 """.trim(),
     ),
 
-    Lesson("clo2", "Proposals that close", 6, """
+    Lesson("clo2", "Proposals that close", 8, """
 A proposal shouldn't persuade. If the call went well, it should confirm what you already agreed — in their words — and let them choose an option.
 
 Alan Weiss's structure, adapted:
@@ -293,6 +383,29 @@ Elsewhere — a proposal to a PE-backed CEO and operating partner: the Value sec
         ),
         template = "proposal",
         sources = listOf("Alan Weiss — Million Dollar Consulting Proposals", "Blair Enns — Pricing Creativity"),
+        deeper = """
+Writing a proposal that closes.
+
+Agree the content on the call: before you write, confirm the situation, objectives and measures out loud ('So success in six months looks like…'). The proposal then reflects what they already agreed to.
+
+The sections (Weiss):
+- Situation: their words, briefly.
+- Objectives: three to five outcomes.
+- Measures: how you'll both know it worked.
+- Value: what achieving the objectives is worth (in revenue, time, risk reduced).
+- Options: three, each with scope, timeline and price.
+- What you need from them: access, people, decisions.
+- Timing and terms: start date, payment terms, notice.
+One to three pages. No bio, no case studies unless asked — the call already did that work.
+
+Designing three options: the first meets the core objective with a narrower scope; the second (the one you expect them to choose) fully meets the objectives; the third adds more value (a broader scope, faster timeline, extra work streams). Each should be a real choice.
+
+Walking through it live: share your screen; go section by section; pause after objectives and value to confirm; present options and ask which fits best; handle questions; agree the next step on the call.
+
+After the walkthrough: send the final version with any changes and the agreement for signature the same day. If they need to share it internally, offer a short summary or a call with the other decision-makers.
+
+Common mistakes: sending proposals without a call; long documents with boilerplate; options that differ only by price; and no clear next step or deadline.
+""".trim(),
         breaks = """
 Three options can confuse a buyer who has already decided what they want. If they've clearly asked for one specific scope, present that with one alternative, not a menu.
 
@@ -302,7 +415,7 @@ And 'walk through it live' isn't always possible across time zones or with busy 
 """.trim(),
     ),
 
-    Lesson("clo9", "The price conversation", 5, """
+    Lesson("clo9", "The price conversation", 7, """
 How you say the price matters as much as the number.
 
 Say it plainly, once, and stop. "The retainer is nine thousand a month." No apologies, no justifications, no "but we can adjust". Silence after the number is normal; let them fill it.
@@ -341,6 +454,24 @@ Elsewhere — Northline's COO said, "That's more than the agency." The answer: "
             listOf("Value and alternative anchored first", "Price said plainly", "Calm, curious handling of the reaction", "No discounting"),
         ),
         sources = listOf("Blair Enns — Pricing Creativity", "Jonathan Stark — Hourly Billing Is Nuts"),
+        deeper = """
+Handling price conversations with confidence.
+
+Before the conversation: know your price for each option, your walk-away point, the trades you're willing to make, and the value case in their numbers.
+
+Saying the price: state it plainly and stop. 'The retainer is nine thousand a month, with a three-month minimum.' Then wait. Silence is their time to think, not a signal to discount.
+
+Responding to reactions:
+- 'More than we expected.' → 'Expected compared to what?' Then reframe the comparison (a full-time CMO's total cost, an agency that executes but doesn't own the outcome, the cost of the problem).
+- 'We don't have that budget.' → 'What budget were you thinking?' Then offer a smaller scope that fits, explaining what it does and doesn't include.
+- 'Can you do better on price?' → 'I can't do the same work for less, but we could adjust the scope or the terms — would a longer commitment or prepayment help?'
+
+Anchoring early: mention the value of the problem and the cost of alternatives during discovery and in the proposal, before price appears. Price then lands against a bigger number.
+
+Knowing when to walk away: if the budget is far below what the work requires and scope can't shrink enough to still deliver results, say so honestly and offer an alternative (advisory, a referral, a later start). Taking underpriced work hurts your results and your future pricing.
+
+Common mistakes: apologising for the price; offering discounts before being asked; explaining your costs; and agreeing to the same scope for less.
+""".trim(),
         breaks = """
 In some cultures, silence after a price is uncomfortable or seen as aggressive; a brief, calm explanation can be more natural. Adapt the style, keep the substance (anchor value, state price, don't discount reflexively).
 
@@ -350,7 +481,7 @@ And anchoring on the cost of the problem works only when the buyer agrees on tha
 """.trim(),
     ),
 
-    Lesson("clo3", "Objections are questions", 6, """
+    Lesson("clo3", "Objections are questions", 8, """
 An objection is a question in disguise, usually about risk. Answer the question underneath, not the words on top.
 
 Prepare for the five you'll hear most:
@@ -387,6 +518,25 @@ Elsewhere — an objection from a PE operating partner: "We've had consultants b
             listOf("Answers the underlying risk", "Specific, not generic", "Accusation audit is honest and disarming", "Moves toward a decision"),
         ),
         sources = listOf("Chris Voss — Never Split the Difference", "Mahan Khalsa — Let's Get Real or Let's Not Play"),
+        deeper = """
+An objection playbook for fractionals.
+
+The general method: (1) pause; (2) acknowledge ('That's a fair concern'); (3) ask what's behind it ('Can you tell me more about what worries you?'); (4) answer the real concern with evidence; (5) check ('Does that address it?').
+
+Common objections and strong answers:
+- 'Why not hire full-time?' → Compare honestly: time to hire, cost, risk, and what stage they're at. Offer to help hire the full-time leader when the time is right.
+- 'Why not an agency?' → Agencies execute; you decide what's worth executing and hold them accountable. Many clients need both.
+- 'You're only here two days a week.' → Explain the operating system (weekly meeting, owners, dashboard) that keeps work moving, and share examples.
+- 'We tried a consultant; it didn't work.' → Ask what went wrong; explain how your approach is different (ownership of a number, execution through the team).
+- 'Now isn't the right time.' → Ask what would make it the right time; quantify the cost of waiting.
+- 'We'll think about it.' → 'What would you need to see to feel confident either way?'
+
+Accusation audits: name the likely concern before they raise it, especially for known sensitivities ('You might be wondering whether someone part-time can really understand the business…').
+
+Preventing objections: most objections are better handled earlier — in discovery, in the reframe, in the proposal — than at the end. If the same objection keeps appearing, change your process to address it upfront.
+
+Common mistakes: arguing; answering the surface objection without finding the real concern; giving long defensive explanations; and treating every objection as a no.
+""".trim(),
         breaks = """
 Not every objection is a hidden question. Sometimes 'too expensive' really means no budget, and 'bad timing' really means a frozen hiring plan. Accept real constraints gracefully and stay in touch.
 
@@ -396,7 +546,7 @@ And pushing for a decision too early can kill a good deal in a complex organisat
 """.trim(),
     ),
 
-    Lesson("clo10", "Negotiate by trading", 5, """
+    Lesson("clo10", "Negotiate by trading", 7, """
 When a founder asks for a lower price, the worst response is a discount for the same scope. It teaches them your price was padded and sets the tone for the whole engagement.
 
 Trade instead. Every concession gets something in return or a change in scope:
@@ -437,6 +587,28 @@ Elsewhere — trading with enterprise procurement (see the Spar procurement role
             listOf("Doesn't cave", "Finds the real constraint", "Trades are coherent", "Relationship stays warm"),
         ),
         sources = listOf("Chris Voss — Never Split the Difference", "Blair Enns — Pricing Creativity"),
+        deeper = """
+Negotiating like a professional.
+
+Prepare: know your ideal outcome, your acceptable range, your walk-away point, and your list of tradeable items (scope, term, payment terms, start date, case study rights, referrals, performance components). Estimate what the other side values most.
+
+During the negotiation:
+- Let them make the first ask when you can; it reveals what matters to them.
+- Ask calibrated questions: 'How did you arrive at that number?' 'What would need to be true for this to work?'
+- Trade, never give: every concession gets something in return ('If we move to a six-month commitment paid quarterly, I can reduce the monthly fee').
+- Keep the package in view: negotiate the whole deal, not one item at a time.
+- Use silence and patience; don't fill gaps with concessions.
+
+Saying no well: 'How am I supposed to do that?' or 'I can't do that at this scope, but here's what I can do…' Then offer an alternative.
+
+Performance components: if used, define them precisely (metric, baseline, measurement, cap, timing) and keep a base fee that covers your cost (Scaling track).
+
+Knowing when to stop: if the deal only works by undermining the results you'd deliver, walk away politely. Clients respect professionals who hold their value; they often return later.
+
+After agreement: confirm everything in writing the same day.
+
+Common mistakes: splitting the difference by reflex; negotiating against yourself; agreeing to vague performance terms; and making concessions to relieve tension.
+""".trim(),
         breaks = """
 Performance components look like trades but can create disputes when attribution is unclear or the client controls key levers (pricing, sales). Use them only with clean data and precise terms (Scaling track).
 
@@ -446,7 +618,7 @@ And negotiation styles vary across cultures: some expect several rounds and woul
 """.trim(),
     ),
 
-    Lesson("clo11", "Stalled deals", 5, """
+    Lesson("clo11", "Stalled deals", 7, """
 Most lost fractional deals aren't lost to a competitor. They're lost to indecision — the founder stays with the status quo.
 
 Matthew Dixon and Ted McKenna's research behind The JOLT Effect found that indecision, not preference for a competitor, kills a large share of deals — driven by fear of making the wrong choice. Their JOLT method:
@@ -485,6 +657,23 @@ Elsewhere — a stalled enterprise deal: the champion went quiet after security 
             listOf("Diagnoses value vs fear", "Clear recommendation", "Risk removed", "Easy to answer"),
         ),
         sources = listOf("Matthew Dixon & Ted McKenna — The JOLT Effect", "Chris Voss — Never Split the Difference"),
+        deeper = """
+Reviving stalled deals, step by step.
+
+1. Diagnose: is it a value problem (they're not convinced) or a fear problem (they're convinced but afraid to choose)? Signs of value problems: questions about outcomes, fit and alternatives. Signs of fear: asking for more references, more options, more time, or worrying about what happens if it fails.
+2. For value problems: go back to discovery — what's changed, what concerns remain, what would make the case compelling. Sometimes the honest answer is that it's not a fit.
+3. For fear problems (JOLT):
+- Judge the indecision: recognise the signs.
+- Offer a recommendation: 'In your situation, I'd start with the diagnostic and decide on the retainer afterwards.'
+- Limit exploration: don't send more options or information; narrow the choice.
+- Take risk off the table: smaller first step, guarantees, clear exit points, references from similar clients.
+4. Re-engage with a no-oriented question: 'Have you decided to put this on hold?' People respond to protect their position.
+5. If there's still no movement, close gracefully: 'I'll assume this isn't a priority right now and close the file — let me know if that changes.'
+
+Preventing stalls: confirm decision process and timeline early; use mutual action plans for larger deals; keep a clear next step on the calendar after every interaction; and make your recommendation explicit.
+
+Common mistakes: sending 'just checking in' messages; adding more options; discounting to force a decision; and never closing the file, which keeps false hope in your pipeline.
+""".trim(),
         breaks = """
 Graceful-close messages ('should I close the file?') work once. Used repeatedly or too early, they feel manipulative. Keep them for genuine stalls.
 
@@ -494,7 +683,7 @@ And JOLT's advice to 'limit exploration' assumes the buyer has enough informatio
 """.trim(),
     ),
 
-    Lesson("clo12", "From yes to kickoff", 4, """
+    Lesson("clo12", "From yes to kickoff", 6, """
 A yes isn't a client until it's signed, paid and started. The gap between them is where deals die and first impressions are made.
 
 Within 24 hours of the yes, send: the agreement (scope, price, term, notice, confidentiality), the first invoice, and a kickoff plan with dates.
@@ -531,6 +720,26 @@ Elsewhere — kickoff with a PE-backed company: the checklist included the fund'
             listOf("Complete and practical", "Right baseline metrics", "Credible week-one win", "Clear cadence and ownership"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
+        deeper = """
+Starting an engagement well.
+
+Within 24 hours of yes: send the agreement (scope, fee, term, payment, notice, confidentiality, IP, liability), the first invoice (in advance), and a kickoff plan with dates: access requests, interviews, first meeting, first deliverable.
+
+The kickoff checklist:
+- Access: CRM, analytics, ad accounts, marketing automation, finance data (spend, revenue, churn), shared drives, communication channels.
+- People: introductions to the team, sales, product, success and agencies; recurring meetings booked.
+- Baseline: record the ten numbers on day one.
+- Communication: how and when you'll report; how to reach you; the internal sponsor who unblocks access.
+- Expectations: 30/60/90-day goals agreed in writing.
+
+Week one wins: a clear read of the situation shared with the CEO; a quick fix that saves money or time; the first weekly meeting held with a simple dashboard. Early momentum builds confidence for harder decisions later.
+
+The kickoff meeting with the team: introduce yourself and how you'll work, explain the first 30 days, ask each person what they think is working and broken, and set the first weekly meeting.
+
+Administrative hygiene: invoice on schedule; track time spent informally to watch for scope creep; keep notes and decisions in a shared place the client owns.
+
+Common mistakes: starting work before the agreement is signed; delayed access eating the first weeks; no baseline; and too much listening without any early visible action.
+""".trim(),
         breaks = """
 Some clients take weeks to sign, then expect you to start immediately. Agree a start date that allows access to be ready; starting without access wastes your first month.
 
