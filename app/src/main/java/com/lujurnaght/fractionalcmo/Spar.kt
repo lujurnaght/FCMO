@@ -80,7 +80,24 @@ fun SparTab(nav: Nav) {
             }
         }
 
-        Section(2, "Scenarios")
+        Section(2, "AI drills")
+        Text("The skills that matter more as AI does more: catching what it gets wrong, and directing it well.", style = T.small)
+        Gap(6)
+        DRILLS.forEach { (kind, title, blurb) ->
+            val d = s.drills[kind]
+            Row(Modifier.fillMaxWidth().tap { nav.go(Route.DrillR(kind)) }.padding(vertical = 14.dp), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(title, style = T.h2)
+                    Gap(3)
+                    Text(blurb, style = T.small)
+                }
+                Spacer(Modifier.width(16.dp))
+                if (d != null && d.score >= 0) Text(d.score.toString(), style = T.num) else Label("New", color = P.ink)
+            }
+            Rule()
+        }
+
+        Section(3, "Scenarios")
         Scenarios.everything.forEach { sc ->
             Row(
                 Modifier.fillMaxWidth().tap { nav.go(Route.SparR(sc.id)) }.padding(vertical = 14.dp),
@@ -104,7 +121,7 @@ fun SparTab(nav: Nav) {
         }
 
         if (s.spars.isNotEmpty()) {
-            Section(3, "Record")
+            Section(4, "Record")
             s.spars.sortedByDescending { it.t }.take(8).forEach { r ->
                 Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
                     Text(shortDay(r.t), style = T.small, modifier = Modifier.width(56.dp))

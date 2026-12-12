@@ -113,7 +113,10 @@ fun FieldScreen(@Suppress("UNUSED_PARAMETER") nav: Nav) {
             ch.quests.forEach { q -> QuestRow(q, s.quests[q.id], openQ == q.id) { openQ = if (openQ == q.id) null else q.id } }
         }
 
-        Section(5, "Benchmarks")
+        Section(5, "Your offer vs AI")
+        ExposureBlock(s)
+
+        Section(6, "Benchmarks")
         Text("Your moat: real numbers from every client. After a few engagements you'll know what 'normal' is in your niche better than anyone.", style = T.small)
         Gap(12)
         Benchmarks(s)

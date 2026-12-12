@@ -9,6 +9,10 @@ data class Lesson(
     val breaks: String = "",
     /** Applying it at a senior level: the steps, the nuance, the mistakes. */
     val deeper: String = "",
+    /** How the work in this lesson changes when agents do the production. */
+    val withAi: String = "",
+    /** ISO date the lesson's fast-moving content was last checked; blank for durable lessons. */
+    val checked: String = "",
 )
 data class Track(val id: String, val title: String, val blurb: String, val lessons: List<Lesson>)
 

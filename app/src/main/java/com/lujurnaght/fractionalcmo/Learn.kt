@@ -96,6 +96,16 @@ fun LessonScreen(id: String, nav: Nav) {
         Text(l.title, style = T.h1)
         Gap(6)
         Text("${l.minutes} min read", style = T.small)
+        if (l.checked.isNotBlank()) {
+            val d = runCatching { java.time.LocalDate.parse(l.checked) }.getOrNull()
+            val stale = d != null && java.time.temporal.ChronoUnit.DAYS.between(d, java.time.LocalDate.now()) > 180
+            Gap(8)
+            Text(
+                if (stale) "⚠ Fast-moving content, last checked ${l.checked} — some details may be out of date. Ask the coach below what has changed."
+                else "Fast-moving content · checked ${l.checked}",
+                style = T.small.copy(color = P.ink),
+            )
+        }
         Gap(22)
         l.body.split("\n\n").forEach { p ->
             Text(p.trim(), style = T.body)
@@ -123,6 +133,14 @@ fun LessonScreen(id: String, nav: Nav) {
         Gap(10)
         Bullets(l.moves)
         Gap(24)
+        if (l.withAi.isNotBlank()) {
+            InkPanel {
+                Label("With agents doing the work", color = P.onInkDim)
+                Gap(10)
+                l.withAi.split("\n\n").forEach { p -> Text(p.trim(), style = T.body.copy(color = P.onInk, fontSize = 15.sp, lineHeight = 23.sp)); Gap(8) }
+            }
+            Gap(24)
+        }
         if (l.breaks.isNotBlank()) {
             Column(Modifier.fillMaxWidth().border(1.5.dp, P.ink, Sharp).padding(18.dp)) {
                 Label("When this is wrong", color = P.ink)

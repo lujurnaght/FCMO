@@ -232,8 +232,78 @@ Grade it as a real client-facing document. In "elite", rewrite its weakest secti
         return parseScore(chatJson(GRADER, listOf(Msg("user", prompt)), temperature = 0.0))
     }
 
+    suspend fun newFlawHunt(): Drill {
+        val theme = THEMES.random()
+        val prompt = """Create a "find the flaws" drill for someone training to become a top-1% fractional CMO. Theme: $theme.
+1. Invent a realistic company (name, industry, stage) with concrete facts: revenue, growth, margins, acquisition costs, funnel numbers, team size and skills, budget, cash runway, and one political or people constraint (for example a sceptical CEO or a sales leader who resists change).
+2. Write the kind of marketing plan a generic AI assistant would produce for it: polished, confident, plausible, 220-320 words, with numbered recommendations.
+3. Plant exactly four serious flaws in the plan, each a different type, chosen from: an invented or unsupported statistic presented as fact; an arithmetic or unit-economics error; ignoring a stated constraint (cash, capacity, capability or runway); targeting the wrong customers; a channel that doesn't fit the deal size or buyer; no measurement, checkpoint or kill criteria; ignoring the people or political constraint; confusing correlation with causation; a generic tactic that ignores the company's specific facts. Do not signal the flaws in the plan's wording.
+Reply with JSON only:
+{"title": "company name and the situation, max 8 words", "context": "the company facts, 90-140 words, numbers included", "plan": "the AI-written plan", "flaws": ["four strings, each naming where the flaw is in the plan and why it is wrong, one sentence each"]}"""
+        val o = chatJson("You create realistic training material for senior marketers. JSON only.", listOf(Msg("user", prompt)), temperature = 0.9, effort = "medium")
+        val flaws = o.optJSONArray("flaws")?.let { a -> (0 until a.length()).map { a.optString(it) } }.orEmpty()
+        return Drill("flaw", now(), o.optString("title"), o.optString("context"), o.optString("plan"), flaws)
+    }
+
+    suspend fun gradeFlawHunt(d: Drill, answer: String): Score {
+        val prompt = """${you()}
+Drill: the learner reviewed an AI-written marketing plan and had to find its serious flaws.
+Company facts: ${d.context}
+
+The AI-written plan:
+${d.artefact}
+
+Answer key — the four flaws deliberately planted (the learner has not seen this list):
+${d.key.mapIndexed { i, f -> "${i + 1}. $f" }.joinToString("\n")}
+
+The learner's review:
+<learner>
+$answer
+</learner>
+
+Criteria, in this order: Planted flaws found; Other genuine problems spotted; Why each matters commercially; Fixes proposed; No false alarms.
+Score "Planted flaws found" strictly: 5 = all four clearly identified, 4 = three, 3 = two, 2 = one, 1 = none. Count a flaw as found only if the learner identifies the same underlying problem. Real problems beyond the key earn credit under "Other genuine problems spotted"; claimed problems that aren't real cost points under "No false alarms".
+In "elite", write the short review a top-1% fractional CMO would send the CEO about this plan: the problems that matter most, why, and what to do instead."""
+        return parseScore(chatJson(GRADER, listOf(Msg("user", prompt)), temperature = 0.0))
+    }
+
+    suspend fun gradeBrief(d: Drill, answer: String): Score {
+        val prompt = """${you()}
+Drill: the learner had to write the brief for an AI agent workflow (and the person who runs it).
+Company: ${d.context}
+The job: ${d.artefact}
+
+The learner's brief:
+<learner>
+$answer
+</learner>
+
+Criteria, in this order: Outcome and success criteria; Inputs and context; Steps, tools and output format; Guardrails and human review; Cadence, cost and maintenance.
+Judge it as a top-1% fractional CMO who runs agent workflows in production: would this brief produce output a CEO could trust, without errors reaching customers? Penalise vague goals, missing data sources, no review gate before anything external, and no way to test quality.
+In "elite", write the brief a top-1% fractional CMO would write for this job, 120-180 words, as tight bullet-style lines in prose."""
+        return parseScore(chatJson(GRADER, listOf(Msg("user", prompt)), temperature = 0.0))
+    }
+
+    suspend fun exposurePlan(items: List<Exposure>): String {
+        val total = items.sumOf { it.hours }.coerceAtLeast(1)
+        val rows = items.joinToString("\n") { "- ${it.task}: ${it.hours} h/month, AI can do ~${it.ai}% today" }
+        val system = """You are a top-1% fractional CMO advising a peer on keeping their practice valuable as AI improves. ${you()}
+Today is ${LocalDate.now()}. Be concrete and honest; don't hype or dismiss AI."""
+        val prompt = """Here is how I spend my working month ($total hours) and how much of each task AI can already do:
+$rows
+
+In at most 200 words, plain prose: (1) which tasks I should hand to agent workflows now and roughly how many hours that frees; (2) where to reinvest those hours (the work AI doesn't own: accountability, CEO trust, judgment, team leadership, relationships, ownership positions); (3) one change to how I describe and price my offer. End with the single biggest risk in my current mix."""
+        return chat(system, listOf(Msg("user", prompt)), temperature = 0.4, effort = "medium")
+    }
+
     suspend fun askLesson(l: Lesson, history: List<Msg>): String {
+        val freshness = when {
+            l.checked.isBlank() -> "This lesson is about durable principles."
+            else -> "Its fast-moving content (tools, platforms, benchmarks, regulation, AI capabilities) was last checked on ${l.checked}."
+        }
         val system = """You are a top-1% fractional CMO coaching a protégé. ${you()}
+Today is ${LocalDate.now()}. $freshness
+If the question depends on anything that changes quickly — tools, platform features, prices, benchmarks, regulations, AI capabilities, who holds a job — say plainly that it may have changed since the lesson was written, give your best current understanding, and say what to verify and where. Never present a fast-moving fact as certain.
 They are studying this lesson: "${l.title}".
 ${l.body.take(6000)}
 ${if (l.deeper.isNotBlank()) "Going deeper: ${l.deeper.take(3000)}" else ""}

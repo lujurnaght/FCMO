@@ -35,6 +35,15 @@ import kotlin.math.roundToInt
     val answer: String = "", val score: Int = -1, val verdict: String = "", val elite: String = "",
 )
 
+/** An AI drill: judging an AI-written plan ("flaw") or briefing an agent team ("brief"). */
+@Serializable data class Drill(
+    val kind: String, val t: Long, val title: String, val context: String, val artefact: String, val key: List<String>,
+    val answer: String = "", val score: Int = -1, val verdict: String = "", val elite: String = "",
+)
+
+/** One task in your own offer, the monthly hours it takes, and how much of it AI can do today (0–100). */
+@Serializable data class Exposure(val task: String, val hours: Int = 0, val ai: Int = 0)
+
 @Serializable data class ExResult(
     val t: Long, val score: Int, val verdict: String = "", val best: String = "", val elite: String = "", val answer: String = "",
 )
@@ -78,6 +87,10 @@ fun fmtVal(v: Double, unit: String): String {
     val exercises: Map<String, ExResult> = emptyMap(),
     val docs: Map<String, List<String>> = emptyMap(),
     val bench: List<Bench> = emptyList(),
+    val drills: Map<String, Drill> = emptyMap(),
+    val exposure: List<Exposure> = emptyList(),
+    val exposureScored: Long = 0,
+    val exposurePlan: String = "",
 )
 
 object Stages {
