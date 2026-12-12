@@ -3,7 +3,7 @@ package com.lujurnaght.fractionalcmo
 /** Track: Channels & demand. Where buyers come from — now and after AI. */
 val CHANNELS = Track("channels", "Channels & demand", "Channel fit, demand creation, paid, content, outbound, partners, AI search, experiments.", listOf(
 
-    Lesson("ch1", "Channel-market fit", 5, """
+    Lesson("ch1", "Channel-market fit", 7, """
 Brian Balfour's four fits: product–market, product–channel, channel–model and model–market. A channel works only if it fits how the product is bought and what the business can afford to pay per customer.
 
 Deal size decides most of it. A $500-a-year product can't pay for field sales or events. A $200k contract won't close from a social ad — it needs relationships, account-based work and a sales team. Between those extremes, inbound, outbound, partners and product-led motions each fit a band.
@@ -41,6 +41,23 @@ Elsewhere — Northline (DTC): channel fit tested by contribution margin, not RO
             listOf("Uses deal-size logic", "Grounded in buyer behaviour", "Clear focus", "Credible stop list"),
         ),
         sources = listOf("Brian Balfour — 'Four Fits' essays (Reforge)", "Gabriel Weinberg & Justin Mares — Traction"),
+        deeper = """
+Running a channel review for a client.
+
+1. List every channel currently used and every plausible one (Weinberg and Mares list nineteen traction channels; for B2B add partner ecosystems, marketplaces, communities and AI search).
+2. For current channels, build the economics: spend, pipeline, won revenue, CAC, payback, and trend over four quarters. Note what's measured badly.
+3. Score each plausible channel on the four fits: does it reach the ICP (product–channel), can its cost fit the price and margin (channel–model), does it suit how buyers buy (deal size, buying committee, urgency), and can the company execute it with its team and budget?
+4. Pick the top three for cheap tests: a defined budget, time box (four to eight weeks for fast channels, longer for slow ones like SEO or partnerships), a success threshold set in advance, and a clear owner.
+5. Concentrate on the winner. Put most effort into making one or two channels work well before adding more.
+
+Recognising channel saturation. Signs: rising CPCs or CPMs at flat volume, falling conversion as you widen targeting, more of the same buyers seeing you repeatedly, and diminishing returns on each extra dollar. When a core channel saturates, the next growth comes from a new channel, a new segment, or demand creation to grow the pool — not from more budget in the same place.
+
+Channel concentration risk. If one channel delivers more than about 60–70% of pipeline, the company is exposed to algorithm changes, price rises or policy shifts. Build a second channel before you need it.
+
+Matching channels to growth stage: early companies win with founder-led sales, outbound and one strong inbound channel; growth-stage companies add partners, paid and content at scale; mature companies add brand, events and multiple segment-specific motions.
+
+Common mistakes: testing too many channels at once with too little budget each; judging slow channels on fast timelines; copying a competitor's channels without their economics; and abandoning a working channel because it's 'boring'.
+""".trim(),
         breaks = """
 The 'one or two core channels' rule is for companies finding traction. Larger companies with proven economics often run many channels well, because each segment buys differently. Concentration is a stage, not a permanent law.
 
@@ -50,7 +67,7 @@ And channel–market fit can change suddenly: a platform algorithm, a privacy ch
 """.trim(),
     ),
 
-    Lesson("ch2", "Creating demand vs capturing it", 5, """
+    Lesson("ch2", "Creating demand vs capturing it", 7, """
 Capturing demand harvests intent that already exists: search, review sites, comparison pages, retargeting. It's efficient but capped by how many buyers are in-market. The B2B Institute's widely cited 95:5 rule says only around 5% of B2B buyers are in-market at any moment.
 
 Creating demand builds memory and preference among the other 95%: content, community, podcasts, events, brand campaigns, founder-led social. It pays later — and it's what makes capture cheaper, because buyers already know you when they start searching.
@@ -83,6 +100,25 @@ Elsewhere — Northline (DTC): paid social prospecting was creation; branded sea
             listOf("Split fits stage and runway", "Clear reasoning", "Good creation metrics", "Board-ready explanation"),
         ),
         sources = listOf("The B2B Institute (LinkedIn) — 95:5 rule research", "Les Binet & Peter Field — The Long and the Short of It"),
+        deeper = """
+Designing a balanced demand programme.
+
+Demand creation reaches future buyers with things worth remembering: points of view, education, original data, stories, entertainment, presence in communities. Demand capture converts people already looking: search, review sites, comparison pages, retargeting, demo offers, outbound to accounts showing intent.
+
+Setting the split. There's no universal number. Start from the situation: if capture channels are saturated and costs rising, shift toward creation; if runway is short, keep capture strong and creation lean but consistent. Many B2B companies under-invest in creation (often under 20% of spend); moving toward a more balanced split, like the roughly 50/50 brand/activation balance in the Brand track, usually pays off over 12–24 months.
+
+What good creation looks like in B2B:
+- Ungated, genuinely useful content distributed where buyers spend time (LinkedIn, podcasts, newsletters, communities), not only on your blog.
+- A consistent point of view on the buyer's problem, repeated for months.
+- Founders and experts as voices — people follow people more than logos.
+- Original data (benchmarks, surveys) that others cite.
+
+Measuring it without fooling yourself: self-reported attribution ('how did you hear about us?') on forms and in discovery; branded search and direct traffic trends; share of prospects who've heard of you; engagement from target accounts; and pipeline velocity and win rates for engaged accounts. Look at quarters, not weeks.
+
+Connecting creation to capture. Creation should feed capture: retarget engaged audiences, offer the next step to people who engage repeatedly, and pass account-level signals to sales. The two halves work as a system.
+
+Common mistakes: gating everything (fewer people see it); measuring creation with last-click attribution and then cutting it; creating content for marketers rather than buyers; and inconsistency — a burst of content then months of silence.
+""".trim(),
         breaks = """
 For a company with less than a year of runway, demand creation that pays back in 12–18 months may be a luxury. Capture and direct outreach come first; creation can be a small, consistent presence until cash allows more.
 
@@ -92,7 +128,7 @@ And 'creation' isn't automatically valuable. Content nobody in the ICP reads, or
 """.trim(),
     ),
 
-    Lesson("ch4", "Paid acquisition without burning cash", 6, """
+    Lesson("ch4", "Paid acquisition without burning cash", 8, """
 Paid channels are the fastest way to buy growth — and the fastest way to burn money. Run them like an investor.
 
 Start from economics: the most you can pay per customer comes from gross margin and payback targets, not from the platform's suggested bids. Then carry that number down the funnel. Platforms report cost per lead or per demo, not per customer, so multiply your maximum CAC by the conversion from that step to a closed deal: that's the most a lead or demo is worth. Skip this step and you will happily scale "cheap" leads that never become profitable customers.
@@ -133,6 +169,25 @@ Elsewhere — Northline (DTC): max CAC came from 12-month contribution, not one 
             listOf("Correct economics", "Clear hypothesis", "Angles from real pains", "Firm kill criteria"),
         ),
         sources = listOf("Gabriel Weinberg & Justin Mares — Traction", "Common Thread Collective — paid social and contribution margin writing"),
+        deeper = """
+Running paid acquisition as a system.
+
+Economics first: calculate max CAC from margin and payback, then carry it down to max cost per lead, demo or opportunity using your funnel rates (as in the worked example). Set kill and scale criteria before spending.
+
+Account structure: keep it simple. Separate campaigns by intent (brand, competitor, category, problem), by audience (prospecting vs retargeting) and by offer. Exclude existing customers and open opportunities from prospecting. Over-segmented accounts starve algorithms of data.
+
+Feed the platforms real outcomes. Send qualified-lead, opportunity and closed-won events back to Google, Meta and LinkedIn (RevOps track) so bidding optimises for buyers, not form-fillers.
+
+Creative system: develop angles from customer research (pushes, pulls, anxieties), produce several variants per angle, test in structured batches, retire fatigued creative on a schedule, and keep a library of what worked. On social platforms, creative is now the main lever for reaching the right people.
+
+Measurement: platform reporting overstates impact. Check with CRM pipeline by source, self-reported attribution, and incrementality tests (geo or audience holdouts) for large budgets. Report cost per qualified opportunity and payback, not CTR or platform ROAS.
+
+Scaling: increase budgets gradually (often 15–25% a week) while watching marginal cost per opportunity. When marginal cost passes your maximum, stop scaling — the next dollar is unprofitable even if the average looks fine.
+
+Working with agencies: brief on outcomes and economics (Leading the machine track), insist on account ownership in the client's name, review search terms and placements yourself monthly, and compare agency claims against the CRM.
+
+Common mistakes: optimising for cheap leads; ignoring marginal cost; letting retargeting and brand search inflate results; no exclusions; and judging new channels after two weeks.
+""".trim(),
         breaks = """
 Kill criteria based on cost per lead or demo assume the funnel rates downstream stay constant. A new channel or audience can produce cheaper leads that convert worse. Check the implied CAC from real downstream conversions after a few weeks, not just the front-end cost.
 
@@ -142,7 +197,7 @@ And paid acquisition can be the wrong tool entirely when the category isn't sear
 """.trim(),
     ),
 
-    Lesson("ch5", "Content and SEO that compounds", 6, """
+    Lesson("ch5", "Content and SEO that compounds", 8, """
 Content compounds when it's built around what buyers actually search for and ask — and when it serves sales, not just traffic.
 
 Prioritise by intent, bottom of the funnel first:
@@ -184,6 +239,25 @@ Elsewhere — Crewline: the comparison page "Crewline vs [big platform] for comm
             listOf("Prioritised by intent", "Clear sales job per piece", "Specific to niche", "Right metrics"),
         ),
         sources = listOf("Ross Simmonds — Create Once, Distribute Forever"),
+        deeper = """
+Building content that sells, step by step.
+
+1. Map buyer questions from sales calls, switch interviews, support tickets and search data. Group them by stage: comparing options, solving a specific problem, checking pricing and integrations, learning the basics.
+2. Prioritise by intent and value: comparison and alternatives pages, use-case and problem pages for the ICP's top pains, pricing and integration pages, then education.
+3. Write each page to win the buyer's decision: answer the question directly at the top, be honest about trade-offs, include proof (numbers, quotes, screenshots), and make the next step obvious.
+4. Distribute: share key pieces through LinkedIn, newsletters, communities and sales; repurpose into short posts, videos and sales enablement.
+5. Maintain: update high-value pages quarterly; prune or merge thin content.
+
+Writing for humans, search and AI assistants at once: clear headings that mirror questions; a direct answer in the first paragraph; specific facts and numbers; structured comparisons (tables); consistent naming of your category and audience; author expertise visible. These help buyers skim, search engines understand and AI assistants cite.
+
+Original data as a content moat. A yearly benchmark or survey in your niche earns links, citations, media coverage and sales conversations for months. It's the content competitors can't copy.
+
+Content and sales. Ask sales which questions stall deals and build content that answers them; give reps a library organised by objection and stage; track which pieces appear in won deals.
+
+Measuring: pipeline influenced and sourced by organic, conversion rate of high-intent pages, rankings for priority terms, citations in AI answers, and content use by sales. Traffic is a diagnostic, not a goal.
+
+Common mistakes: publishing volume over quality; AI-generated generic content; topics chosen by keyword volume alone; no distribution; and never updating pages after publishing.
+""".trim(),
         breaks = """
 Bottom-funnel first works when buyers already search for the category and alternatives. In a new category or an unaware market, there may be almost no bottom-funnel searches; education content and distribution come first.
 
@@ -193,7 +267,7 @@ And SEO is changing fast as AI assistants answer more questions directly. Treat 
 """.trim(),
     ),
 
-    Lesson("ch6", "Outbound and account-based for clients", 6, """
+    Lesson("ch6", "Outbound and account-based for clients", 8, """
 For higher-value deals, waiting for inbound is too slow. Outbound and account-based marketing (ABM) go to the best accounts directly.
 
 Outbound done well is research-led and targeted: a tight account list from the ICP, triggers, personalised first lines, multi-touch sequences across channels, and a clear handoff to sales. AI makes research and personalisation cheap — which means generic volume has become worthless and relevance is the only edge.
@@ -233,6 +307,26 @@ Elsewhere — Crewline (PE): one-to-few ABM for 120 commercial contractors with 
             listOf("Tight, sensible cluster", "Valuable asset", "Relevant outreach angle", "Measurable targets"),
         ),
         sources = listOf("Aaron Ross — Predictable Revenue", "Sangram Vajre — Account-Based Marketing for Dummies"),
+        deeper = """
+Running ABM and outbound that work in 2026.
+
+Account selection: start from the ICP and the scoring model (RevOps track). For one-to-one, choose accounts where a win would be strategically important and you can genuinely tailor the approach (often 5–20). For one-to-few, cluster 20–100 accounts with a shared situation (same industry, trigger or tech stack). For one-to-many, use programmatic targeting of a few hundred to a few thousand accounts.
+
+Research the buying committee: the economic buyer, champion candidates, users and technical evaluators. Map existing relationships (customers, investors, partners who know them).
+
+Plays by tier:
+- One-to-one: tailored point of view or mini-diagnostic, executive outreach, custom content, invitations to small events, and coordinated sales and marketing touches.
+- One-to-few: a cluster-specific asset (benchmark for their industry, a playbook for their situation), targeted ads, roundtables, sequences referencing the shared situation.
+- One-to-many: targeted ads, relevant content, and intent-triggered outreach.
+
+Outbound that gets replies: a list built on fit plus triggers, research that produces a true observation and a hypothesis, short messages with an interest-based ask, multi-threading across the committee, and follow-ups that add value. AI is useful for research and drafting; humans should check facts and judge relevance.
+
+Deliverability is infrastructure: separate sending domains, authentication, warm-up, low daily volumes per inbox, list hygiene, and easy opt-out. Poor deliverability silently kills outbound.
+
+Measurement: account coverage (contacts per role), engagement by account, meetings with target accounts, pipeline and win rate in target accounts vs others, and cycle length. Report at the account level, not by lead counts.
+
+Common mistakes: ABM lists too long to personalise; ads-only ABM with no sales coordination; ignoring the buying committee; high-volume generic sequences; and measuring ABM by MQLs.
+""".trim(),
         breaks = """
 ABM needs a defined list of accounts worth the effort. For low-ACV products with thousands of possible buyers, ABM economics rarely work; programmatic demand generation does better.
 
@@ -242,7 +336,7 @@ And outbound can damage the brand. Aggressive multi-channel sequences to the sam
 """.trim(),
     ),
 
-    Lesson("ch7", "Partners, communities and events", 5, """
+    Lesson("ch7", "Partners, communities and events", 7, """
 Some of the best channels borrow trust that already exists.
 
 Partners: companies that serve the same customers with a complementary product or service — software vendors, agencies, consultants, marketplaces. Types: referral partners (send leads), integration partners (your products work together), resellers. Good partnerships have a clear value for the partner (revenue share, a better product for their customers, retention), simple enablement, and one owner on each side.
@@ -274,6 +368,23 @@ Elsewhere — Northline (DTC): the partner channel was a retailer and a trail-ru
             listOf("Right partner choice", "Real value for partner", "Practical enablement", "Measurable target"),
         ),
         sources = listOf("Jay McBain — partnership ecosystem research", "Gabriel Weinberg & Justin Mares — Traction"),
+        deeper = """
+Building a partner channel step by step.
+
+1. Find partners who already serve your ICP and gain from your success: software your customers use (integration partners), agencies and consultants who advise them (referral partners), distributors or resellers in markets you can't reach directly, associations and communities.
+2. Define the value for them clearly: revenue share or referral fees, better outcomes for their clients, a stronger product through integration, content and leads for them.
+3. Start small with a few committed partners. Agree a joint plan: target accounts or segments, co-marketing, referral process, and a quarterly review.
+4. Enable them: a short partner kit (positioning, ideal customer, how to introduce you, a demo or explainer, materials), a simple referral process, fast responses to their leads, and visible credit.
+5. Measure: partner-sourced and partner-influenced pipeline, win rates and cycle times for partner deals, and partner engagement.
+
+Community done right. If you build one, give it a clear purpose that members value without your product (learning, peer support, career growth), consistent programming, and member leaders. If you join existing communities, contribute generously and visibly before ever selling.
+
+Events that produce pipeline. For high-value deals: small curated dinners or roundtables with target buyers and happy customers. For larger conferences: decide in advance which accounts you'll meet, book meetings before the event, run something memorable at the event (a talk, a side event), and follow up within days. Track pipeline per event, not leads scanned.
+
+Partner channel economics. Referral fees or reseller margins are a CAC — compare partner CAC and payback with other channels. Partner deals often close faster and retain better because trust transfers.
+
+Common mistakes: signing many partners and enabling none; partnership agreements with no owner; one-sided value; events chosen by habit rather than evidence; and no follow-up after events.
+""".trim(),
         breaks = """
 Partner channels give you less control: the partner decides how hard to push, and your pipeline depends on their priorities. Don't let a partner become more than a third of pipeline without a contingency.
 
@@ -283,7 +394,7 @@ And events vary hugely by industry. In some trades and regulated professions, on
 """.trim(),
     ),
 
-    Lesson("ch3", "Search after AI", 6, """
+    Lesson("ch3", "Search after AI", 8, """
 More and more buyers ask an AI assistant instead of searching, and AI summaries appear above search results. Being recommended there — sometimes called generative engine optimization (GEO) or AI search optimization — depends on how clearly and consistently the company is described across the web.
 
 What helps:
@@ -320,6 +431,25 @@ Elsewhere — Northline (DTC): asked "most durable rain jacket for long hikes", 
             listOf("Realistic buyer questions", "Covers pages, mentions and consistency", "Measurable", "Practical in 30 days"),
         ),
         sources = listOf("Princeton/Georgia Tech et al. — 'GEO: Generative Engine Optimization' paper (2023)"),
+        deeper = """
+Working on AI search visibility, step by step.
+
+1. Build a question set: 20–40 questions buyers ask when researching your category (from sales calls and search data), including comparison questions ('best X for Y', 'X vs Y', 'alternatives to Z').
+2. Baseline: ask several major AI assistants each question monthly; record whether your client is mentioned, how it's described, which sources are cited, and which competitors appear.
+3. Diagnose: where you're absent or misdescribed, look at the cited sources. Assistants mostly reflect what's on the web — your site, review sites, partner pages, articles, forums and directories.
+4. Fix the sources:
+- Your site: clear pages on what you do, for whom, how you compare, pricing and integrations — consistent wording everywhere.
+- Third parties: review sites, partner directories, industry publications, analyst and comparison articles. Make sure facts about you are accurate and current.
+- Original data and expert content that others cite.
+- Structured, answer-shaped content with direct answers and tables.
+5. Re-measure monthly and track changes alongside self-reported attribution ('found you through ChatGPT' answers).
+
+What this means for planning: AI assistants are becoming a research layer between buyers and websites. Fewer, better-informed visitors arrive; the brand and third-party reputation matter more; and content that simply repeats common knowledge loses value. Budget for third-party presence (reviews, partners, PR) as part of search work.
+
+Tools and services for tracking AI visibility now exist; they're useful for scale, but a manual monthly check on a fixed question set is enough to start and avoids paying for dashboards before you know what matters.
+
+Common mistakes: chasing tricks rather than fixing the facts; ignoring third-party sources; measuring traffic instead of mentions and pipeline; and inconsistent descriptions of the company across its own pages.
+""".trim(),
         breaks = """
 This field changes month to month — how assistants choose sources, how they cite, how much traffic they send. Treat every tactic here as a hypothesis, keep testing, and don't sell clients certainty.
 
@@ -329,7 +459,7 @@ And chasing AI visibility can pull effort from fundamentals. Assistants mostly r
 """.trim(),
     ),
 
-    Lesson("ch8", "Experiments that teach", 5, """
+    Lesson("ch8", "Experiments that teach", 7, """
 A testing culture is how a fractional CMO learns fast without wasting budget. Most "tests" teach nothing because they aren't designed.
 
 Every experiment needs:
@@ -369,6 +499,28 @@ Elsewhere — Northline (DTC): high volume allowed proper A/B tests on product p
             listOf("Hypothesis grounded in research", "Metric near revenue", "Realistic size", "Clear decision rules"),
         ),
         sources = listOf("Sean Ellis & Morgan Brown — Hacking Growth", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments"),
+        deeper = """
+Running experiments that teach you something.
+
+The experiment brief: hypothesis (if/then/because), metric and how it's measured, audience and sample size or duration, the minimum effect worth detecting, success and failure criteria, owner, and dates. Write it before launch; it prevents moving the goalposts later.
+
+Prioritising: score ideas with ICE or a similar method, but weight heavily toward experiments that test the riskiest assumptions in your strategy. A test that could change a big decision is worth more than one that tweaks a button.
+
+Sample size and duration. Use a calculator to estimate how many conversions you need to detect the effect you care about. If the volume is too low, test bigger changes, combine pages, or extend the duration — or accept a directional result and say so.
+
+Kinds of experiments beyond A/B tests:
+- Holdouts: exclude a random group from a programme (email, ads) to measure its real effect.
+- Geo tests: run or pause a channel in some regions and compare.
+- Before/after with controls: compare a change against a similar segment that didn't get it.
+- Painted-door tests: offer something before building it to measure interest.
+- Pricing tests on new customers, carefully, with sales input.
+
+The experiment log: every test, its hypothesis, result, decision and learning. Review it monthly. Over time it becomes a strategic asset — the company's own evidence base.
+
+Culture: celebrate well-designed experiments whatever the result; share learnings with sales and product; and stop experiments that have answered the question rather than letting them run indefinitely.
+
+Common mistakes: peeking and stopping early when results look good; testing trivial changes; running many overlapping tests that interfere; measuring only the immediate conversion and not downstream quality; and not recording failures.
+""".trim(),
         breaks = """
 Many B2B companies don't have the volume for statistically clean A/B tests. Run bigger, bolder changes; use before/after comparisons with care; and accept decisions on directional evidence when waiting for significance would take a year.
 
