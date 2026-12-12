@@ -3,7 +3,7 @@ package com.lujurnaght.fractionalcmo
 /** Track: The role. What a fractional CMO is bought for, and how one operates. */
 val ROLE = Track("role", "The role", "What a fractional CMO is bought for, and how the best ones operate.", listOf(
 
-    Lesson("role1", "What you actually sell", 5, """
+    Lesson("role1", "What you actually sell", 7, """
 Companies hire a fractional CMO when they need senior marketing judgment but can't justify — or can't yet attract — a full-time executive. They are not buying campaigns. They're buying three things:
 
 1. A strategy that holds: who to sell to, why they choose you, where demand comes from, and what to spend.
@@ -39,6 +39,18 @@ Elsewhere — Northline (DTC apparel): the COO asks, "Can you get our ROAS back 
             listOf("Sells decisions and accountability, not activity", "Names the alternative fairly", "Specific to the niche", "Concise and confident"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "Alan Weiss — Million Dollar Consulting"),
+        deeper = """
+How the job shows up week to week. In a typical two-day week, a fractional CMO spends roughly a third of the time on decisions (which bets, which budget moves, what stops), a third on the engine (briefing and reviewing the people, agencies and agents doing the work, removing blockers), and a third on the number (the weekly growth meeting, the CEO one-to-one, reporting and the board). If execution creeps above about a fifth of your time, you're drifting into a senior-marketer role at a CMO's price — and the client will eventually notice.
+
+Choosing the number you own. It should be commercial, measurable monthly, and something marketing substantially influences. For most B2B clients that's qualified pipeline (with an agreed definition), sometimes new ARR jointly with sales. For DTC it's new customers at a target contribution margin, or contribution after marketing. For PE-backed companies it's the marketing lines of the value creation plan, in dollars. Avoid owning lagging numbers you can't move (total revenue in a company with a weak sales team) or vanity numbers (MQLs, traffic).
+
+The three ways engagements go wrong, and what they look like early:
+- The strategist with no engine: beautiful plans, little change after 60 days. Early sign: the team waits for you to do things.
+- The super-marketer: you're writing copy and running campaigns. Early sign: your calendar is full of production work and the CEO starts asking for more output.
+- The adviser without accountability: interesting conversations, no number. Early sign: the monthly review becomes a discussion rather than a decision meeting.
+
+The positioning sentence you can reuse. 'I make your growth predictable: I decide where the money and effort go, I build the team and partners that execute it, and I own the pipeline number with you every week.' Adapt the number to the business model, keep the structure.
+""".trim(),
         breaks = """
 Some clients genuinely need hands as well as a head: a company with no marketer at all and no budget for one. Refusing all execution there can leave a plan nobody runs. The fix is to scope it explicitly (a fixed share of your time on execution, with a plan to hand it off) rather than pretend you only make decisions.
 
@@ -48,7 +60,7 @@ And in some markets the buyer's real alternative isn't a CMO, agency or junior �
 """.trim(),
     ),
 
-    Lesson("role4", "Who buys, and when", 6, """
+    Lesson("role4", "Who buys, and when", 8, """
 Not every company needs a fractional CMO, and selling to the wrong ones wastes months. Learn the buyers and the moments.
 
 The four main buyer types:
@@ -92,6 +104,20 @@ Elsewhere — PE-backed: Crewline's trigger was the acquisition itself. The buye
             listOf("Coherent buyer focus", "Triggers are observable", "Smart places to spot them", "Opening lines fit the moment"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise"),
+        deeper = """
+Reading a buyer's situation in the first conversation. Each buyer type has a typical fear, budget source and success measure:
+- Founder-led, post-fit: fears losing control of the story and wasting money on another marketer who doesn't work out. Budget from revenue. Success: a pipeline that doesn't depend on the founder.
+- VC-backed between rounds: fears missing the metrics for the next raise. Budget from the last round. Success: growth plus efficiency metrics investors accept (payback, magic number).
+- PE-backed: fears missing the value creation plan. Budget can come from the fund's plan. Success: EBITDA and revenue lines in dollars, on time.
+- Profitable bootstrapped: fears spending profit on unproven bets. Budget from cash flow. Success: growth with payback inside a few months.
+Tailor the first conversation to the fear, not just the company size.
+
+Timing matters more than targeting. The same company can be a poor prospect in March and an ideal one in June because a trigger arrived — a new round, a departure, a missed quarter. That's why the outreach system in the Pipeline track tracks triggers, and why staying in light contact with good-fit companies for months pays off.
+
+Who signs and who influences. In founder-led companies, the founder signs alone. In VC-backed companies, a board member often influences (and sometimes introduced you). In PE-backed companies, the CEO signs but the operating partner's view is decisive — get both in the second conversation. In larger bootstrapped businesses, the finance lead often decides whether the fee is justified. Map this early so you don't present a proposal to someone who can't say yes.
+
+A quick qualification grid for your own pipeline: buyer type, trigger, who signs, budget source, and the measure of success. If you can't fill in three of the five after the first call, the opportunity is premature.
+""".trim(),
         breaks = """
 The buyer types are a starting map, not a law. Some of the best fractional clients are odd ones: a family-owned manufacturer, a professional-services partnership, a non-profit with earned revenue. If they have a real growth problem, budget and authority to act, they qualify.
 
@@ -101,7 +127,7 @@ Pre-revenue companies are usually poor fits — but a well-funded pre-launch com
 """.trim(),
     ),
 
-    Lesson("role2", "The shapes of an engagement", 5, """
+    Lesson("role2", "The shapes of an engagement", 7, """
 Four shapes, each with its own economics:
 
 - Diagnostic: two to four weeks, fixed fee, ends in a written diagnosis, a 90-day plan and a board narrative. Your front door.
@@ -139,6 +165,21 @@ Elsewhere — Northline (DTC): an interim shape fit better than a retainer. The 
             listOf("Responsibilities, not hours", "Measurable target", "Clear cadence", "Realistic terms"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting", "Blair Enns — Pricing Creativity"),
+        deeper = """
+Designing each shape so it works.
+
+Diagnostic: fixed scope (typically two to four weeks), fixed price, a defined data request and interview list, and a fixed output (one-page diagnosis, three bets, a 90-day plan, a board slide). Price it so it's an easy decision but not trivial — clients value what they pay for. Always end with the retainer offer in the readout.
+
+Retainer: scope by responsibilities and outcomes (owns the growth plan and pipeline number; runs the weekly growth meeting; manages the agencies and marketer; reports monthly to the CEO and quarterly to the board), with an agreed rhythm of days. Minimum term (often three months) because nothing meaningful happens in four weeks; monthly thereafter with notice.
+
+Interim: closer to full-time, usually three to five days a week for three to nine months, with a defined end — typically when a permanent leader is hired. Higher fee, fewer other clients. Agree early who owns hiring the replacement (ideally you).
+
+Advisory: a few hours a month — a monthly session with the CEO or head of marketing, review of plans and key decisions, async questions. No ownership of the number. Ideal step-down after a retainer or for companies with a capable internal leader.
+
+Moving between shapes deliberately. The healthiest client relationships move: diagnostic → retainer → interim cover during a hire → advisory. Each move should be proposed by you, at the right moment, with a reason tied to the client's situation — not triggered by the client cutting costs.
+
+Writing scope so it survives. List what's included, what's explicitly not (execution, copywriting, campaign management), how new requests are handled (trade-off conversation), and the review point (day 90). Scope disputes come from vagueness, not from bad clients.
+""".trim(),
         breaks = """
 Leading with a diagnostic can lose deals when the buyer is in a hurry and already trusts you — a warm referral, a returning client, a PE operating partner who's seen your work. Offering a diagnostic there can feel like a delay. Fold it into the first month of the retainer instead.
 
@@ -148,7 +189,7 @@ And the 'healthy mix' depends on your life and market. Some top fractionals run 
 """.trim(),
     ),
 
-    Lesson("role5", "Operating a fractional practice", 5, """
+    Lesson("role5", "Operating a fractional practice", 7, """
 You're running a small business, not just doing marketing. The best fractionals treat their practice with the same discipline they bring to clients.
 
 Capacity: most fractional CMOs can serve three or four retainer clients well at once. More than that and quality drops — and quality is your only marketing. Price so that three clients reach your income target.
@@ -184,6 +225,20 @@ Elsewhere — a services-firm client: a 40-person accounting firm wanted the fra
             listOf("Realistic capacity", "Protected prospecting and thinking time", "Clear boundaries", "Arithmetic consistent"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting", "David C. Baker — The Business of Expertise"),
+        deeper = """
+Designing your week. A common pattern with three retainers: two fixed client days each (Mon–Tue, Wed–Thu, or split half-days), with Friday for your own business — pipeline, content, the weekly review and learning. Protect at least half a day a week for prospecting even when full; the pipeline you build now is next quarter's income.
+
+Capacity is attention, not hours. The real limit isn't calendar time, it's how many companies you can hold in your head well enough to make good calls: their numbers, their people, their politics. When you start confusing clients' details, or a client's weekly meeting feels like a status update you haven't prepared for, you're over capacity — even if hours look fine.
+
+Cash discipline. Invoice monthly in advance; keep three to six months of expenses as a buffer; set aside tax as you go; track your effective day rate (monthly income ÷ days actually worked, including unbilled work). A falling effective day rate is the early warning of scope creep or underpricing.
+
+Protecting quality across clients:
+- A consistent operating system: the same dashboard structure, meeting templates, decision log and planning cycle for every client.
+- A short written status per client each week (three lines: progress, risk, decision needed) — it forces clarity and makes the CEO update easy.
+- A quarterly self-review: for each client, would they rehire you today? If not, what would change that?
+
+The business admin that matters most. A proper contract with liability limits, notice and IP terms; professional liability insurance where it's standard; a separate business account; and a simple CRM for your own pipeline. Set it up once, review annually.
+""".trim(),
         breaks = """
 Three or four retainers is a guide for full-scope CMO work at two days a week. Lighter advisory clients can number many more; an interim role may be your only client. Count load in days and attention, not logos.
 
@@ -193,7 +248,7 @@ And the admin list (entity, contract, insurance) varies by country. What's stand
 """.trim(),
     ),
 
-    Lesson("role6", "Running the diagnostic", 7, """
+    Lesson("role6", "Running the diagnostic", 9, """
 The diagnostic is where clients decide whether you're the real thing. Run it like a method, not a chat.
 
 Week 1 — evidence.
@@ -235,6 +290,21 @@ Elsewhere — Northline (DTC) diagnosis: What: revenue +4% while paid social spe
         ),
         template = "diagnosis",
         sources = listOf("Richard Rumelt — Good Strategy Bad Strategy (diagnosis)", "Rob Fitzpatrick — The Mom Test (customer interviews)"),
+        deeper = """
+Running the three weeks well.
+
+Before day one: send the data request (12–24 months of spend by channel, CRM export of opportunities with source and stage dates, revenue and churn by customer, pricing and discount data, current dashboard, team and agency list) and book every interview. Diagnostics stall on access, not analysis.
+
+Interviews: the same core questions for every internal interview (what's working, what isn't, why do customers buy, why do we lose, what would you change, what's been tried) so you can compare answers. Listen for contradictions between people — they usually point at the real problem. For customers, use switch-interview questions from the Positioning track.
+
+Analysis: build three things whatever the company — the funnel with conversion rates and velocity by stage; the channel view (spend, pipeline, revenue, payback); and the customer view (who stays, who expands, who churns, and why). Most diagnoses come from comparing these three with what people said in interviews.
+
+The diagnosis: one page, in plain language. Lead with the single most important finding. Every claim has evidence. Quantify the cost in money where you can. Three bets, each with what it will take and how you'll know it's working.
+
+The readout: present to the CEO first, privately, then to the leadership team if the CEO wants. Expect pushback on the uncomfortable findings and stay with the evidence. Close with the 90-day plan and the retainer offer.
+
+Common mistakes: boiling the ocean (thirty findings, no priority); confusing symptoms with causes ('not enough leads' when the problem is conversion); recommending what you like to do rather than what the evidence says; and skipping customer interviews because the CRM data seems sufficient.
+""".trim(),
         breaks = """
 Some companies can't give you the data the method assumes: no CRM history, broken analytics, a founder who won't share the P&L. Run the diagnostic anyway, but say what the evidence can and can't support, lean harder on interviews and self-reported attribution, and make 'fix the data' one of the bets.
 
@@ -244,7 +314,7 @@ And the CEO won't always say 'that's exactly it'. Sometimes the honest diagnosis
 """.trim(),
     ),
 
-    Lesson("role3", "The first 90 days", 6, """
+    Lesson("role3", "The first 90 days", 8, """
 Days 1–30: listen and diagnose. If you ran a diagnostic, you're ahead; if not, do its work now. Record the baseline numbers on day one — you can't prove improvement without them.
 
 Days 31–60: decide and win early. Confirm positioning, ICP, the two or three bets, budget and metrics. Ship one or two quick wins that earn trust: kill wasted spend, fix the leakiest funnel step, add qualification to the demo form, rewrite the confusing headline. Quick wins should save money or fix leaks — not add work.
@@ -279,6 +349,19 @@ Elsewhere — Crewline (PE-backed): the 90 days compressed into a 100-day plan w
         ),
         template = "plan90",
         sources = listOf("Michael Watkins — The First 90 Days"),
+        deeper = """
+Days 1–30 in practice. Week one: meet everyone, get access, read everything, and record the baseline (the ten numbers from the Leading the machine track, even if some are rough). Weeks two and three: interviews and analysis if no diagnostic was done; otherwise, validate the diagnostic's findings with the team. Week four: present your read and the proposed bets to the CEO, and agree the first quick win.
+
+Days 31–60: install the weekly growth meeting with a simple dashboard, ship the quick win and report it in money, start the first bet with a named owner and a 30-day checkpoint, and agree definitions with sales. By day 60 the team should feel that decisions get made faster than before you arrived.
+
+Days 61–90: second and third bets underway, agency and team decisions made (who stays, what changes), the monthly CEO review established, and the first board slide drafted. Prepare the day-90 review: baseline vs now, what worked, what didn't, what you'd change, next quarter's bets.
+
+The politics of the first 90 days. You'll meet people who feel threatened (a marketer who wanted the top job, a sales leader who blames marketing, an agency that fears replacement). Meet them early, ask for their view, give credit publicly, and make them part of the plan where you can. Many fractional engagements fail on relationships, not strategy.
+
+What to say no to early: new campaigns before the diagnosis, rebrands, tool purchases, and big hires before the plan is clear. What to say yes to: anything that saves money, fixes a leak, or gives you better data — those build trust without locking in decisions you may regret.
+
+The test at day 90: could the CEO explain your plan and the numbers to the board without you in the room? If yes, you've installed the machine.
+""".trim(),
         breaks = """
 If you ran a thorough diagnostic before the retainer, days 1–30 shouldn't repeat it. Move straight to deciding and winning early; use the first month to install cadence and ship the first bet.
 
@@ -288,7 +371,7 @@ And the 'install the machine by day 90' goal assumes a team exists. If there's n
 """.trim(),
     ),
 
-    Lesson("role7", "Thinking like an owner of the number", 5, """
+    Lesson("role7", "Thinking like an owner of the number", 7, """
 The difference between a marketing director and a CMO is ownership. A director delivers campaigns; a CMO owns a commercial outcome and the trade-offs needed to reach it.
 
 Speak revenue, not marketing. Founders and boards think in pipeline, revenue, margin and cash. Translate everything: not "brand awareness grew" but "we're now in 40% of shortlists in our category, up from 15%, and win rate rose with it."
@@ -323,6 +406,21 @@ Elsewhere — Northline (DTC): "brand awareness grew" became "new-customer contr
             listOf("Commercially honest", "Evidence-based", "Revenue language", "Keeps the relationship constructive"),
         ),
         sources = listOf("Richard Rumelt — Good Strategy Bad Strategy", "Annie Duke — Thinking in Bets"),
+        deeper = """
+Ownership in practice: the three behaviours that separate CMOs from senior marketers.
+
+1. You report the number before anyone asks. Every week, you send or present pipeline against target, what changed and why, and what you're doing about it. When the number is bad, you're the first to say so, with a plan.
+
+2. You make trade-offs explicit. Every yes has a cost: budget, people's time, focus. When the CEO adds a priority, you say what moves down. When sales wants more leads, you say what quality or cost it implies. Senior marketers try to do everything; CMOs choose.
+
+3. You think across functions. Pipeline problems often sit in sales follow-up, pricing, product gaps or customer success. A CMO who stays inside marketing's boundaries can't own a commercial number. Raise cross-functional issues with evidence and a proposal, respectfully, through the CEO when needed.
+
+Decision-making under uncertainty, step by step: define the decision and its deadline; list the options (including doing nothing); state what you believe and how confident you are; identify the cheapest test that would change your mind; decide, record it in the decision log with a checkpoint, and move on. Revisit at the checkpoint with the data, not with feelings.
+
+Revenue language: translate everything. Not 'engagement up 40%' but 'meetings with target accounts up 40%, worth about $300k of pipeline at our conversion rates'. Not 'brand awareness' but 'known prospects close at twice the rate'. If you can't translate an activity into revenue logic, question whether it deserves budget.
+
+Executive presence comes from preparation and calm. Know your numbers to one decimal place, anticipate the three hardest questions before every meeting, keep answers short, and when you don't know, say so and say when you'll know. Calm under pressure is a skill: it's mostly the result of having prepared for the pressure.
+""".trim(),
         breaks = """
 "Decide with incomplete data" can become an excuse for not getting data you could easily have. If a decision is expensive and hard to reverse, spending two weeks on a test or a few customer interviews is ownership, not indecision.
 

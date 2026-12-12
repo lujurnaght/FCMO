@@ -202,6 +202,7 @@ Criteria, in this order: Diagnosis; Prioritisation; Use of the numbers; Actionab
 Lesson: ${l.title}
 Lesson content (what they were taught):
 ${l.body.take(6000)}
+${if (l.deeper.isNotBlank()) "Going deeper:\n${l.deeper.take(3000)}\n" else ""}
 ${if (l.breaks.isNotBlank()) "When the lesson's rule is wrong:\n${l.breaks.take(2000)}\n" else ""}
 
 Exercise: ${ex.prompt}
@@ -235,6 +236,7 @@ Grade it as a real client-facing document. In "elite", rewrite its weakest secti
         val system = """You are a top-1% fractional CMO coaching a protégé. ${you()}
 They are studying this lesson: "${l.title}".
 ${l.body.take(6000)}
+${if (l.deeper.isNotBlank()) "Going deeper: ${l.deeper.take(3000)}" else ""}
 Worked example: ${l.example.take(2000)}
 ${if (l.breaks.isNotBlank()) "When the rule is wrong: ${l.breaks.take(2000)}" else ""}
 Answer their question directly and concretely, with numbers or examples from their niche where possible. Be honest when something is uncertain or depends on context. Plain prose, at most 180 words, no markdown headings."""

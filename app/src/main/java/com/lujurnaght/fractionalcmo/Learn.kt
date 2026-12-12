@@ -101,6 +101,14 @@ fun LessonScreen(id: String, nav: Nav) {
             Text(p.trim(), style = T.body)
             Gap(16)
         }
+        if (l.deeper.isNotBlank()) {
+            Label("Going deeper", color = P.ink)
+            Gap(12)
+            l.deeper.split("\n\n").forEach { p ->
+                Text(p.trim(), style = T.body)
+                Gap(16)
+            }
+        }
         if (l.example.isNotBlank()) {
             Column(Modifier.fillMaxWidth().background(P.sheet, Sharp).border(1.dp, P.rule, Sharp).padding(18.dp)) {
                 Label("Worked example", color = P.ink)

@@ -7,6 +7,8 @@ data class Lesson(
     val example: String = "", val exercise: Exercise? = null, val template: String? = null, val sources: List<String> = emptyList(),
     /** When the lesson's rule fails: the exceptions a senior operator knows. */
     val breaks: String = "",
+    /** Applying it at a senior level: the steps, the nuance, the mistakes. */
+    val deeper: String = "",
 )
 data class Track(val id: String, val title: String, val blurb: String, val lessons: List<Lesson>)
 
