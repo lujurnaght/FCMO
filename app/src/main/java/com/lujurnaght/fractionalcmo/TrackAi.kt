@@ -3,7 +3,7 @@ package com.lujurnaght.fractionalcmo
 /** Track: Irreplaceable. The edge when execution is nearly free. */
 val AI_TRACK = Track("ai", "Irreplaceable", "What AI takes, what it can't, your agent stack, your moat, and judgment as practice.", listOf(
 
-    Lesson("ai1", "What AI takes, and what it can't", 5, """
+    Lesson("ai1", "What AI takes, and what it can't", 7, """
 AI is collapsing the cost of execution: first drafts, research, analysis, ad variations, reporting, translation, design options. Anyone who sells production by the hour is being repriced.
 
 What it doesn't own:
@@ -39,6 +39,22 @@ Elsewhere — Northline (DTC): AI took over creative variant production (dozens 
             listOf("Honest audit", "Clear AI-proof elements", "Sharper offer line", "Still sellable"),
         ),
         sources = listOf("Ajay Agrawal, Joshua Gans & Avi Goldfarb — Prediction Machines"),
+        deeper = """
+Re-auditing your offer every six months.
+
+1. List every activity in a typical month with a client, with hours.
+2. For each, ask: could an agent workflow do 80% of this well today, with my review? Be honest — research briefs, first drafts, reporting commentary, variant production and data preparation usually qualify in 2026.
+3. Move that work to workflows (Run an agent stack) and reinvest the time in the parts AI doesn't own: decisions, the CEO relationship, the team, cross-functional influence, buyer and partner relationships.
+4. Update how you sell: 'a CMO's judgment with a team's output', with examples of what your workflows deliver for clients.
+
+The repricing risk. Clients increasingly know what AI can produce. If your proposals describe deliverables (a plan document, content calendars, reports), they'll be compared with what an agent can generate in an afternoon. Describe outcomes and ownership instead: the number you own, the decisions you'll make, the team you'll build.
+
+What stays scarce. Buyers' trust in a person who's accountable; the ability to make a CEO change their mind; knowing which of ten plausible plans fits this company's people, cash and timing; and relationships with buyers, partners and investors. These become more valuable as everything else gets cheaper.
+
+Using AI to be more of a CMO, not less: faster diagnostics (more evidence in less time), more options considered before deciding, better-prepared board meetings, and more time with customers and the team.
+
+Common mistakes: hiding AI use from clients (be open about it and about your review); competing on production volume; and assuming your judgment can't be improved by AI-assisted research and challenge.
+""".trim(),
         breaks = """
 The line between what AI can and can't do moves fast. Parts of 'judgment under ambiguity' — synthesising research, generating options, stress-testing plans — are increasingly AI-assisted. Re-audit your offer every six months, not once.
 
@@ -48,24 +64,27 @@ And some clients will reasonably choose cheaper AI-heavy options for execution-h
 """.trim(),
     ),
 
-    Lesson("ai2", "Run an agent stack", 6, """
-Build reusable workflows so you can deliver like a team. The stack is your leverage and part of your moat.
+    Lesson("ai2", "Run an agent stack", 8, """
+By late 2026 the question for marketing leaders isn't whether to use AI, it's how to redesign the work around it. BCG's 2026 survey of 300 CMOs found the leaders deploying agents across whole workflows — strategy development, insights, briefing, content creation, activation and optimisation — and pairing them with human oversight rather than letting them run unattended. Salesforce's tenth State of Marketing report found most marketing organisations use AI in some form, but only a small minority run genuinely agentic workflows yet. That gap is your opportunity: a fractional CMO who can install working agent workflows delivers like a team.
+
+What an agent workflow is: a defined job with inputs, steps, tools it can use (search, the CRM, analytics, a document store), a human review gate, and a log of what it did. It is not a chat window you type into when you remember.
 
 Core workflows for a fractional CMO:
-- Research: company, market and competitor briefs; ICP account research with triggers.
-- Customer insight: summarising interview and call transcripts into pains, quotes and objections.
-- Content operations: drafts from your outlines and voice, repurposing one asset into many.
-- Reporting: pulling numbers, drafting weekly commentary for your review.
-- Outreach: personalised first lines from research, for you to edit.
-- QA: checking pages and ads against the messaging hierarchy.
+- Research: account and market briefs with triggers; competitor tracking from websites, pricing pages, job posts and reviews.
+- Customer insight: turning call recordings, interviews and reviews into pains, quotes, objections and buying triggers, refreshed weekly.
+- Content operations: drafts from your outlines and the client's voice guide; repurposing one strong asset into many formats; checking every page against the messaging hierarchy.
+- Creative production: variants per angle for paid social and search, briefed from customer language.
+- Reporting: pulling the ten numbers, flagging anomalies and drafting commentary for your review.
+- Outreach research: first-pass account research and draft first lines — reviewed before anything is sent (see the outbound lesson).
 
-Principles:
-- You own the inputs: strategy, voice, data, and the brief. Garbage in, polished garbage out.
-- Review everything against the brief, like an agency's work. Verify every fact.
-- Document each workflow — prompt, inputs, review checklist — so it's repeatable and teachable to the client's team.
-- Respect confidentiality: know what client data can go into which tools, and get agreement.
+Design principles:
+- Data first. The constraint on most agent work in 2026 is access to clean, connected data, not model quality. Fix CRM fields, naming and access before automating on top of them.
+- Human gates where judgment or reputation is at stake: anything customer-facing, anything with numbers going to the CEO or board, anything that commits money.
+- Evaluation: keep a small set of test inputs with known good outputs for each workflow and re-run them when models or prompts change.
+- Documentation: inputs, steps, tools, review checklist and owner for each workflow — so it's repeatable, teachable to the client's team, and part of your method.
+- Confidentiality: agree in writing what client data may go into which tools.
 
-Measure the gain: hours saved and quality maintained. That's what lets you serve three clients at a high standard.
+Measure it like any investment: hours saved, cycle time (brief to live), output quality against your checklist, and — the real test — whether the bets move faster.
 """.trim(),
         listOf(
             "Build and document one workflow a week.",
@@ -87,7 +106,7 @@ Elsewhere — a PE workflow: "channel P&L builder". Inputs: 24 months of spend e
             "Design one agent workflow you'd use with clients in your niche: inputs, steps, output, review checklist, and the time it saves.",
             listOf("Valuable use case", "Clear inputs and outputs", "Real review step", "Realistic time saving"),
         ),
-        sources = listOf("Ethan Mollick — Co-Intelligence"),
+        sources = listOf("BCG — How CMOs are Moving Agentic Marketing from Illusion to Reality (2026)", "Salesforce — State of Marketing, 10th edition", "Supermetrics — 2026 Marketing Data Report"),
         breaks = """
 Client data rules can be strict: some contracts forbid any client data in third-party AI tools; regulated industries (health, finance) have specific requirements. Agree in writing what's allowed before building workflows on client data.
 
@@ -97,23 +116,21 @@ And automation can remove the learning. If you never read the call transcripts y
 """.trim(),
     ),
 
-    Lesson("ai4", "AI in the client's marketing", 5, """
-Clients will ask you what to do about AI. A top CMO has a clear, practical answer — neither hype nor dismissal.
+    Lesson("ai4", "AI in the client's marketing", 8, """
+Every client will ask what to do about AI. A top CMO answers with an operating plan, not a list of tools.
 
-Where it creates value now:
-- Research and insight at speed (markets, competitors, customer conversations).
-- Content operations: more variants, faster, with human editing for quality and voice.
-- Personalisation at scale in outbound, email and landing pages.
-- Analysis and reporting: faster answers from data, drafted commentary.
-- Customer-facing assistants for support and qualification, where accuracy can be controlled.
+Where the market is: most marketing teams now use AI somewhere; far fewer have redesigned workflows around agents, and many report that integration is unfinished. BCG's 2026 CMO research describes the shift as a reset of the marketing operating model — and expects agencies to carry less of the creative and media work as companies bring agent-assisted production in-house. Meanwhile buyers have changed how they research (AI assistants now shape B2B shortlists), so AI affects both how marketing works and how customers find you.
 
-Where it creates risk:
-- Generic content that sounds like everyone else and erodes the brand.
-- Errors and invented facts published under the company's name.
-- Data and privacy problems from careless use of customer data.
-- Over-automation that removes the human touch buyers value.
+A practical client AI plan has five parts:
+1. Use cases tied to the plan's bets. Pick two or three where speed or scale clearly helps: customer insight from calls and reviews, creative variants for the core paid channel, lifecycle and outbound research, reporting. Avoid AI projects with no link to a commercial number.
+2. Data foundations. Clean CRM fields, consistent naming, connected analytics, a voice and messaging guide the tools can use. Without these, agents produce confident nonsense.
+3. Governance. What data may go where; review rules for customer-facing output; disclosure where rules require it; who approves new tools. Get legal input for regulated industries.
+4. People and skills. Train the team to brief, review and improve AI output; redefine roles so people own outcomes and quality rather than production volume; decide what stays in-house and what agencies still do.
+5. Measurement. Output (volume, speed), quality (review pass rate, brand consistency), and outcomes (conversion, pipeline, cost per opportunity) — compared with the pre-AI baseline.
 
-Your approach: pick two or three use cases tied to the plan's bets, set quality standards and review rules, train the team, and measure output and outcomes. Plus the strategic layer — how buyers in this market use AI to research and choose, and what that means for positioning and channels (see "Search after AI").
+The strategic layer: how buyers in this market use AI assistants and agents to research and choose, and what that means for positioning, content, reviews and channels (see "Search after AI" and "When the buyer is an AI agent").
+
+Risks to manage: generic content that erodes the brand; published errors; privacy breaches; over-automation of conversations buyers want with humans; and spending on tools before fixing the data and the process.
 """.trim(),
         listOf(
             "Pick two or three AI use cases tied to the plan.",
@@ -134,7 +151,7 @@ Elsewhere — Crewline: the AI plan included a customer-facing assistant for sup
             "Write a one-page AI plan for a client in your niche: three use cases tied to their goals, the rules, and how you'll measure value.",
             listOf("Use cases tied to goals", "Real governance rules", "Measurable", "Balanced, not hype"),
         ),
-        sources = listOf("Ethan Mollick — Co-Intelligence", "Ajay Agrawal, Joshua Gans & Avi Goldfarb — Power and Prediction"),
+        sources = listOf("BCG — How CMOs are Moving Agentic Marketing from Illusion to Reality (2026)", "BCG & Global Marketing and Media Alliance — CMO survey on agentic AI (2026)", "Salesforce — State of Marketing, 10th edition"),
         breaks = """
 Some clients are behind and some are ahead. A company with no data, no documented brand voice and no processes will get little from AI until those foundations exist; a technically sophisticated client may already be ahead of your advice. Calibrate to where they are.
 
@@ -144,7 +161,7 @@ And don't let AI become the strategy. 'Use AI' is a capability, not a plan; it s
 """.trim(),
     ),
 
-    Lesson("ai5", "Building your moat", 5, """
+    Lesson("ai5", "Building your moat", 7, """
 When execution is cheap, your moat is what others can't easily copy.
 
 Five sources of a durable edge:
@@ -180,6 +197,26 @@ Elsewhere — a PE-focused moat: a named method ("Commercial 100"), benchmarks f
             listOf("Memorable, coherent method", "Useful benchmarks", "Compounding plan", "Niche-specific"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "Blair Enns — The Win Without Pitching Manifesto"),
+        deeper = """
+Building your moat deliberately, one engagement at a time.
+
+After every engagement (or every quarter for long ones), add to at least two of these:
+- Method: refine your diagnostic and operating templates with what you learned; update the playbook.
+- Data: add the client's anonymised numbers to your benchmarks (conversion rates, cost per opportunity, price realisation, payback) with consistent definitions.
+- Proof: a case study, testimonial or reference.
+- Relationships: the CEO, the team, the investors and partners you met — stay in touch.
+- Reputation: a talk, post or article built on what you learned (anonymised).
+
+Benchmarks as a product. With data from ten or more similar companies, you can tell a new client what 'normal' looks like at their stage — and where they're off. That's valuable in sales conversations, diagnostics and content. Keep definitions consistent, sample sizes visible, and identities protected (Scaling track: conflicts and confidentiality).
+
+A named method. A simple, memorable name for your approach (and for your diagnostic) makes you easier to remember, refer and buy. The substance behind it must keep improving.
+
+Why this matters more with AI: generic knowledge is available to everyone, instantly. What can't be copied is your specific evidence, your track record, your relationships and the judgment built from many similar situations.
+
+Reviewing your moat yearly: what do clients say they hired you for? What do referrers say about you? What would a competitor need to replicate your position? Invest in the weakest part.
+
+Common mistakes: treating each client as a one-off; not recording data consistently; case studies left unwritten; and relationships that fade after the engagement ends.
+""".trim(),
         breaks = """
 Benchmarks from a handful of clients can mislead — small samples, different definitions. Publish them only when you have enough companies and state the sample size and definitions.
 
@@ -189,7 +226,7 @@ And moats protect a business, but they aren't the goal for everyone. A fractiona
 """.trim(),
     ),
 
-    Lesson("ai3", "Taste and judgment as practice", 5, """
+    Lesson("ai3", "Taste and judgment as practice", 7, """
 Taste and judgment are skills, and skills are trained.
 
 Taste is trained by exposure and critique: study great campaigns, positioning and pages in and beyond your niche; write short teardowns (what works, what doesn't, what you'd change); keep a swipe file of the best examples.
@@ -222,12 +259,152 @@ Elsewhere — a judgment journal entry from Northline: "Predict: excluding past 
             listOf("Sharp observations", "Actionable changes", "Clear prediction with confidence", "Taste evident"),
         ),
         sources = listOf("Annie Duke — Thinking in Bets", "Anders Ericsson & Robert Pool — Peak"),
+        deeper = """
+A weekly practice routine for judgment and taste (about two hours).
+
+1. Predictions (20 minutes): write two or three predictions about live decisions — a test result, a deal outcome, a channel's performance next month — with a confidence level and your reasoning. Review last month's predictions: were you calibrated (do your 70% predictions come true about 70% of the time)?
+2. Teardowns (30 minutes): analyse one piece of marketing in your niche (a homepage, a campaign, a launch, a pricing page) against the frameworks you use. What works, what doesn't, what would you change, and why?
+3. Swipe file (15 minutes): save examples that impressed you, with a note on why.
+4. Case practice (30 minutes): one daily case or sparring session in this app, then compare your answer with the elite answer and note the gap.
+5. Real feedback (as available): ask a client, a peer or a mentor for blunt feedback on one decision or document.
+
+Decisions as bets. Annie Duke's idea: judge decisions by the quality of the reasoning and information at the time, not by outcomes alone. Over many decisions, good reasoning wins; in single cases, luck can mislead. Record your reasoning so you can tell the difference later.
+
+Learning from outcomes properly: when a bet works or fails, ask what you knew, what you could have known, how you reasoned, and what luck did. Change your approach only for lessons that hold beyond this case.
+
+Taste in a niche: study the best work in your clients' categories and in adjacent ones. Taste develops from exposure plus critique — looking closely and explaining why something works.
+
+Common mistakes: practising only what's comfortable; never checking predictions; learning from single outcomes; and confusing confidence with calibration.
+""".trim(),
         breaks = """
 Prediction journals work only with honest recording before outcomes are known. Writing predictions after the fact, or vaguely ('this might help'), teaches nothing. Be specific and dated.
 
 Taste trained on award-winning work can drift away from what your buyers respond to. Balance the swipe file with evidence of what actually worked in your niche.
 
 And deliberate practice in an app is a simulation. The AI panel's 'elite answer' is a good model, not the truth; compare it with real outcomes and real mentors' feedback when you can.
+""".trim(),
+    ),
+
+    Lesson("ai6", "AI in outbound and sales: what actually works", 8, """
+Outbound is where AI promised the most and where the backlash came fastest. The first generation of autonomous "AI SDRs" multiplied volume — and buyers noticed. Outreach's 2026 benchmarks show positive reply rates falling from about 2.1% for human outreach to about 1.3% for AI-assisted or autonomous outreach, and industry analyses report that a large share of AI SDR pilots (estimates run from 40% to 60%) were shut down within 90 days because of poor results, deliverability damage or compliance risk.
+
+But the picture isn't simply "AI doesn't work". Hybrid setups — AI doing research, list-building and drafting, humans handling relevance checks and conversations — have cut the cost per qualified opportunity sharply in several datasets (one 2026 analysis found it roughly halved, from about $487 to about $224). And some companies report strong results from AI agents running narrow, well-defined jobs with heavy human attention: re-engaging lapsed customers, following up inbound leads, recovering ghosted deals.
+
+Where AI helps:
+- Signals and lists: finding accounts with real triggers (hiring, funding, technology changes, engagement with your content).
+- Research: account and buying-committee briefs in minutes instead of an hour.
+- Drafting: first versions of notes and follow-ups for a human to sharpen.
+- Inbound speed: instant, accurate responses and booking for inbound leads, with clear handoff to people.
+- Re-engagement: lapsed customers, old opportunities, webinar attendees — where there's an existing relationship.
+- Coaching: call analysis and feedback that makes human sellers better.
+
+Where it backfires:
+- Named-account, senior-buyer outreach: analyses consistently find AI reply rates collapse on C-level and named-account work, where relevance and credibility matter most.
+- Volume for its own sake: more sends into crowded inboxes lowers reply rates for everyone and damages domains.
+- Unreviewed facts: one invented detail about a prospect destroys credibility.
+- Conversations: buyers increasingly detect and dislike talking to an agent pretending to be a person.
+
+A useful rule from 2026 practice: draw a "reply line". Everything before the reply — signal detection, research, list-building, drafting, scheduling — can be heavily automated with review. Everything after the reply — the conversation, discovery, negotiation — stays human.
+
+For a fractional CMO, the job is to design the hybrid: which signals trigger outreach, what the agents research and draft, what a human checks, volume limits that protect deliverability, and the metrics that matter (positive reply rate, meetings held, pipeline and win rate — not messages sent).
+""".trim(),
+        listOf(
+            "Automate before the reply line (signals, research, drafts); keep conversations human.",
+            "Measure positive replies, meetings and pipeline — never messages sent.",
+            "Keep senior and named-account outreach hand-crafted; use agents for research there.",
+        ),
+        listOf(
+            QA("A client replaced two SDRs with an AI SDR. Volume is up 6×, meetings are down. What happened and what do you do?", "Volume without relevance: reply rates fell and domains may be damaged. Move to a hybrid — signal-based lists, AI research and drafts, human review and conversations — with volume limits."),
+            QA("What is the 'reply line'?", "Automate everything before a prospect replies (signals, research, drafting, scheduling); keep everything after the reply human."),
+            QA("Where do AI SDR results typically collapse?", "On named-account, senior (C-level) outreach, where relevance and credibility matter most."),
+            QA("Name three outbound jobs where AI agents work well with an existing relationship.", "Re-engaging lapsed customers, following up inbound leads quickly, and recovering old or ghosted opportunities."),
+            QA("Which metrics judge an AI-assisted outbound programme?", "Positive reply rate, meetings held, qualified pipeline, win rate and domain health — not volume."),
+        ),
+        example = """
+ShiftWell tried an autonomous AI SDR for a quarter: 9,000 emails, 0.6% positive replies, two domains on blocklists, and three angry replies from clinic owners who'd received four "personalised" emails with wrong details.
+
+Redesign (the hybrid):
+- Signals: clinics posting practitioner job ads, opening a second location, or switching practice-management software.
+- Agents: research each clinic (size, rooms, specialties, software), draft a first note and two follow-ups, and book meetings for inbound replies.
+- Human: the SDR checks every fact and rewrites the hypothesis line; handles every reply and call.
+- Limits: 40 new contacts a day per inbox; warm-up and authentication fixed.
+Next quarter: 1,800 emails, 3.1% positive replies, 41 meetings (vs 23), cost per qualified opportunity down 38%. The agent's inbound follow-up alone recovered 11 meetings from demo requests that used to wait overnight.
+""".trim(),
+        exercise = Exercise(
+            "Design a hybrid AI-and-human outbound programme for a company in your niche: the signals, what agents do, what humans do (where you draw the reply line), volume and deliverability rules, and the metrics you'd report.",
+            listOf("Signal-based targeting", "Clear reply line and human review", "Deliverability and volume protected", "Outcome metrics, not activity"),
+        ),
+        sources = listOf("Outreach — 2026 sales engagement benchmarks", "Digital Applied — AI SDR statistics 2026", "SaaStr — six months of running AI SDRs (2025–26)"),
+        breaks = """
+Benchmarks in this space move fast and come mostly from vendors with something to sell. Treat every number here as a direction, test in your own market, and measure your own baseline before and after.
+
+For high-volume, low-ACV products with broad audiences, more automation can be rational: the economics may work even with low reply rates, as long as deliverability and brand risk are managed.
+
+Some markets and regions restrict automated outreach and AI voice calls heavily. Check consent and disclosure rules before deploying agents that contact people, especially by phone or SMS.
+
+And a great hybrid programme can't fix a weak offer or the wrong ICP. If humans can't get replies with well-researched notes, agents won't either.
+""".trim(),
+    ),
+
+    Lesson("ai7", "When the buyer is an AI agent", 8, """
+A growing share of buying research now happens through AI assistants, and some purchases are starting to be made by AI agents acting for people. That changes who — or what — your marketing has to convince.
+
+Where things stand at the end of 2026:
+- B2B research: G2's April 2026 survey of over 1,000 B2B software buyers found AI chatbots now top the list of sources influencing vendor shortlists, ahead of review sites and vendor websites, with around half of buyers starting research in a chatbot.
+- Agent-led buying: Forrester predicted that in 2026 a fifth of B2B sellers would be forced into agent-led quote negotiations — buyers' agents requesting and comparing quotes within guardrails.
+- Consumer commerce: IBM's 2026 research found 45% of consumers already use AI for part of the buying journey, and holiday 2026 has been described as the first season where shopping agents actually pay.
+- Marketer readiness: Digiday's research found around a third of marketers have designed interfaces or workflows for agent transactions, and a similar share now treat agents as a distinct audience alongside humans.
+
+What an agent needs that a human doesn't:
+- Clear, structured facts: what the product does, for whom, specifications, integrations, limits, pricing and terms — consistent across your site, feeds, marketplaces and partners.
+- Machine-readable access: product feeds, structured data, clear pricing pages, APIs or agent-ready checkout for commerce; downloadable security and compliance documents for B2B.
+- Trust signals it can verify: reviews on independent sites, certifications, clear policies (returns, refunds, cancellation, SLAs), third-party mentions.
+- Comparability: honest comparison information. Agents compare; if you don't provide the facts, they'll use someone else's description of you.
+
+What humans still need: agents shortlist and execute, but people usually decide what matters, approve purchases above certain values, and choose between close options. Brand memory and distinctiveness still shape the brief a person gives their agent ("find me a jacket like the Northline one").
+
+The marketing implications:
+- Positioning becomes data: your category, audience and differentiators must be stated plainly and consistently enough for machines to repeat them.
+- Pricing transparency becomes a competitive factor: agents struggle with "contact us" pricing and may skip vendors that hide it.
+- Third-party presence matters more: what review sites, partners, publications and forums say about you is what agents read.
+- New measurement: track agent and assistant traffic and referrals, mentions in AI answers, and orders or leads arriving through agent channels.
+
+The fractional CMO's job: run an "agent readiness" audit — what an assistant or agent would find, believe and be able to do with your client today — and fix the gaps in order of commercial impact, without over-investing before your buyers actually behave this way.
+""".trim(),
+        listOf(
+            "Audit what assistants and agents find and believe about the client today.",
+            "Make positioning, pricing, specs and policies clear, structured and consistent everywhere.",
+            "Track assistant and agent referrals, AI mentions and agent-channel orders as their own channel.",
+        ),
+        listOf(
+            QA("A client hides pricing behind 'contact sales'. Why might that cost more deals in 2026?", "Buyers' AI assistants and agents compare vendors on available facts; hidden pricing makes you hard to shortlist or skip-worthy. Publish at least starting prices or ranges."),
+            QA("What does an AI agent need from your website that a human might not?", "Clear, structured, consistent facts (specs, pricing, terms), machine-readable access (feeds, structured data, documents), verifiable trust signals, and comparable information."),
+            QA("According to G2's 2026 survey, what now influences B2B shortlists most?", "AI chatbots — ahead of review sites and vendor websites."),
+            QA("Do agents make brand irrelevant?", "No — people still set the brief and approve choices; brand memory shapes what they ask for. But agents raise the importance of clear facts and third-party trust."),
+            QA("How do you measure the agent channel?", "Assistant and agent referral traffic, mentions in AI answers, and leads or orders arriving through agent paths — tracked separately."),
+        ),
+        example = """
+Northline agent-readiness audit:
+- Asked three assistants to "find a durable waterproof hiking jacket under $300 with a long warranty": Northline appeared in one; the description cited an outdated price and no warranty.
+- Product feed missing warranty, weight and waterproof rating fields; returns policy buried in a PDF; reviews only on Northline's own site.
+Fixes (six weeks): complete product feed with structured specs and the 5-year zip guarantee; returns and warranty as clear web pages; reviews syndicated to two independent outdoor sites; agent-ready checkout through the commerce platform's new agent integration.
+Result after a quarter: Northline in three of three assistants' answers for that query; agent-referred orders 3% of online revenue, with a lower return rate than paid social orders.
+
+ShiftWell (B2B): published starting prices per practitioner, a security and compliance page with downloadable documents, and a structured comparison page. Sales now hears "your pricing page was the reason we shortlisted you" on about one call in five.
+""".trim(),
+        exercise = Exercise(
+            "Run an agent-readiness audit for a company in your niche: ask three AI assistants the questions your buyers ask, record what they say, list what an agent would need (facts, access, trust, comparability) that's missing, and prioritise five fixes by commercial impact.",
+            listOf("Real audit with assistant answers", "Gaps mapped to facts, access, trust, comparability", "Prioritised by commercial impact", "Measurement plan included"),
+        ),
+        sources = listOf("G2 — B2B buyer behaviour survey (April 2026)", "Forrester — Predictions 2026: digital commerce", "IBM Institute for Business Value — agentic commerce research (2026)", "Digiday — research on agentic commerce readiness (2026)"),
+        breaks = """
+Agentic buying is uneven. In many B2B categories — complex, high-value, relationship-driven purchases — agents mostly research and shortlist; people still run the buying process. Don't rebuild a client's go-to-market for agents before their buyers actually behave this way; audit, fix the facts, and monitor.
+
+Publishing pricing isn't always right: highly customised enterprise deals or regulated pricing may genuinely need a conversation. Publish what you can (starting prices, ranges, what drives the price) and explain the rest.
+
+The infrastructure is changing fast — agent protocols, payment integrations, platform rules. Treat specific tactics as temporary and build on durable foundations: clear facts, consistent positioning, independent trust signals.
+
+And optimising for machines can make experiences worse for humans if done crudely. The best content serves both: clear, structured, honest and useful.
 """.trim(),
     ),
 ))
