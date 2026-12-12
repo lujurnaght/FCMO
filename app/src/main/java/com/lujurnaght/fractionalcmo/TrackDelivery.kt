@@ -323,4 +323,179 @@ Expansion offers can feel opportunistic if they come before value is visible. Pr
 And hiring your replacement isn't always possible — a company may not be ready to afford a full-time leader. Then a step-down to advisory, with clear owners for each bet, is the responsible exit.
 """.trim(),
     ),
+
+    Lesson("del6", "Writing that moves executives", 9, """
+Most of a fractional CMO's influence happens in writing: the weekly update, the monthly memo, the board slide, the proposal, the message that changes a CEO's mind. Executives read fast, decide fast and have no patience for build-up. The best structure for them is the opposite of how most people write.
+
+Answer first: the Pyramid Principle. Barbara Minto's method, developed at McKinsey, puts the main point at the top, then groups the supporting arguments beneath it, each backed by evidence. The reader gets the conclusion in the first lines and can go as deep as they need.
+- Top: the answer or recommendation, in one or two sentences.
+- Middle: three or so supporting points that, together, justify it — distinct from each other and covering the whole case (Minto calls this MECE: mutually exclusive, collectively exhaustive).
+- Base: the evidence for each point — numbers, examples, customer quotes.
+
+Introductions with SCQA. To give context without wasting time, Minto suggests a short opening in four moves: Situation (what we all agree on), Complication (what changed or what's wrong), Question (what this raises), Answer (your recommendation). Example: "Pipeline grew 30% this year (S). But two-thirds came from one channel whose costs rose 40% (C). How do we keep growing without that dependency (Q)? Shift 25% of search spend into partners and comparison content over two quarters (A)."
+
+The memo over the deck. Many leadership teams — Amazon famously among them — prefer narrative memos to slide decks for important decisions, because sentences force complete reasoning that bullet points let you skip. For monthly reviews and big decisions, send a short memo (one or two pages) a day ahead, and use the meeting to discuss and decide rather than present.
+
+What executives look for in any document:
+- The ask: what decision or action do you need, and by when?
+- The money: what it's worth, what it costs, what the risk is.
+- The confidence: what you know, what you're assuming, how you'll know if you're wrong.
+- The options: what else you considered, and why this one.
+
+Writing rules that make the difference:
+- One message per document. If there are two decisions, write two documents.
+- Numbers with meaning: "cost per opportunity fell from $1,200 to $840 — 30%, saving $90k a year at current volume" rather than "costs improved significantly".
+- Short sentences, plain words, active voice. Cut adjectives that don't carry information.
+- Headlines that state conclusions ("Partners now produce our cheapest pipeline"), not topics ("Partner update").
+- Bad news at the top, not buried on page three.
+""".trim(),
+        listOf(
+            "Lead with the answer; support it with three distinct points and evidence (Pyramid Principle).",
+            "Open with Situation, Complication, Question, Answer.",
+            "Send a short memo before decision meetings; state the ask, the money, the confidence and the options.",
+        ),
+        listOf(
+            QA("Your monthly update starts with three paragraphs of activity before the recommendation. What does Minto say?", "Put the answer first, then the grouped supporting points, then evidence — executives may never reach paragraph four."),
+            QA("Write the SCQA skeleton for proposing a budget shift.", "Situation (agreed facts), Complication (what changed or is wrong), Question (what it raises), Answer (your recommendation)."),
+            QA("What does MECE mean for your supporting points?", "Mutually exclusive (no overlap) and collectively exhaustive (together they cover the whole case)."),
+            QA("Why send a memo instead of presenting slides for a big decision?", "Sentences force complete reasoning, everyone arrives informed, and the meeting is used to decide, not to present."),
+            QA("A slide is titled 'Q3 partner update'. Better title?", "A conclusion: 'Partners now produce our cheapest pipeline — $840 per opportunity vs $2,300 in non-brand search.'"),
+        ),
+        example = """
+Before (a typical monthly update): "This month the team launched two campaigns, published six articles, attended a conference and continued work on the website. Search performance was mixed. Partner leads increased. We are monitoring results closely and will report next month."
+
+After (pyramid, with SCQA):
+"Recommendation: move $15k a month from non-brand search to the partner programme from next month.
+Pipeline is on plan this quarter. But non-brand search costs rose 38% since spring while partner-sourced opportunities cost a third as much and close faster. How do we protect growth as search gets more expensive?
+1. Partners are our cheapest source: $840 per opportunity vs $2,300 in non-brand search; win rate 34% vs 19%.
+2. The partner programme can absorb more: two partners have asked for co-marketing budget, and both have 300+ ICP clinics we haven't reached.
+3. The risk is limited: we keep brand and high-intent search unchanged, and review at 60 days — if partner cost per opportunity rises above $1,500, we move the money back.
+Decision needed by Friday."
+""".trim(),
+        exercise = Exercise(
+            "Take a real (or realistic) recommendation for a company in your niche and write it as a one-page memo to the CEO: answer first, SCQA opening, three MECE supporting points with evidence, the ask, the money, your confidence and the options you rejected.",
+            listOf("Answer first, clearly stated", "Distinct, complete supporting points with evidence", "Ask, money, confidence and options covered", "Plain, concise executive writing"),
+        ),
+        template = "board",
+        sources = listOf("Barbara Minto — The Pyramid Principle", "Amazon — the narrative memo practice (described in Colin Bryar & Bill Carr, Working Backwards)", "William Zinsser — On Writing Well"),
+        breaks = """
+Answer-first can feel abrupt when the audience doesn't yet trust you or strongly holds the opposite view. In those cases, a short reminder of shared goals and the evidence before the recommendation can help — but keep it brief, and still state the recommendation on the first page.
+
+Some cultures and organisations expect more context and relationship-building in writing, or prefer decks. Adapt the format; keep the discipline of a clear point, grouped reasoning and evidence.
+
+MECE is an ideal, not a law. Real business problems overlap; aim for points that don't repeat each other and that cover what matters most, rather than a perfect logical partition.
+
+And a beautifully structured memo can't save a weak recommendation. Structure makes good thinking visible; it also makes bad thinking visible — which is the point.
+""".trim(),
+        deeper = """
+A writing routine for important documents.
+
+1. Before writing, answer three questions in one line each: Who is the reader? What decision or action do I need? What's my answer?
+2. Sketch the pyramid: the answer, three supporting points, the evidence for each. If you can't fill a point with evidence, the reasoning isn't ready.
+3. Write the SCQA opening and the recommendation first.
+4. Write each supporting section, starting with its conclusion as a headline sentence.
+5. Edit for length: cut a third. Remove anything the reader doesn't need to decide.
+6. Read it as the most sceptical reader (often the CFO): what would they challenge? Add the answer or the evidence.
+7. Send it early enough to be read — usually 24 hours before the meeting.
+
+Formats a fractional CMO writes every month:
+- The weekly update (five lines): the number vs target, the most important change, progress on bets, risks, decisions needed.
+- The monthly memo (one to two pages): results vs plan, what we learned, reallocations, next month's priorities, decisions needed.
+- The board page (one slide or half a page): pipeline and revenue by source vs plan, efficiency trend, what changed, next bets.
+- The decision memo: for any significant budget, hiring or strategy decision, using the full pyramid and SCQA.
+
+Speaking from the same structure. In meetings and calls, use the same order: say the answer first, then the reasons, then the evidence if asked. It makes you sound clear and confident, and it lets executives interrupt with questions instead of waiting.
+
+Using AI on your writing: helpful for editing, cutting and checking structure; dangerous for substance. Write the answer and the evidence yourself, then use tools to tighten — and check that every number is still right.
+
+Common mistakes: writing to show effort rather than to drive a decision; burying the ask; too many points; numbers without comparison; and sending documents so late nobody reads them.
+""".trim(),
+    ),
+
+    Lesson("del7", "Leading change", 9, """
+Almost every fractional engagement asks people to work differently: new priorities, new channels, new definitions, a new meeting rhythm, someone's favourite programme stopped. Strategy fails far more often in the change than in the plan. A CMO who can lead change gets the plan executed; one who can't produces good documents.
+
+Three well-tested ways to think about it:
+
+1. Kotter's eight steps (from John Kotter's Leading Change): create urgency; build a guiding coalition; form a strategic vision; communicate it widely; remove obstacles; generate short-term wins; sustain acceleration; anchor the change in the culture. His research found most failed changes skip early steps — especially urgency and the coalition — or declare victory too soon.
+
+2. Switch (Chip and Dan Heath): people have a rational side (the Rider) and an emotional side (the Elephant), and they move along a Path. To change behaviour: direct the Rider (be specific about the first steps; point to bright spots where it already works), motivate the Elephant (help people feel why it matters; shrink the change so it feels doable), and shape the Path (change the environment — tools, defaults, meeting agendas — so the new behaviour is the easy one).
+
+3. Transitions (William Bridges): change is the external event; transition is the internal process people go through — an ending (letting go of the old way, often with a sense of loss), a neutral zone (confusion and uncertainty), and a new beginning. Leaders who ignore endings — someone's channel cut, someone's role changed — get quiet resistance.
+
+What this means for a fractional CMO:
+- Urgency from evidence: show the cost of the current path in numbers people can't ignore (the diagnostic is your urgency tool).
+- A coalition, not a solo act: the CEO visibly behind the change, plus the sales leader and the people whose work changes most.
+- Specific first steps: "from Monday, every demo request gets a call within an hour" beats "improve speed to lead".
+- Early wins, made visible: share the first results quickly, and credit the people who made them.
+- Respect the endings: acknowledge what's being stopped and why it mattered; give people a role in the new way.
+- Change the environment: dashboards, meeting agendas, CRM fields and routing rules make new habits stick when your attention is elsewhere.
+
+Because you're part-time, the system has to carry the change on the days you're absent. That's why cadence, owners and visible metrics (Leading the machine track) are change tools as much as management tools.
+""".trim(),
+        listOf(
+            "Build urgency from evidence and a coalition (CEO plus the most affected leaders) before announcing change.",
+            "Make first steps specific and change the environment so new behaviour is the easy path.",
+            "Acknowledge endings, create visible early wins and credit the people who made them.",
+        ),
+        listOf(
+            QA("You announced a new lead definition by email; three weeks later nobody uses it. Which steps did you skip?", "Urgency, the coalition (sales leader and CEO visibly behind it), specific first steps and changes to the environment (CRM fields, routing, dashboard)."),
+            QA("Kotter's first two steps, and why they matter?", "Create urgency and build a guiding coalition — most failed changes skip them."),
+            QA("In Switch, what are the Rider, the Elephant and the Path?", "The rational side (needs clear direction), the emotional side (needs motivation, a change that feels doable), and the environment (shape it so the new behaviour is easy)."),
+            QA("You're cutting a trade show the events manager loves. What does Bridges suggest?", "Acknowledge the ending and its value, explain why, and give the person a meaningful role in the new approach."),
+            QA("Why are early wins critical in a fractional engagement?", "They build belief and momentum, show the change works, and protect it when you're not in the room."),
+        ),
+        example = """
+Crewline, month two: the plan cut three trade shows and asked customer success managers to run upsell plays — a big change for a team that had never sold.
+
+What failed first: an email from the CEO announcing "an upsell programme" with a target. After three weeks, two of nine CSMs had made calls.
+
+What worked:
+- Urgency from evidence: a one-page memo showing 40% of new revenue already came from existing customers, unplanned — and what a programme could add to the value creation plan.
+- Coalition: the head of customer success co-designed the play; Rachel (operating partner) and the CEO mentioned it in the all-hands.
+- Specific first steps: each CSM got a list of ten accounts with a usage trigger and a three-question talk track; a CRM field and a weekly leaderboard made it visible.
+- Bright spot: the CSM who'd already closed two upsells ran a 20-minute session on how she did it.
+- Ending acknowledged: the events manager moved to running two customer roundtables — the events that actually produced upsell pipeline.
+Month four: all nine CSMs active; upsell pipeline back on plan.
+""".trim(),
+        exercise = Exercise(
+            "Pick a change your plan for a company in your niche requires (a new definition, a channel cut, a new team behaviour). Plan how you'd lead it: urgency, coalition, the specific first steps, the environment changes, the endings to acknowledge, and the first win you'll make visible.",
+            listOf("Evidence-based urgency and a real coalition", "Specific, small first steps", "Environment changes that make it stick", "Endings and people handled with care"),
+        ),
+        sources = listOf("John Kotter — Leading Change", "Chip Heath & Dan Heath — Switch", "William Bridges — Managing Transitions"),
+        breaks = """
+Not every change needs a programme. Small adjustments — a new report, a tweak to a process — need a clear explanation and a good reason, not eight steps. Save the full approach for changes that affect how people work, what they own or what they lose.
+
+Urgency can turn into fear. If people feel threatened, they defend the old way harder. Pair urgency with a clear path and a role for them in the new way.
+
+Sometimes resistance is right. People closest to the work may see problems the plan missed. Listen to objections as data before treating them as obstacles; adjust the plan when they're correct.
+
+And as a fractional, you can't drive cultural change alone. If the CEO won't visibly back a change, it will rarely stick — make that support a condition before you start.
+""".trim(),
+        deeper = """
+A change plan on one page (for any significant change in an engagement):
+1. The change in one sentence, and the behaviour you want to see.
+2. Why: the evidence and the cost of not changing.
+3. Who's affected and how: what each group gains and loses.
+4. The coalition: who must visibly support it, and what you need from each.
+5. First steps: specific, small actions for each group, starting this week.
+6. Environment: which tools, defaults, meetings, metrics and incentives change.
+7. Early wins: what you'll measure in the first 30 days and how you'll share it.
+8. Risks and resistance: what could go wrong, and how you'll respond.
+
+Communicating change:
+- Tell people directly affected before anyone else, in person or on a call.
+- Explain the why with evidence, what changes for them, what support they'll get, and what stays the same.
+- Repeat the message through different channels and people; one announcement is never enough.
+- Create two-way channels: questions, concerns, ideas — and respond visibly.
+
+Handling resistance: understand its source — loss (status, skills, a favourite project), disagreement (they think it's wrong), fear (they doubt they can do it), or overload (no capacity). Each needs a different response: acknowledgement and a new role, a real debate with evidence, training and support, or removing other work.
+
+Sustaining change: keep reporting the new metrics in the regular cadence; celebrate progress; fix the systems that pull people back to old habits; and don't declare success too early — Kotter's warning is that many changes fade once attention moves on.
+
+Change in a PE context: changes often come fast after an acquisition, and people may fear for their jobs. Be honest about what you know and don't know, don't promise what you can't control, and focus on what each person can influence.
+
+Common mistakes: announcing instead of leading; ignoring the people who lose something; vague direction; no early wins; and assuming the change has stuck because the first month went well.
+""".trim(),
+    ),
 ))
