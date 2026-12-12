@@ -1,0 +1,283 @@
+package com.lujurnaght.fractionalcmo
+
+/** Track: Scaling your practice. Past the solo ceiling: leverage, products, associates, deal structures, and the ethics of a niche. */
+val SCALE = Track("scale", "Scaling your practice", "Past the solo ceiling: leverage models, a productised diagnostic, associates, equity and fees, conflicts.", listOf(
+
+    Lesson("sc1", "Past the solo ceiling: leverage models", 7, """
+A solo fractional CMO hits a ceiling around three or four retainers. Past that, quality drops, prospecting stops, and income flattens. The top of the profession doesn't work more days; it changes the model.
+
+Five ways to break the ceiling, usually combined:
+
+1. Raise your price. The cheapest lever. With proof in a niche and a full calendar, new clients should pay more (Pipeline track: raise when you're over 80% booked or winning almost everything). Going from $10k to $15k a month on three retainers adds $15k a month with no extra hours.
+
+2. Productise the diagnostic. A fixed-scope, repeatable diagnostic with templates and a clear method can be sold more often, delivered faster, and partly delegated. It's also the best feeder for retainers.
+
+3. Add associates. Senior marketers who deliver retainers under your method and supervision, while you own the relationship, the strategy reviews and quality. You earn a margin on their time and spread your judgment across more clients.
+
+4. Advisory tiers. Lighter engagements — a few hours a month coaching a client's own head of marketing — at a lower fee but far higher value per hour. Good for clients who've outgrown needing you weekly.
+
+5. Assets beyond your time: workshops for VC portfolios, a paid community or cohort course for marketers in your niche, licensed templates and method. Slower to build, but they scale and they feed your reputation.
+
+Equity and performance fees can raise income too, but they add risk and delay rather than leverage (separate lesson).
+
+How to choose: start from the life and business you want. A practice of three premium retainers with no staff is a legitimate, high-margin choice. A firm with associates earns more in total but adds management, hiring risk and sales pressure. Decide on purpose, not by drift.
+
+Track the right numbers once you leverage: revenue, gross margin after associate costs, your own days per week, pipeline coverage for the whole firm, and client results (your reputation now depends on other people's work).
+""".trim(),
+        listOf(
+            "Raise price first; it's the only lever with no extra hours.",
+            "Choose your model deliberately: premium solo, firm with associates, or a portfolio.",
+            "Track revenue, margin, your days per week and client results across the practice.",
+        ),
+        listOf(
+            QA("You're full with three retainers at $10k. What's the cheapest way to grow income?", "Raise the price for new clients — e.g. to $15k — adding income with no extra hours."),
+            QA("Five ways past the solo ceiling?", "Raise price, productise the diagnostic, add associates, advisory tiers, assets beyond your time (workshops, courses, licensed method)."),
+            QA("Why isn't equity 'leverage'?", "It adds risk and delay to income rather than letting your judgment serve more clients."),
+            QA("Which numbers matter once you add associates?", "Revenue, gross margin after associate costs, your days per week, firm pipeline coverage, and client results."),
+        ),
+        example = """
+Year one, solo: three retainers at $10k = $30k a month, about five days a week including your own pipeline.
+
+Year three, leveraged:
+- One retainer you lead personally at $15k (two days a week).
+- Three associate-led retainers billed at $12k each; each associate costs $6,500 a month; you spend half a day a week on each (strategy reviews, monthly exec meeting). Margin: 3 × $5,500 = $16,500.
+- One productised diagnostic a month at $18k; an associate does about 60% of the work for $5k. Margin $13k; about one day a week of your time.
+- Four advisory clients at $3k (about half a day a week in total).
+Revenue: $15k + $36k + $18k + $12k = $81k a month. Margin before overheads: $15k + $16.5k + $13k + $12k = $56.5k. Your time: still about five days a week.
+""".trim(),
+        exercise = Exercise(
+            "Design your practice for three years from now: which leverage models you'll use, the monthly revenue and margin from each (show the math), your days per week, and the one risk each model adds.",
+            listOf("Deliberate choice of model", "Correct arithmetic including associate costs", "Realistic time allocation", "Honest about risks"),
+        ),
+        sources = listOf("David C. Baker — The Business of Expertise", "Alan Weiss — Million Dollar Consulting (the 'accelerant curve')", "David Maister — Managing the Professional Service Firm"),
+        breaks = """
+Leverage multiplies whatever quality you have. If your method isn't written down and your results depend on your personal judgment in every meeting, associates will deliver a weaker version and your reputation will suffer. Codify before you scale.
+
+Some markets won't accept associates: clients who bought you specifically, or PE operating partners who want the named person. Be transparent about who does the work, and keep personally leading the clients who expect you.
+
+And bigger isn't automatically better. Plenty of top fractionals earn more per hour, with less stress, from three premium retainers than founders of 15-person firms. The right model is the one that fits the life you want and the value you can protect.
+""".trim(),
+    ),
+
+    Lesson("sc2", "Productising the diagnostic", 6, """
+Your diagnostic is the front door (The role track) and the most leverageable thing you do. Turned into a product, it sells more easily, delivers faster, partly delegates, and becomes a business asset rather than a calendar slot.
+
+What makes a service a product:
+- A name and a promise: "Pipeline Diagnostic: in three weeks, know where your next $1M of pipeline will come from."
+- Fixed scope, timeline, deliverables and price — published or at least standard.
+- A repeatable method: the same interview guide, data request, analysis templates, diagnosis format and presentation every time.
+- Clear inputs from the client, listed up front.
+
+Codify the method:
+1. Write the playbook: steps by day, who does what, the templates (data request, interview guides, channel P&L, one-page diagnosis, 90-day plan, board slide), and quality standards.
+2. Separate judgment from labour. Data collection, interview scheduling and notes, first-pass analysis and draft documents can be done by an associate or agents; the diagnosis, the bets and the presentation stay with you.
+3. Build a library: anonymised past diagnoses by company type, so each new one starts from a strong draft rather than a blank page.
+
+Price on value, not hours. As the method speeds up delivery, don't lower the price; your margin rises. Price against the cost of the problem and of a wrong hire, and raise it as proof accumulates.
+
+Sell it as the product it is: a one-page offer, a sample deliverable (anonymised), a clear booking path. VC and PE partners can buy it for portfolio companies; offer a portfolio rate.
+
+Make it convert. Measure diagnostic-to-retainer conversion. The diagnostic should end with a plan the client wants executed; your retainer offer belongs in the final presentation, framed as the way to run the plan (with the fee credit from the Selling & closing track).
+
+A productised diagnostic also builds your moat: every one adds benchmarks, examples and refinements to the method.
+""".trim(),
+        listOf(
+            "Write the diagnostic playbook: days, roles, templates, quality standards.",
+            "Delegate labour, keep judgment: diagnosis, bets and presentation stay with you.",
+            "Track diagnostic-to-retainer conversion and raise the price as proof grows.",
+        ),
+        listOf(
+            QA("Your diagnostic now takes 9 days instead of 15. Do you cut the price?", "No — price is set by value, not hours; faster delivery is higher margin."),
+            QA("What makes a service a product?", "A name and promise, fixed scope/timeline/deliverables/price, a repeatable method, clear client inputs."),
+            QA("Which parts of a diagnostic can be delegated?", "Data collection, scheduling, interview notes, first-pass analysis and drafts; the diagnosis, bets and presentation stay with you."),
+            QA("The key metric for a productised diagnostic?", "Diagnostic-to-retainer conversion (plus margin per diagnostic)."),
+        ),
+        example = """
+Pipeline Diagnostic, version 3:
+- Promise: "In three weeks: where your pipeline really comes from, what's wasted, the three bets, and the slide your board will want."
+- Price: $18k (was $6k in year one, $12k in year two).
+- Playbook: 14 working days; data request sent day 0; associate runs data collection, schedules 8 interviews, drafts the channel P&L and interview synthesis by day 7; you run the CEO and sales interviews, write the diagnosis and bets, present on day 14.
+- Time: your hours about 30 (was 70); associate about 50 hours.
+- Library: 22 anonymised diagnoses across B2B SaaS, field-service and clinic software.
+- Results: 12 diagnostics in the last year, 7 converted to retainers (58%); two bought by a VC fund for portfolio companies.
+""".trim(),
+        exercise = Exercise(
+            "Turn your diagnostic into a product: name and promise, scope and price, the day-by-day playbook with what you delegate and what you keep, the templates, and your target diagnostic-to-retainer conversion.",
+            listOf("Clear promise and fixed scope", "Playbook separates judgment from labour", "Value-based price", "Conversion built in"),
+        ),
+        template = "offer",
+        sources = listOf("David C. Baker — The Business of Expertise", "Blair Enns — The Win Without Pitching Manifesto (diagnose before prescribing)", "Alan Weiss — Value-Based Fees"),
+        breaks = """
+Over-standardisation can make the diagnostic generic. Clients with unusual situations — a PE carve-out, a company in crisis — need the method adapted. Keep the skeleton fixed and allow the analysis to follow the evidence.
+
+In very early practice, before you've done five or six diagnostics, writing a heavy playbook is premature. Do them, note what repeats, then codify.
+
+And a diagnostic that converts too well may be underpriced or too light; one that never converts may be producing plans clients don't trust or don't need you for. Look at why, not just the rate.
+""".trim(),
+    ),
+
+    Lesson("sc3", "Associates and a bench", 7, """
+Associates let your method and judgment reach more clients. Done badly, they dilute your reputation faster than anything else. The difference is selection, structure and oversight.
+
+Who to bring in: experienced marketers — former heads of marketing, VPs of demand or growth — who can run a client's weekly work with confidence, but who prefer not to sell. Look for judgment, client presence and writing, tested with a real case (the Leading the machine track's hiring method applies).
+
+Structure the relationship:
+- Contract: scope, day rate or monthly fee, confidentiality, IP (the method and materials stay yours), and a client non-solicitation clause for a period after they leave (enforceability varies by country and state — get legal advice).
+- Insurance: professional liability that covers work done by your associates.
+- Clear roles with clients: the client knows who does the weekly work and what you do (strategy reviews, monthly executive meeting, escalation). Never hide associates.
+
+The economics: bill the client for the outcome and the method, pay the associate a fixed fee, keep a margin for selling, oversight, method and risk. A common shape is the associate costing roughly half to two-thirds of the client fee; your margin pays for your oversight time and the business. Check it per client: if oversight takes more time than planned, the margin disappears.
+
+Quality control:
+- The playbook and templates are mandatory, not optional.
+- A weekly review with each associate: dashboard, decisions, risks.
+- You attend the monthly executive meeting or quarterly review with every client.
+- A client health check every quarter (green/amber/red, with the client's own score).
+- Shadowing before solo: a new associate co-delivers one engagement before leading one.
+
+A bench, not just a team: keep a small network of trusted specialists (paid media, RevOps, product marketing, analytics) you can bring into engagements. It extends what you can sell without fixed costs.
+
+Watch for the classic failures: associates who build their own relationship with the client and leave with it; quality drifting because you stopped attending reviews; selling more than the bench can deliver; and margins eaten by unbilled oversight.
+""".trim(),
+        listOf(
+            "Hire associates on judgment and client presence, tested with a real case.",
+            "Contract for confidentiality, IP and non-solicitation; be transparent with clients.",
+            "Hold weekly associate reviews and attend every client's monthly or quarterly review.",
+        ),
+        listOf(
+            QA("A client is unhappy with an associate's work and you hadn't noticed. What failed?", "Oversight: no weekly review, no presence at the monthly exec meeting, no quarterly health check."),
+            QA("Three contract clauses every associate agreement needs?", "Confidentiality, IP (method and materials stay yours), client non-solicitation (subject to local law)."),
+            QA("Bill $12k, associate costs $6.5k, oversight 0.5 day/week. Is it worth it?", "Margin $5.5k for about two days a month — attractive, if oversight really stays at half a day a week."),
+            QA("Should clients know an associate does the weekly work?", "Yes — be transparent about who does what; hiding associates destroys trust when discovered."),
+        ),
+        example = """
+Associate model, year two:
+- Two associates (a former VP Demand Gen and a former Head of Marketing at a field-service company), each on two client retainers.
+- Client fee $12k; associate fee $6.5k per client (54%); your time half a day a week per client.
+- Method: playbook, templates, weekly 30-minute review per associate, you in every monthly exec meeting, quarterly client health score.
+After 12 months: four associate-led clients, average health score 8.4/10; one amber client (associate struggling with a dominant CEO) — you stepped in for two months and moved the associate to a better-fit client. Margin across associate clients: $22k a month for about eight days a month of your time.
+""".trim(),
+        exercise = Exercise(
+            "Design your associate model: the profile you'd hire and how you'd test them, the contract terms, the economics per client (fee, associate cost, oversight time, margin), and the quality system.",
+            listOf("Clear profile and selection test", "Key contract protections", "Correct economics with oversight time", "Real quality control"),
+        ),
+        sources = listOf("David Maister — Managing the Professional Service Firm", "Geoff Smart & Randy Street — Who: The A Method for Hiring", "Alan Weiss — Million Dollar Consulting"),
+        breaks = """
+Some clients bought you, not your firm. Putting an associate on them — even a good one — can feel like a bait-and-switch. Offer associates only to clients who were sold the model from the start.
+
+Non-solicitation and non-compete clauses are restricted or unenforceable in some places. Don't rely on contracts alone; rely on strong client relationships, your continued presence in reviews, and associates who are treated well enough not to want to leave with clients.
+
+And associates aren't the only way to scale. If you dislike managing people, a premium solo practice plus a bench of specialists you bring in project by project may suit you better than a firm.
+""".trim(),
+    ),
+
+    Lesson("sc4", "Equity, performance fees and deal structures", 7, """
+Founders often offer equity instead of cash, or propose paying "on results". Both can be smart. Both can also mean working for a fraction of your value for years. Evaluate them like an investor, not a fan.
+
+Equity basics:
+- Startup equity is illiquid (you can't sell it for years), risky (many startups return nothing), and diluted (each funding round reduces your percentage).
+- Advisory equity norms are small. The Founder Institute's FAST agreement — a widely used advisor template — suggests grants of a fraction of a percent, larger for earlier stages and deeper involvement, vesting over time; Carta's guidance shows most advisor grants in a similar range. A fractional CMO doing real work may negotiate more than a casual advisor, but percentages are rarely large.
+- Vesting: equity should vest over the engagement (with a short cliff), so you earn it as you work.
+- Form and tax: options, restricted stock or other instruments have very different tax effects depending on the country. Get tax and legal advice before signing.
+
+A simple test: never take equity instead of the cash you need to live and run the business. Treat equity as a kicker on top of a fair cash fee, valued at a heavy discount.
+
+Expected value, roughly: what you give up in cash is certain and now; the equity is uncertain and later. Estimate the value of your stake at a plausible exit after dilution, multiply by a realistic probability of that exit, and compare with the cash forgone. Most of the time, a cash-heavy deal with a small equity kicker is better than a big equity swap.
+
+Performance fees can align incentives — and create disputes. If you agree to one:
+- Define the metric precisely (qualified pipeline by agreed definitions, new ARR, a specific conversion rate) and how it's measured.
+- Set the baseline in writing at the start.
+- Choose metrics you substantially influence; exclude effects you don't control (price changes by the company, a sales team collapse, a pandemic).
+- Cap and time it: a bonus pool, paid quarterly, with a ceiling.
+- Keep a base fee that covers your cost. Pure success fees push risk onto you and tempt short-term tactics.
+
+Other useful structures: prepayment discounts, a reduced fee with a case-study agreement early in your career, and the diagnostic fee credited against a retainer.
+""".trim(),
+        listOf(
+            "Take equity only as a kicker on a fair cash fee, vesting over the engagement.",
+            "Run the expected-value math: dilution, exit probability, cash forgone.",
+            "For performance fees: precise metric, written baseline, controllable factors, cap, base fee.",
+        ),
+        listOf(
+            QA("A seed startup offers $6k/month plus 0.5% instead of your $9k. How do you evaluate it?", "Cash forgone ($3k/month) is certain; the 0.5% is illiquid, diluted and risky. Estimate its value at a plausible exit after dilution times a realistic probability — usually less than the cash. Counter with more cash and a smaller kicker."),
+            QA("Why should equity vest over the engagement?", "You earn it as you deliver; it protects both sides if the engagement ends early."),
+            QA("Five rules for a performance fee?", "Precise metric, written baseline, factors you control, a cap and timing, and a base fee that covers your cost."),
+            QA("Roughly what size are typical advisor equity grants?", "Small — fractions of a percent, larger at earlier stages and deeper involvement (FAST and Carta guidance)."),
+        ),
+        example = """
+Offer: $6,000 a month plus 0.5% in options vesting over 24 months, instead of $9,000 cash. Post-money valuation $12M.
+Cash forgone over 24 months: $3,000 × 24 = $72,000, certain and now.
+Equity: 0.5% of $12M = $60,000 on paper today. Assume later rounds dilute it to about 0.25% by exit.
+- Exit at $100M: about $250,000. Exit at $40M: about $100,000. Failure or small sale: close to zero.
+If you think there's roughly a 20% chance of an exit of $40M or more, the expected value is around $20,000–50,000 — less than the $72,000 forgone, and years later.
+Counter-offer: $8,000 a month plus 0.25% vesting over 24 months, with acceleration if the company is sold. Accepted at $8,000 + 0.3%.
+""".trim(),
+        exercise = Exercise(
+            "A founder in your niche offers either your full cash fee, or a lower fee plus equity, or a lower fee plus a performance bonus. Evaluate all three with numbers (expected value, risk, timing), then write your counter-offer and the terms of any performance component.",
+            listOf("Correct expected-value reasoning", "Dilution and illiquidity considered", "Performance terms precise and fair", "Counter-offer protects your cash needs"),
+        ),
+        sources = listOf("Founder Institute — FAST (Founder/Advisor Standard Template), version 3", "Holloway — Guide to Equity Compensation", "Brad Feld & Jason Mendelson — Venture Deals"),
+        breaks = """
+Sometimes equity is the right bet: a company in your exact niche with exceptional traction, founders you'd back with your own money, and a cash fee you can live on. Concentrated, well-chosen bets are how some fractionals build real wealth. The rule is "deliberately and on top of cash", not "never".
+
+Performance fees can damage the relationship when results depend on things outside your control or on attribution nobody agrees on. If the client can't produce clean data, a performance fee will become an argument; use a fixed fee with clear goals instead.
+
+Tax and law differ widely by country (and US state). The structures that work well in one place can be expensive in another. Treat this lesson as the questions to ask, not the answers — get professional advice before signing any equity or bonus agreement.
+""".trim(),
+    ),
+
+    Lesson("sc5", "Conflicts and confidentiality in a niche", 6, """
+Niching (the Pipeline track) makes you valuable — and puts you in the middle of competitors. Your next best client is likely to compete with your current one. Handled carelessly, that ends relationships and reputations. Handled well, it's a reason clients trust you.
+
+Write a conflicts policy before you need it:
+- Define a direct competitor narrowly and in writing: same product, same segment, competing for the same deals. Selling to the same industry isn't a conflict by itself.
+- Decide your rule: one direct competitor at a time per sub-segment, or both only with informed written consent from each. Many top fractionals choose exclusivity in a sub-segment and charge for it.
+- Disclose at the start: tell prospects you work in their niche, that you don't share clients' confidential information, and how you handle direct competitors.
+
+Confidential information is the real risk, not the industry:
+- Client data, plans, pricing, pipeline, customer names and results stay with that client. Never use one client's confidential numbers to advise another — including indirectly ("I know what your competitor pays for leads").
+- Your knowledge and judgment are yours: patterns, methods, public information and anonymised, aggregated benchmarks.
+- Benchmarks: publish only aggregated figures across enough clients that no single one can be identified (a common rule is a minimum of five companies per figure), and agree in your contracts that anonymised, aggregated data may be used.
+
+Practical safeguards:
+- Separate folders, accounts and AI workspaces per client; never paste one client's data into another's materials or into tools the client hasn't approved.
+- Case studies only with permission, anonymised by default.
+- Be careful in public content: a "teardown" of an anonymised company that a competitor can recognise is a breach in spirit.
+
+Money conflicts: if you receive referral fees or commissions from agencies, tools or partners you recommend, disclose them to the client. Recommendations should be the best option for the client, and seen to be.
+
+When you leave an engagement, return or delete client data according to the contract and say so in writing.
+
+The upside: clients know you work with others like them. Being visibly scrupulous about confidentiality is part of why they'll pay a premium for a specialist.
+""".trim(),
+        listOf(
+            "Write a conflicts policy: define direct competitors, choose exclusivity or consent, disclose up front.",
+            "Separate client data, folders and AI workspaces; never use one client's numbers for another.",
+            "Publish only aggregated benchmarks (minimum five companies) and disclose any referral fees.",
+        ),
+        listOf(
+            QA("A prospect is a direct competitor of a current client. What do you do?", "Apply your written policy: decline, or proceed only with informed written consent from both — and keep strict information separation."),
+            QA("Which knowledge is yours and which is the client's?", "Yours: methods, judgment, patterns, public information, anonymised aggregated benchmarks. Theirs: data, plans, pricing, pipeline, customers, results."),
+            QA("How do you publish benchmarks safely?", "Aggregate across enough clients that none is identifiable (a common rule: five or more), with contractual permission."),
+            QA("You get a 15% referral fee from an agency you recommend. What must you do?", "Disclose it to the client, and recommend only what's best for them."),
+        ),
+        example = """
+Your conflicts policy (one page, sent with every proposal):
+"I specialise in B2B software for trades and clinics. I work with one company per directly competing product and segment at a time; 'direct competitor' means a company selling a substantially similar product to the same segment and regularly competing for the same deals. I never share or use one client's confidential information for another. Benchmarks I publish are aggregated across at least five companies and never identify a client. I receive no fees from vendors I recommend; if that ever changes, I'll tell you first."
+
+A test: a second field-service software company approaches you while you work with Crewline. Their product serves residential plumbers; Crewline serves commercial HVAC and plumbing. Overlap in deals: rare. You disclose the relationship to both, get written consent, assign the work to a different associate, and keep separate workspaces.
+""".trim(),
+        exercise = Exercise(
+            "Write your conflicts and confidentiality policy (one page): your definition of a direct competitor, your rule (exclusivity or consent), how you handle data and AI tools, benchmarks, case studies and referral fees — and apply it to one realistic conflict.",
+            listOf("Clear, narrow competitor definition", "Explicit rule and disclosure", "Practical data safeguards including AI tools", "Sound application to a real case"),
+        ),
+        sources = listOf("David C. Baker — The Business of Expertise (specialisation and conflicts)", "David Maister, Charles Green & Robert Galford — The Trusted Advisor"),
+        breaks = """
+In very small niches, strict exclusivity can starve your practice — there may be only a dozen possible clients. There, consent-based models with strong information separation, or widening the niche slightly, may be the honest answer.
+
+Some clients will ask for broad non-compete clauses ("you can't work for anyone in our industry for two years"). Accepting them can end your specialist practice. Negotiate narrow definitions and short periods, or price the exclusivity explicitly.
+
+Legal obligations around confidentiality and data protection depend on your contracts and local law. This lesson gives sensible practice, not legal advice; have a lawyer review your standard contract once, and whenever a client demands unusual terms.
+""".trim(),
+    ),
+))
