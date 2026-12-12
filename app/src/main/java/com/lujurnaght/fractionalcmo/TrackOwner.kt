@@ -9,7 +9,7 @@ Everything in this app so far makes you a better operator: someone paid for thei
 Labour income stops when you stop and gets repriced when the market changes. Ownership — a stake in a company, an audience, a product, a data asset, a seat with influence, a business — can keep earning and can grow in value when the work itself gets cheaper. In fact, cheaper production (thanks to AI) raises the value of owning the things production is applied to: distribution, customer relationships, brands, proprietary data and capital.
 
 A fractional CMO is unusually well placed to build ownership, because the job gives you:
-- Inside views of many companies — you see which ones are actually winning before the market does.
+- Pattern knowledge from many companies — you learn what winning looks like earlier than most. Never invest or trade on what a client told you in confidence: it can breach your contract and duties to the client, and where listed companies or their acquirers are involved it can be insider dealing. Your edge is patterns and public information, not secrets.
 - Commercial skills that create value in anything you own: positioning, demand, pricing, retention.
 - Relationships with founders, investors and operators who make deals happen.
 - Cash flow from retainers that can fund long-term positions without betting your family's security.
@@ -34,15 +34,15 @@ A simple target many operators use: move from 100% of income coming from hours t
             QA("Why does cheaper AI production make ownership more valuable, not less?", "When making things gets cheap, value shifts to what production is applied to: distribution, customer relationships, brands, data and capital — things you can own."),
             QA("Name the five ownership positions open to a fractional CMO.", "Audience and distribution, productised IP and data, equity, seats (advisory, board, operating partner), and businesses."),
             QA("A fractional earns $40k a month entirely from retainers. What's the main risk, and the first move?", "All income depends on hours that can be repriced or stop. First move: commit time and a share of income to audience and IP, the fastest ownership positions."),
-            QA("What advantages does the fractional role give you for building ownership?", "Inside views of many companies, value-creating commercial skills, deal-making relationships, and retainer cash flow to fund long-term positions."),
+            QA("What advantages does the fractional role give you for building ownership?", "Pattern knowledge from many companies (never clients' confidential information), value-creating commercial skills, deal-making relationships, and retainer cash flow to fund long-term positions."),
         ),
         example = """
 Dana is a fractional CMO for clinic and practice software, earning $36k a month from three retainers. Her three-year ownership plan:
-- Year 1: a monthly newsletter for clinic-software founders and operators (target 2,000 subscribers); a paid benchmark report each autumn; small equity kickers (0.25–0.5%) in two clients where she believes in the team.
-- Year 2: one advisory-board seat at a PE-backed practice-management company; a productised diagnostic sold by two associates; an online course for in-house marketers in her niche.
+- Year 1: a fortnightly newsletter for clinic-software founders and operators (target 2,000 subscribers); small equity kickers (0.25–0.5%) in two clients where she believes in the team; an advisory-board seat at a Series A clinic-software company (0.2% equity).
+- Year 2: the first paid annual benchmark report; two small angel cheques; portfolio-CMO work for a PE fund's practice-management companies; a productised diagnostic sold by two associates; an online course for in-house marketers in her niche.
 - Year 3: explore buying a small, profitable clinic-software add-on or agency with a partner, using her demand-generation skills as the growth plan.
-Rule: 15% of her time and 20% of profit go to the plan; the three retainers stay fully served.
-After three years: about a quarter of her income comes from things she owns, and she holds four equity positions and a seat she couldn't have reached by selling hours alone.
+Rule: 15% of her time and 20% of profit go to the plan in years one and two, and every retainer she keeps stays fully served. In year three the acquisition changes the shape: she drops to one retainer plus advisory work, with her partner as full-time CEO.
+After three years: about a quarter of her income comes from things she owns, and she holds six equity positions and a board seat she couldn't have reached by selling hours alone.
 """.trim(),
         exercise = Exercise(
             "Write your three-year ownership plan: which of the five positions you'll build, in what order, the time and money you'll commit each year, what you'll protect in your practice, and how you'll know it's working.",
@@ -68,7 +68,7 @@ Most fractionals who hold equity got it by accident: a founder offered it, they 
 Where equity comes from:
 - Kickers on top of cash retainers (the Scaling track's guardrails apply).
 - Advisory grants for lighter, ongoing advice.
-- Angel investments with your own cash, where your inside view gives you an edge.
+- Angel investments with your own cash, where your pattern knowledge of the niche gives you an edge — never information a client gave you in confidence. In many countries angel investing is limited to accredited or sophisticated investors.
 - Sweat equity in very early companies — the riskiest form; keep it rare.
 
 Selection criteria — invest only where you'd invest your own money:
@@ -82,7 +82,7 @@ Think in portfolio terms. Early-stage outcomes are extremely uneven: most stakes
 - Size each position so that losing it entirely wouldn't hurt.
 - Expect long holding periods; plan your finances as if this money is locked away for many years.
 
-Terms worth understanding (and getting advice on): the type of grant (options, restricted stock, or other instruments), the strike price and expiry for options, vesting schedule and cliff, acceleration on a sale, post-termination exercise windows (how long you have to buy your options after you stop working with them), and tax treatment in your country — which can differ dramatically by instrument and timing.
+Terms worth understanding (and getting advice on): where you sit in the exit waterfall — investors' liquidation preferences are paid before common stock, and in a modest sale they can leave options worth nothing; the type of grant (options, restricted stock, or other instruments), the strike price and expiry for options, vesting schedule and cliff, acceleration on a sale, post-termination exercise windows (how long you have to buy your options after you stop working with them), and tax treatment in your country — which can differ dramatically by instrument and timing.
 
 Keep records: a simple sheet of every position with company, date, instrument, percentage or shares, strike price, vesting, documents, and an annual check-in. Request updates; good founders send investor updates.
 
@@ -104,8 +104,8 @@ Dana's equity sheet after two years: five positions.
 - Client A (Series A, 0.4% options, 2-year vesting, 12-month exercise window) — strong retention data she saw first-hand.
 - Client B (seed, 0.25% kicker) — growing but cash-tight.
 - Two angel cheques of $10,000 each into clinic-software companies whose metrics she reviewed carefully.
-- One advisory grant (0.2%) at a PE-backed company — likely to be bought out at the next sale.
-Total cash at risk: $20,000 plus fees she gave up (about $30,000). She expects most positions to return little; one sale could return several times the total. She reviews the sheet each January and has asked an accountant about the tax treatment of each instrument.
+- One advisory grant (0.2%) at the Series A clinic-software company whose advisory board she sits on.
+Total cash at risk: $20,000 plus fees she gave up (about $30,000). She expects most positions to return little; one sale could return several times the total. When the PE fund later offers her units in its management incentive plan, she reads them differently: PE equity usually pays only above a hurdle (the fund's return target), so it can be worth nothing at a sale that looks good on paper. She reviews the sheet each January and has asked an accountant about the tax treatment of each instrument.
 """.trim(),
         exercise = Exercise(
             "Design your equity approach: where your stakes will come from, your selection criteria, how many positions you aim for and how you'll size them, the terms you'll insist on, and how you'll track them.",
@@ -164,8 +164,8 @@ Monetise carefully, in this order: your own services (clients and referrals), th
         example = """
 Dana's newsletter, 'Practice Growth': fortnightly, for founders and marketing leaders at clinic and practice software companies.
 Promise: one benchmark or teardown from real work (anonymised), one point of view, three signals worth knowing.
-Growth: two LinkedIn posts a week pointing to the latest issue; a free annual benchmark for subscribers; guest appearances on two niche podcasts.
-After 18 months: 2,400 subscribers, about 70% in the niche; 31 replies a month on average; four clients and six referrals sourced; the paid benchmark report sells 140 copies at $290 (about $40,600); one sponsor (a practice-management platform her readers already use) at $1,500 an issue.
+Growth: two LinkedIn posts a week pointing to the latest issue; a free summary of her annual benchmark for subscribers (the full report is paid); guest appearances on two niche podcasts.
+After 18 months: 2,400 subscribers, about 70% in the niche; 31 replies a month on average; four clients and six referrals sourced; the paid benchmark report sells 140 copies at $290 (about $40,600); one sponsor (a practice-management platform her readers already use) at $750 an issue — a premium rate for 2,400 readers, justified because nearly all of them are buyers in one niche.
 """.trim(),
         exercise = Exercise(
             "Design your owned audience: the exact audience, the promise, channel and rhythm, how you'll grow the first 1,000 niche subscribers, how you'll measure it, and how (and in what order) you'll monetise it without losing trust.",
@@ -196,11 +196,15 @@ Forms of productised IP, from simplest to most ambitious:
 - Licensed methods: other consultants or agencies pay to use your method, materials and brand.
 - Software tools: a narrow tool that solves one recurring problem in your niche (a calculator, an audit tool, a dashboard). AI-assisted development has made small, focused tools far cheaper to build and maintain than a few years ago.
 
-Proprietary data is the strongest moat. After a few years, data from dozens of similar companies — conversion rates, costs per opportunity, price realisation, retention by segment — is something no generic AI model has. Collect it consistently, with permission in your contracts, anonymise and aggregate it (at least five companies per figure), and keep definitions stable so it's comparable over time.
+Proprietary data is the strongest moat. After a few years, data from dozens of similar companies — conversion rates, costs per opportunity, price realisation, retention by segment — is something no generic AI model has. Collect it consistently, with permission in your contracts, anonymise and aggregate it, and keep definitions stable so it's comparable over time. Five or more companies per published figure is a sensible convention — but it is not a legal safe harbour.
+
+Pricing data needs extra care. Sharing current or future prices, discounts or pay rates between competitors can breach competition law, and doing it through a consultant doesn't make it safe — US agencies withdrew their old information-exchange safety zones in 2023. Publish only historical, aggregated figures, never anything company-level or forward-looking, and take legal advice before publishing pricing benchmarks.
 
 Choosing what to build: start from repeated demand — the questions prospects and clients ask most, the templates people request, the benchmarks they want. Validate before building: offer it to your audience or clients first (a pre-sale or a waitlist). Build the smallest version that delivers the outcome, then improve.
 
 Pricing and positioning: price on the value of the outcome, not the production cost. A benchmark report that changes a company's budget decisions is worth far more than its page count. Keep products connected to your services: the report leads to diagnostics; the course leads to referrals; the tool collects data that improves your benchmarks.
+
+Know what the law protects. Material generated by AI without meaningful human authorship may not be protected by copyright (the US Copyright Office's position since 2025), so AI-built templates, courses or tools can often be copied legally. Your protection is the data, the brand and the distribution — not the files.
 
 Protect it sensibly: clear terms of use for licensed materials, client contracts that confirm your ownership of your method and generic materials (and their ownership of their data), and no client confidential information in anything you sell.
 """.trim(),
@@ -212,15 +216,15 @@ Protect it sensibly: clear terms of use for licensed materials, client contracts
         listOf(
             QA("Why is proprietary data the strongest moat in an AI world?", "Generic models don't have it; consistent, permissioned data from many similar companies tells you what 'normal' is better than anyone."),
             QA("How do you choose which IP to productise first?", "Start from repeated demand — what clients and prospects ask for most — and validate with a pre-sale or waitlist before building."),
-            QA("What makes publishing benchmarks safe?", "Permission in contracts, anonymisation, aggregation (at least five companies per figure), and stable definitions."),
+            QA("A client asks you to share, from your benchmark, what three named competitors charge per seat this year. What do you say?", "No. Company-level and current pricing shared between competitors is a competition-law risk, even through a consultant. You can share historical, aggregated ranges across many companies with stable definitions — and you take legal advice before publishing pricing benchmarks at all."),
             QA("How should products connect to your services?", "Each should feed the other: reports lead to diagnostics, courses to referrals, tools to better data."),
         ),
         example = """
 Dana's products after two years:
-- 'Practice Growth Benchmark' (annual): data from 22 clinic-software companies (with permission) plus a survey of 180 operators; $290; 140 copies a year; drives about a third of her diagnostic enquiries.
-- 'Pipeline Diagnostic Kit' for in-house marketers: her templates plus a 90-minute video walkthrough; $490; sells steadily to her newsletter.
+- 'Practice Growth Benchmark' (annual): data from 22 clinic-software companies — current and past clients, diagnostic clients, and companies that contribute their data in exchange for the full report, all with written permission — plus a survey of 180 operators; $290; 140 copies a year; drives about a third of her diagnostic enquiries.
+- 'Pipeline Diagnostic Kit' for in-house marketers: her templates plus a 90-minute video walkthrough; $490; about 95 a year (≈ $46,500), mostly to newsletter readers.
 - A small web tool built with AI-assisted coding: clinics enter their practitioner and room numbers and see their booking-utilisation gap against her benchmark. 1,100 uses a year; 6% book a call.
-Combined product revenue: about $90,000 a year, with no client hours.
+Combined product revenue: about $87,000 a year ($40,600 + $46,500), with no client hours.
 """.trim(),
         exercise = Exercise(
             "Pick one piece of IP from your practice to productise: what it is, the repeated demand behind it, how you'll validate it, the smallest version, its price based on value, and how it connects to your services. Add how you'll build a proprietary benchmark over the next two years.",
@@ -248,7 +252,7 @@ The ladder, roughly:
 - Advisory board member: informal, a few hours a month, usually paid in equity or a small fee. A good first seat.
 - Portfolio CMO or operating advisor for an investment firm: working across several of a fund's companies, often on a retainer, sometimes with a share of the fund's profits.
 - Operating partner at a PE fund: driving value creation across the portfolio; senior, competitive, often reached after proven results with that fund's companies.
-- Non-executive (independent) director: a formal board seat with legal duties to the company and its shareholders, fees and often equity — and real responsibility.
+- Non-executive director: a formal board seat with fees, often equity — and legal duties, owed mainly to the company itself (details vary by country), which shift toward creditors if the company nears insolvency. "Independent" means no material relationship with the company or its owners; a fund's nominee isn't independent.
 
 Getting there:
 - Build visible proof at board level: case studies framed in revenue, EBITDA and value (the PE track), not marketing metrics.
@@ -259,7 +263,7 @@ Getting there:
 
 Doing the seat well: prepare thoroughly for every meeting (read the pack, form a view), ask the questions management may avoid, support the CEO in private and challenge in the room constructively, stay in your role (govern, don't manage), and declare conflicts — especially if you also advise the company commercially.
 
-Legal reality: formal directors have legal duties and potential liabilities that vary by country. Check that the company carries directors' and officers' (D&O) insurance, understand your duties, and take advice before accepting a formal directorship.
+Legal reality: formal directors have legal duties and potential liabilities that vary by country. Check that the company carries directors' and officers' (D&O) insurance with cover for individual directors (often called Side A), ask for a deed of indemnity, understand your duties, and take advice before accepting a formal directorship.
 """.trim(),
         listOf(
             "Start with one advisory seat; frame all your proof in board language (revenue, EBITDA, value).",
@@ -276,7 +280,7 @@ Legal reality: formal directors have legal duties and potential liabilities that
 Dana's path to seats:
 - Year 1: advisory board at a Series A clinic-software company (0.2% equity, one meeting a month).
 - Year 2: after a strong 100-day plan at a PE-backed practice-management company, the fund asks her to advise two more portfolio companies as 'portfolio CMO' on a retainer.
-- Year 3: she completes a director-training course; the fund nominates her as an independent director at a newly acquired company (annual fee plus equity), with D&O insurance confirmed and her commercial work there handed to an associate to avoid conflict.
+- Year 3: she completes a director-training course; the fund nominates her as a non-executive director at a newly acquired company (annual fee plus equity) — a fund nominee, not an independent director, since she's on the fund's retainer. D&O cover and a deed of indemnity confirmed. She takes no paid commercial work at that company: a director selling services to the company she oversees is a related-party conflict, and handing it to her own associate wouldn't remove it, because she'd still profit.
 """.trim(),
         exercise = Exercise(
             "Map your path to seats: which roles you're aiming for, the proof you need (in board language), the investors and boards you'll build relationships with, the governance skills you'll learn, and how you'll handle conflicts with your commercial work.",
@@ -330,8 +334,12 @@ The plan after buying is where your skills pay: a 100-day plan (PE track) — ke
         ),
         example = """
 Dana and a partner with operations experience buy a 14-year-old appointment-reminder software business serving dental practices: $1.1M revenue, about $380k of annual profit, 2,100 customers, almost no marketing beyond word of mouth, prices unchanged for six years.
-Deal: purchase price agreed after independent valuation advice; 60% funded by a bank loan, 25% seller financing over four years, 15% their own cash. Diligence: no customer above 0.5% of revenue; churn about 1.2% a month; the owner stays as an adviser for six months.
-First year: a modest price increase with notice for existing customers (churn barely moved), annual prepay option, an onboarding and win-back programme, and two partner channels with dental-practice software vendors. Revenue up 26%, profit up 41%. Dana's commercial skills were the main lever — and her equity, not her hours, captured the result.
+Deal: price $1.1M — about 2.9× the $380k of seller's discretionary earnings, after independent valuation advice. Bought as an asset purchase, with 10% of the price held in escrow for 12 months against the seller's warranties, a working-capital target at completion, consent from the two key integration partners (their contracts had change-of-control clauses), and a six-month transition agreement with the owner.
+Funding: bank loan $440k (40%, ten years, about $70k a year, with personal guarantees from both buyers, as small-business lenders usually require); seller note $330k (30%, five years, about $78k a year, subordinated to the bank and paused if cover falls below 1.2×); $330k of equity from the two buyers and two small investors.
+Who runs it: her partner as full-time CEO on a $120k salary. Dana is chair and growth lead two days a week, paid through her equity — she drops to one retainer plus advisory work to make room.
+Cover: $380k − $120k salary = $260k against $148k of debt payments ≈ 1.8×. Stress test, revenue −20%: earnings fall about $130k → $130k left against the bank's $70k with the seller note paused ≈ 1.9×. Painful, survivable, no default.
+Diligence: no customer above 0.5% of revenue; churn about 1.2% a month; books checked by an accountant, contracts by a lawyer.
+First year: a modest price increase with notice for existing customers (churn barely moved), annual prepay option, an onboarding and win-back programme, and two partner channels with dental-practice software vendors. Revenue up 14%, earnings up 22% — mostly from price, with churn steady. Dana's commercial skills were the main lever and her equity captured the result — but it took two days a week of her time and her partner's full-time leadership.
 """.trim(),
         exercise = Exercise(
             "Describe the kind of business you'd buy (sector, size, profile), the signals that marketing is the upside, how you'd finance it and stress-test the debt, the diligence checklist you'd use, and your first-100-days growth plan.",

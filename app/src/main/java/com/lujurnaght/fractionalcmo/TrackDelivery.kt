@@ -168,12 +168,12 @@ Turn each case into several assets: a one-page PDF, a LinkedIn post, a talk sect
             QA("Your best result has no baseline recorded. Can you still use it as a case study?", "Only carefully — reconstruct the baseline from data the client can verify, or describe it qualitatively. Then record baselines on day one for every future client."),
         ),
         example = """
-"B2B SaaS for clinics, $3.2M ARR, flat for three quarters. Diagnosis: half of demand came from clinics too small to buy. Decisions: narrowed ICP, rebuilt message around double bookings, launched a partner channel. In two quarters: qualified demos 12 → 27/month, win rate 14% → 22%, CAC payback 15 → 12 months. 'For the first time, I'm not the only person bringing in deals.' — Maya O., CEO."
+"B2B SaaS for clinics, $3.2M ARR, flat for three quarters. Diagnosis: half of demand came from clinics too small to buy. Decisions: narrowed ICP, rebuilt message around double bookings, launched a partner channel. In 90 days: qualified demos 120 → 165 a month, win rate 14% → 22%, CAC payback 15 → 12 months. 'For the first time, I'm not the only person bringing in deals.' — Maya O., CEO."
 
-Elsewhere — a PE case study, anonymised: "Field-service software, newly PE-acquired, $22M revenue. Decisions: cut three trade shows, installed-base upsell programme, discount governance. Year one: EBITDA +$1.6M from marketing-led lines; price realisation 70% → 82% of list. 'The first commercial plan our board could check line by line.' — Operating partner."
+Elsewhere — a PE case study, anonymised: "Field-service software, newly PE-acquired, $22M revenue. Decisions: cut three trade shows, installed-base upsell programme, discount governance. Year one: EBITDA +$1.8M from marketing-led lines; price realisation 70% → 82% of list. 'The first commercial plan our board could check line by line.' — Operating partner."
 """.trim(),
         exercise = Exercise(
-            "Write a case study (real or realistic) for your niche in under 150 words: situation, key decisions, results, quote.",
+            "Write a case study (real or realistic) for your niche in under 200 words: situation, key decisions, results, quote.",
             listOf("Numbers before/after", "Decisions, not activities", "Credible quote", "Concise"),
         ),
         template = "case",
@@ -377,7 +377,7 @@ Writing rules that make the difference:
             QA("Write the SCQA skeleton for proposing a budget shift.", "Situation (agreed facts), Complication (what changed or is wrong), Question (what it raises), Answer (your recommendation)."),
             QA("What does MECE mean for your supporting points?", "Mutually exclusive (no overlap) and collectively exhaustive (together they cover the whole case)."),
             QA("Why send a memo instead of presenting slides for a big decision?", "Sentences force complete reasoning, everyone arrives informed, and the meeting is used to decide, not to present."),
-            QA("A slide is titled 'Q3 partner update'. Better title?", "A conclusion: 'Partners now produce our cheapest pipeline — $840 per opportunity vs $2,300 in non-brand search.'"),
+            QA("A slide is titled 'Q3 partner update'. Better title?", "A conclusion: 'Partners now produce our cheapest pipeline — $310 per opportunity vs $690 in search.'"),
         ),
         example = """
 Before (a typical monthly update): "This month the team launched two campaigns, published six articles, attended a conference and continued work on the website. Search performance was mixed. Partner leads increased. We are monitoring results closely and will report next month."
@@ -385,9 +385,9 @@ Before (a typical monthly update): "This month the team launched two campaigns, 
 After (pyramid, with SCQA):
 "Recommendation: move $15k a month from non-brand search to the partner programme from next month.
 Pipeline is on plan this quarter. But non-brand search costs rose 38% since spring while partner-sourced opportunities cost a third as much and close faster. How do we protect growth as search gets more expensive?
-1. Partners are our cheapest source: $840 per opportunity vs $2,300 in non-brand search; win rate 34% vs 19%.
+1. Partners are our cheapest source: $310 per opportunity vs $690 in search; win rate 34% vs 19%.
 2. The partner programme can absorb more: two partners have asked for co-marketing budget, and both have 300+ ICP clinics we haven't reached.
-3. The risk is limited: we keep brand and high-intent search unchanged, and review at 60 days — if partner cost per opportunity rises above $1,500, we move the money back.
+3. The risk is limited: we keep brand and high-intent search unchanged, and review at 60 days — if partner cost per opportunity rises above $550, we move the money back.
 Decision needed by Friday."
 """.trim(),
         exercise = Exercise(

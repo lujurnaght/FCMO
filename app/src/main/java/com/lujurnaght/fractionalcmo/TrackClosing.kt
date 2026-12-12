@@ -16,7 +16,7 @@ Qualify on four things, in your first conversation:
 
 Red flags: they want strategy and execution for the price of a junior; they've churned through several marketers in a year; they won't give you access to data or customers; the founder "wants marketing" but can't say what success looks like.
 
-Disqualifying isn't rude. "Honestly, I don't think I'm the right fit yet — at your stage I'd spend the money on a strong SDR first" builds enormous trust, and those founders come back later — or refer you.
+Disqualifying isn't rude. "Honestly, I don't think I'm the right fit yet — at your stage I'd spend the money on you selling yourself and a proper customer-research sprint first" builds enormous trust, and those founders come back later — or refer you.
 """.trim(),
         listOf(
             "Qualify every lead on pain, fit, power and means in call one.",
@@ -76,11 +76,11 @@ The first two minutes decide who leads the call. If you don't set the frame, the
 
 Open with an upfront contract (from the Sandler system): agree time, purpose, agenda, and the possible outcomes.
 
-"We've got 30 minutes — still good? I'd like to understand what's going on with growth, share how I'd think about it, and at the end we can decide together whether a next step makes sense. If it doesn't, it's completely fine to say so. Sound fair?"
+"We've got 45 minutes — still good? I'd like to understand what's going on with growth, share how I'd think about it, and at the end we can decide together whether a next step makes sense. If it doesn't, it's completely fine to say so. Sound fair?"
 
 That last line matters: giving them permission to say no lowers their guard and makes a real yes more likely.
 
-Then ask, don't pitch. Your credibility comes from the quality of your questions, not from your slides. A good split: they talk 70%, you talk 30%.
+Then ask, don't pitch. Your credibility comes from the quality of your questions, not from your slides. Aim to talk less than half the time — Gong's call analyses found top performers talking around 43% — and spend your share on questions and going deeper on their answers.
 
 Take notes in their exact words — you'll reuse them in the recap and proposal.
 
@@ -90,7 +90,7 @@ Avoid: presenting a deck, listing services, giving away your full diagnosis on t
 """.trim(),
         listOf(
             "Open every call with an upfront contract: time, purpose, agenda, outcomes.",
-            "Talk 30%, listen 70%, write down their exact words.",
+            "Talk under half the time, ask then go deeper, and write down their exact words.",
             "End with a dated next step.",
         ),
         listOf(
@@ -233,7 +233,7 @@ Back it with a number from their own data or a benchmark from your experience. "
 
 Then show the shape of the answer, not the steps: "There are three things I'd look at first: who's actually buying, where your best customers came from, and what happens in the first 48 hours after a demo request." That proves competence and creates the itch for the diagnostic.
 
-Blair Enns calls the mistake "free consulting": giving the full prescription before being paid devalues it, and the founder often tries to execute it badly alone.
+Blair Enns's Win Without Pitching Manifesto puts it as a rule: don't solve the client's problem before they've engaged you. Giving the full prescription free devalues it, and the founder often tries to execute it badly alone.
 
 If they push for answers: "I could guess, but you'd be paying for my guess. The diagnostic is three weeks precisely so we're not guessing."
 """.trim(),
@@ -250,7 +250,7 @@ If they push for answers: "I could guess, but you'd be paying for my guess. The 
         ),
         example = """
 Daniel (COO, Northline): "So what would you do about our ads?"
-You: "Honestly, I don't think ads are the problem. ROAS fell from 3.1 to 2.2 while your repeat-purchase rate stayed flat — that usually means you're paying to re-acquire your own customers. I'd look at three things: how much paid spend hits existing customers, what your email and SMS do for retention, and which products bring first buyers back. The diagnostic would tell us exactly how much of that $12k agency spend is buying customers you already had."
+You: "Honestly, I don't think ads are the problem. Revenue is up 4% while paid social spend rose 38% — that gap usually means the ads are increasingly reaching people who'd have bought anyway, including your own customers. I'd look at three things: what share of Meta-attributed purchases come from returning customers, what your email and SMS do for retention, and which products bring first buyers back. The diagnostic would tell us how much of your paid social budget is buying customers you already had."
 
 Elsewhere — a live reframe for a PE-backed company: "You don't have a growth problem first; you have a price realisation problem. You're pocketing about 70% of list on new deals. Before spending more on demand, I'd look at the discount bands, the free implementation and the renewal terms." The CEO asked for the diagnostic in the same call.
 """.trim(),
@@ -301,7 +301,7 @@ Ask for the decision directly: "Would you like to start on the 2nd?" — then st
 
 If they want the retainer straight away, still recommend the diagnostic as phase one inside it. Skipping diagnosis is how engagements fail in month three.
 
-Credit the fee: many fractionals credit part of the diagnostic fee against the first retainer month if they continue. It removes the "paying twice" objection without discounting.
+Credit the fee: many fractionals credit part of the diagnostic fee against the first retainer month if the client continues within 30 days. Be honest with yourself that it is a discount — a $3k credit on a $9k first month is a third off — but one given only in exchange for a commitment, not a cut to your price for the same scope. Don't combine it with a money-back guarantee on the same diagnostic: together they make the cheapest outcome for the client "say it wasn't useful".
 """.trim(),
         listOf(
             "Frame the diagnostic as risk reduction for them.",
@@ -315,7 +315,7 @@ Credit the fee: many fractionals credit part of the diagnostic fee against the f
             QA("The founder says, 'Why pay for a diagnostic? Just start.' What do you say?", "Frame it as their risk reduction: make sure we solve the right problem before committing to months of work — and offer it as phase one of the retainer, with the fee credited."),
         ),
         example = """
-"Here's what I'd suggest. A three-week Pipeline Diagnostic: I interview you, your sales team and six customers, audit the funnel and spend, and give you a diagnosis, a 90-day plan, and the slide for your board meeting on the 14th. It's $6,000, and if you continue with me afterwards, half of it comes off the first month. Would starting Monday the 2nd work?"
+"Here's what I'd suggest. A three-week Pipeline Diagnostic: I interview you, your sales team and six customers, audit the funnel and spend, and give you a diagnosis, a 90-day plan, and the slide for your board meeting on the 14th. It's $6,000, and if you continue with me within 30 days, half of it comes off the first month. Would starting Monday the 2nd work?"
 
 Elsewhere — selling a 100-Day Commercial Plan to a PE operating partner: tied to the fund's deadline ("the board approves the VCP in eight weeks"), priced against EBITDA at stake, and closed with "Shall I start on the 3rd with the CEO and CFO interviews?"
 """.trim(),
@@ -366,7 +366,7 @@ Alan Weiss's structure, adapted:
 6. What you need from them: access, a sponsor, budget for tools or ads.
 7. Timing and terms: start date, payment, notice.
 
-Keep it short: two to four pages. Long proposals are read as padding.
+Keep it short: two or three pages. Long proposals are read as padding.
 
 Three options do three jobs: the top one anchors the middle; the bottom one catches price-sensitive buyers; and the choice moves the question from "whether" to "which". Make the middle the obvious best value.
 
@@ -390,7 +390,7 @@ Situation (Maya's words): "Growth has been flat for three quarters, sales says h
 Objective: marketing-sourced pipeline that fits the ICP.
 Measures: qualified demos per month from 12 to 30; pipeline from marketing ≥ 50% by Q3.
 Value (her words): "If that half went to real prospects, we'd hit plan."
-Options: Diagnostic $6k · Diagnostic + 6-month Growth Lead $9k/mo · Growth Lead + sales alignment $13k/mo.
+Options (each starts with the three-week diagnostic, $6k, half credited if they continue within 30 days; each is built to reach the objective): Advisory — the plan plus a monthly strategy session and your marketer's coaching, $5k/mo · Growth Lead — you run the plan, the team and the weekly meeting, $9k/mo · Growth Lead + sales alignment — adds the sales process, SLA and forecast, $13k/mo.
 
 Elsewhere — a proposal to a PE-backed CEO and operating partner: the Value section was in dollars of EBITDA and enterprise value, not pipeline. Options: 100-Day Commercial Plan $28k · Plan + 6-month Value Creation Lead at $18k/month · Plan + Lead + pricing workstream with finance at $24k/month. The middle option was chosen.
 """.trim(),
@@ -416,7 +416,7 @@ The sections (Weiss):
 - Options: three, each with scope, timeline and price.
 - What you need from them: access, people, decisions.
 - Timing and terms: start date, payment terms, notice.
-One to three pages. No bio, no case studies unless asked — the call already did that work.
+Two or three pages. No bio, no case studies unless asked — the call already did that work.
 
 Designing three options: the first meets the core objective with a narrower scope; the second (the one you expect them to choose) fully meets the objectives; the third adds more value (a broader scope, faster timeline, extra work streams). Each should be a real choice.
 
@@ -426,7 +426,7 @@ After the walkthrough: send the final version with any changes and the agreement
 
 Common mistakes: sending proposals without a call; long documents with boilerplate; options that differ only by price; and no clear next step or deadline.
 
-Terms to put in every proposal so you're protected: your planned time off and how it's covered; travel and reasonable daily expenses paid by the client when they ask you to travel; paid tools, software and media budgets billed to the client, not included in your fee; your working hours and communication boundaries (and what counts as an emergency); how extra work beyond scope is priced; and payment monthly in advance, with a fair refund of unused time if either side ends early. Clarity here prevents the slow resentment that ends good engagements.
+Terms to put in every proposal so you're protected: your planned time off and how it's covered; travel and reasonable daily expenses paid by the client when they ask you to travel; paid tools, software and media budgets billed to the client, not included in your fee; your working hours and communication boundaries (and what counts as an emergency); how extra work beyond scope is priced; and payment monthly in advance. If the client ends the engagement, the notice period applies and fees already due aren't refunded; if you end it without cause, refund the unworked part of the month pro rata. Clarity here prevents the slow resentment that ends good engagements.
 """.trim(),
         breaks = """
 Three options can confuse a buyer who has already decided what they want. If they've clearly asked for one specific scope, present that with one alternative, not a menu.
@@ -469,7 +469,7 @@ You: "It's a real number. Compared to what you were expecting?"
 Karim: "We were thinking more like a freelancer."
 You: "That makes sense — a freelancer would execute campaigns. What you described is deciding which channel the next million comes from and making your new hire effective. If that's not what you need, a freelancer is the right call and I'll happily recommend one."
 
-Elsewhere — Northline's COO said, "That's more than the agency." The answer: "Compared with the agency, yes. The agency runs ads; I'm deciding whether doubling spend makes you money. On your numbers, re-buying existing customers is costing about $400k a year. Is that the problem you want solved?"
+Elsewhere — Northline's COO said, "That's more than the agency." The answer: "Compared with the agency, yes. The agency runs ads; I'm deciding whether doubling spend makes you money. On your numbers, paid social that reaches existing customers is costing about $400k a year of a $1.8M budget. Is that the problem you want solved?"
 """.trim(),
         exercise = Exercise(
             "Write how you'd say your retainer price to a founder (with value and alternative anchored first), and your answer to \"that's more than we expected\".",
@@ -608,7 +608,7 @@ You: "How did you land on four?"
 Karim: "That's what we budgeted, honestly. Maybe seven at a stretch."
 You: "Seven I can work with if we narrow it: one day a week, I own strategy and lead your new hire, and you prepay the quarter. Or nine with the full scope we discussed. Which fits better?"
 
-Elsewhere — trading with enterprise procurement (see the Spar procurement role-play): a 30% discount request became 6% off in exchange for a three-year term, a phased rollout over two quarters, net-60 payment instead of net-120, and a price lock. Total contract value rose; annual price barely moved.
+Elsewhere — advising ShiftWell's enterprise group deal (see the Spar procurement role-play), the same rule applied to a client's negotiation. Procurement asked for 30% off. Gave: 6% off, a three-year price lock, a phased rollout over two quarters. Got: a three-year term instead of one, and net-60 payment instead of the net-120 they asked for. Total contract value rose; annual price barely moved.
 """.trim(),
         exercise = Exercise(
             "A founder offers half your retainer price. Write your response: a calibrated question, then two trade options with clear scope changes.",
@@ -624,7 +624,10 @@ Negotiating like a professional.
 Prepare: know your ideal outcome, your acceptable range, your walk-away point, and your list of tradeable items (scope, term, payment terms, start date, case study rights, referrals, performance components). Estimate what the other side values most.
 
 During the negotiation:
-- Let them make the first ask when you can; it reveals what matters to them.
+- Your proposal is the anchor — the first credible number shapes the range. Let them react to it, and ask what drives their counter; that reveals what matters to them.
+- Know your BATNA — your best alternative if this deal fails (another prospect close to signing, a stronger month without this client). It sets your walk-away point and keeps you calm.
+- With several parties (a CEO, a CFO and an operating partner), find out who decides what before you negotiate: price with the CFO, scope with the CEO, the deal with whoever holds the budget. Never negotiate against yourself between them.
+- At renewal, raise rates with 60 days' notice, tied to the results: 'Over the year we've moved pipeline from X to Y. From April my fee for this scope is Z; if you'd like to keep the current fee, here's the narrower scope it buys.'
 - Ask calibrated questions: 'How did you arrive at that number?' 'What would need to be true for this to work?'
 - Trade, never give: every concession gets something in return ('If we move to a six-month commitment paid quarterly, I can reduce the monthly fee').
 - Keep the package in view: negotiate the whole deal, not one item at a time.
@@ -650,10 +653,10 @@ And negotiation styles vary across cultures: some expect several rounds and woul
     ),
 
     Lesson("clo11", "Stalled deals", 7, """
-Most lost fractional deals aren't lost to a competitor. They're lost to indecision — the founder stays with the status quo.
+Most lost fractional deals aren't lost to a competitor. They're lost to no decision — and no decision has two different causes.
 
-Matthew Dixon and Ted McKenna's research behind The JOLT Effect found that indecision, not preference for a competitor, kills a large share of deals — driven by fear of making the wrong choice. Their JOLT method:
-- Judge the indecision: is it a value problem (not convinced) or a fear problem (convinced but scared)?
+Matthew Dixon and Ted McKenna's analysis of millions of sales calls (The JOLT Effect) found that 40–60% of qualified deals end in no decision. In a minority, the buyer prefers the status quo: they aren't convinced change is worth it. In most, the buyer has agreed they should change but can't choose, out of fear of making a mistake. The two need opposite treatment. Status-quo preference needs a stronger case for change. Indecision gets worse when you push urgency or the cost of waiting, because it raises the fear. First diagnose which you face (your own pre-step: questions about outcomes and fit point to value; requests for more references, options and time point to fear). Then, for indecision, JOLT:
+- Judge the indecision: gauge how indecisive this buyer is and why — too many options, not enough information, or worry about the outcome.
 - Offer your recommendation: don't add more options; tell them what you'd do.
 - Limit the exploration: stop sending more information; it increases doubt.
 - Take risk off the table: a smaller first step, a clear exit, a guarantee.
@@ -697,7 +700,7 @@ Reviving stalled deals, step by step.
 1. Diagnose: is it a value problem (they're not convinced) or a fear problem (they're convinced but afraid to choose)? Signs of value problems: questions about outcomes, fit and alternatives. Signs of fear: asking for more references, more options, more time, or worrying about what happens if it fails.
 2. For value problems: go back to discovery — what's changed, what concerns remain, what would make the case compelling. Sometimes the honest answer is that it's not a fit.
 3. For fear problems (JOLT):
-- Judge the indecision: recognise the signs.
+- Judge the indecision: gauge how stuck they are, and which of the three causes (options, information, outcome) is driving it.
 - Offer a recommendation: 'In your situation, I'd start with the diagnostic and decide on the retainer afterwards.'
 - Limit exploration: don't send more options or information; narrow the choice.
 - Take risk off the table: smaller first step, guarantees, clear exit points, references from similar clients.
@@ -722,7 +725,13 @@ A yes isn't a client until it's signed, paid and started. The gap between them i
 
 Within 24 hours of the yes, send: the agreement (scope, price, term, notice, confidentiality), the first invoice, and a kickoff plan with dates.
 
-Keep the contract simple: scope and responsibilities, fees and payment terms (monthly in advance is standard for retainers), term and notice period (often 30 days after an initial period), confidentiality, IP, and what happens at the end.
+Keep the contract simple but complete:
+- Scope and responsibilities; fees and payment terms (monthly in advance is standard for retainers); term and notice period (often 30 days after an initial period); what happens at the end.
+- Confidentiality and IP: the client owns their data and the work made for them; you keep your methods, templates and know-how.
+- Protection for you: a cap on your liability (commonly the fees paid in the previous few months), professional indemnity insurance, and — if they give you an officer-style title such as "CMO" — written limits on your authority to spend or sign, and confirmation you're covered by their directors' and officers' insurance or are not acting as an officer.
+- Status: independent contractor, with the facts to match (your own tools, schedule and other clients) — the UK's IR35 rules and US classification tests look at the reality, not the label.
+- Data: a data processing agreement where you'll handle personal data in their CRM or ad accounts, and a clause on which AI tools may process their data, with their written consent.
+- Non-solicitation of each other's staff, if you want it — kept reasonable.
 
 Collect what you need before day one: access to analytics, CRM, ad accounts, past reports, a list of people to interview, and a named internal sponsor.
 
@@ -755,7 +764,7 @@ Elsewhere — kickoff with a PE-backed company: the checklist included the fund'
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
         withAi = """
-Agents can prepare the agreement, invoice and kickoff plan instantly and set up access requests. Use the time to make the first week's human contact excellent.
+Agents can fill your lawyer-approved contract template, draft the kickoff plan and chase access requests in minutes. Two limits: never send AI-drafted contract terms that a lawyer hasn't approved, and get the client's written consent before any of their data goes into an AI tool — put the approved tools in the agreement. Use the time saved to make the first week's human contact excellent.
 """.trim(),
         deeper = """
 Starting an engagement well.

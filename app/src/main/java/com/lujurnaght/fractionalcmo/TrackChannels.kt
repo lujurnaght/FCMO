@@ -71,7 +71,7 @@ And channel–market fit can change suddenly: a platform algorithm, a privacy ch
     ),
 
     Lesson("ch2", "Creating demand vs capturing it", 7, """
-Capturing demand harvests intent that already exists: search, review sites, comparison pages, retargeting. It's efficient but capped by how many buyers are in-market. The B2B Institute's widely cited 95:5 rule says only around 5% of B2B buyers are in-market at any moment.
+Capturing demand harvests intent that already exists: search, review sites, comparison pages, retargeting. It's efficient but capped by how many buyers are in-market. The B2B Institute's widely cited 95:5 rule (from John Dawes's research) estimates that only around 5% of B2B buyers are in-market in a given quarter, because most companies replace a supplier every few years.
 
 Creating demand builds memory and preference among the other 95%: content, community, podcasts, events, brand campaigns, founder-led social. It pays later — and it's what makes capture cheaper, because buyers already know you when they start searching.
 
@@ -140,13 +140,15 @@ Paid channels are the fastest way to buy growth — and the fastest way to burn 
 
 Start from economics: the most you can pay per customer comes from gross margin and payback targets, not from the platform's suggested bids. Then carry that number down the funnel. Platforms report cost per lead or per demo, not per customer, so multiply your maximum CAC by the conversion from that step to a closed deal: that's the most a lead or demo is worth. Skip this step and you will happily scale "cheap" leads that never become profitable customers.
 
-Test properly: a clear hypothesis, one variable at a time where possible, enough budget to reach meaningful numbers, and kill criteria set in advance ("if cost per qualified demo is above $400 after $3,000, we stop").
+Test properly: a clear hypothesis, one variable at a time where possible, enough budget to reach meaningful numbers, and kill criteria set in advance ("if cost per qualified demo is above $240 once an angle has 20 demos, we stop"). Size tests by outcomes, not dollars: an angle needs roughly 20–30 qualified conversions before its cost is readable. A budget too small for that can only show direction — say so rather than declaring a winner.
 
 On modern platforms, creative is the targeting. Algorithms find audiences; your job is to feed them many distinct creative angles grounded in customer research — pains, outcomes, objections — and to refresh before fatigue.
 
 Measure honestly. Platform-reported conversions over-count. Track to qualified pipeline and revenue in the CRM, and run incrementality tests (geo holdouts, on/off periods) for big budgets.
 
-For e-commerce, watch contribution margin, not ROAS alone: a ROAS of 3 can lose money if margins are thin or most buyers were existing customers.
+For e-commerce, watch contribution margin, not ROAS alone: break-even ROAS is 1 ÷ contribution margin, so at a 30% margin a ROAS of 3 loses money — and more so if many buyers were existing customers.
+
+New paid surfaces. ChatGPT started selling ads in the US in February 2026, opened a self-serve Ads Manager in May and reached 89 countries by October. Google is putting ads and shopping inside AI Mode. Treat assistant ads like any new channel: a small, capped test, judged on qualified pipeline or contribution with a holdout where possible — not on the platform's own conversion count. And platforms increasingly generate creative for you; keep a human approving anything that carries claims, prices or the brand.
 
 Scale gradually; most platforms punish sudden big jumps in budget. And keep paid as one part of the mix — a company entirely dependent on one ad platform is one policy change from a crisis.
 """.trim(),
@@ -158,18 +160,18 @@ Scale gradually; most platforms punish sudden big jumps in budget. And keep paid
         listOf(
             QA("ARPA \$630, 80% margin, target 12-month payback. What's the maximum CAC?", "\$630 × 0.8 × 12 = \$6,048."),
             QA("Your targeting options shrink on every ad platform. What drives who sees your ads now?", "The creative: algorithms find audiences, and distinct creative angles tell them whom to find."),
-            QA("Meta reports ROAS of 3.0 on a 30%-margin product. Making money?", "Probably not: with thin margins, and many sales from existing customers re-acquired, a ROAS of 3 can lose money."),
+            QA("Meta reports ROAS of 3.0 on a 30%-margin product. Making money?", "No. Break-even ROAS is 1 ÷ 0.30 ≈ 3.33, so every attributed order loses money before returns — and if some buyers were existing customers, the true return is lower still."),
             QA("Max CAC is \$6,000; 5% of demos become customers. An angle costs \$350 per demo. Keep it?", "No: \$350 ÷ 0.05 = \$7,000 implied CAC, above the \$6,000 limit. Max cost per demo is \$6,000 × 0.05 = \$300."),
             QA("Platform-reported ROAS is 4.0; a geo holdout shows almost no drop in revenue when ads pause. What's going on?", "The platform is claiming sales that would have happened anyway — mostly existing customers or brand searchers. Incrementality, not attribution, is the truth."),
         ),
         example = """
-ShiftWell max CAC for 12-month payback: $504 × 12 = $6,048.
-Carry it down the funnel: qualified demo → opportunity 30%, opportunity → won 22%, so 6.6% of qualified demos become customers. Max cost per qualified demo = $6,048 × 0.066 ≈ $400.
-Test: high-intent search, $4,000 budget, 3 angles (double bookings / room utilisation / insurance rejections).
-Kill criteria: cost per qualified demo > $400 after $3,000.
-Result: "double bookings" angle at $340 per qualified demo (implied CAC ≈ $5,150, inside the limit); the other two above $900 — killed. Scale the winner by ~20% a week, and re-check the implied CAC as volume grows, because the next demos usually cost more.
+ShiftWell max CAC for 12-month payback: $504 × 12 = $6,048, fully loaded. Sales time, SDR and tools cost about $2,400 per won clinic, so the media ceiling is about $3,650 per customer.
+Carry it down the funnel: qualified demo → opportunity 30%, opportunity → won 22%, so 6.6% of qualified demos become customers. Max media cost per qualified demo = $3,650 × 0.066 ≈ $240.
+Test: high-intent search, 3 angles (double bookings / room utilisation / insurance rejections), sized for about 30 qualified demos per angle — roughly $22,000 over eight weeks. A smaller budget can only show direction (click-through, demo rate), and should be read that way.
+Kill criteria: cost per qualified demo above $240 once an angle has 20 demos.
+Result: "double bookings" angle at $205 per qualified demo (implied media CAC ≈ $3,100, inside the limit); the other two above $500 — killed. Scale the winner by ~20% a week, and re-check the implied CAC as volume grows, because the next demos usually cost more.
 
-Elsewhere — Northline (DTC): max CAC came from 12-month contribution, not one order. First order $55.70 plus a 31% chance of a second ($17.27) ≈ $73 of contribution before ad cost — the break-even ceiling. With a safety margin for returns and fees, the working max CAC was set at $60. Past buyers were excluded from prospecting audiences, and creative angles came straight from switch interviews (broken zips, wet trails, five-winter jackets).
+Elsewhere — Northline (DTC): max CAC came from 12-month contribution, not one order. First order $55.70 plus a 31% chance of a second ($17.27) ≈ $73 of contribution before ad cost — the break-even ceiling. With a safety margin for discounting and uncertainty in the repeat rate (the 58% is already after returns and fees), the working max CAC was set at $60. Past buyers were excluded from prospecting audiences, and creative angles came straight from switch interviews (broken zips, wet trails, five-winter jackets).
 """.trim(),
         exercise = Exercise(
             "Design a paid test for a company in your niche: max CAC and the max cost per lead or demo it implies (show the math), hypothesis, three creative angles from customer pains, budget and kill criteria.",
@@ -296,7 +298,7 @@ Make it a joint motion: marketing warms accounts (ads, content, events), sales a
 
 Measure accounts: coverage (contacts reached per account), engagement, meetings, pipeline and win rate on target accounts versus the rest.
 
-Protect deliverability and reputation: authenticated domains, sensible daily volumes, and clean lists. One spam-flagged domain can damage the company's email for months.
+Protect deliverability and reputation. The rules are concrete now: Gmail and Yahoo (since 2024) and Microsoft's Outlook.com (since May 2025) require bulk senders to authenticate with SPF, DKIM and aligned DMARC, offer one-click unsubscribe, and keep user-reported spam below 0.3% — aim for under 0.1%. Gmail moved from warnings to outright rejections in November 2025. Strictly these rules cover mail to personal mailboxes, but business mail filters apply the same signals. Send outbound from a separate, warmed-up domain, keep daily volume per inbox modest, verify lists, and stop any sequence whose complaint or bounce rate spikes. One spam-flagged domain can damage the company's email for months.
 """.trim(),
         listOf(
             "Build outbound on a tight list, triggers and research.",
@@ -310,12 +312,12 @@ Protect deliverability and reputation: authenticated domains, sensible daily vol
             QA("An SDR team sends 2,000 AI-personalised emails a week with a 0.3% reply rate. Fix?", "Shrink the list to the ICP with real triggers, raise relevance (a true observation and hypothesis), and protect deliverability — volume without relevance is now worthless."),
         ),
         example = """
-One-to-few cluster: 40 physiotherapy groups with 3+ locations.
+One-to-few cluster: 40 physiotherapy groups with 3–6 locations (about 20–30 practitioners each), buying the Group tier at roughly $15–20k a year — the only ShiftWell segment where account-based economics work.
 Marketing: a benchmark report on room utilisation across multi-site physio groups, LinkedIn ads to their operations leads.
 Sales: personalised outreach referencing the report and each group's growth (new locations).
 Target: meetings with 12 of 40 accounts this quarter.
 
-Elsewhere — Crewline (PE): one-to-few ABM for 120 commercial contractors with 50+ technicians. Asset: an annual benchmark of missed maintenance visits by trade. Plays: LinkedIn to operations directors, a roundtable for 12 operations leaders at an industry event, and SDR outreach referencing each contractor's recent contract wins. Pipeline from the cluster: $1.4M in two quarters.
+Elsewhere — Crewline (PE): one-to-few ABM for 120 commercial contractors with 50+ technicians. Asset: an annual benchmark of missed maintenance visits by trade. Plays: LinkedIn to operations directors, a roundtable for 12 operations leaders at an industry event, and SDR outreach referencing each contractor's recent contract wins. Pipeline from the cluster: about $650k in two quarters (27 opportunities).
 """.trim(),
         exercise = Exercise(
             "Design a one-to-few ABM play for a company in your niche: the account cluster, the marketing asset, the outreach angle, and the targets.",
@@ -373,9 +375,9 @@ All three create relationships that attribution struggles to see. Track sourced 
         ),
         listOf(
             QA("A practice-management vendor, an agency and a distributor all want to partner. Which partner type is each?", "Integration, referral and reseller."),
-            QA("A partnership signed six months ago has produced nothing. What three things are usually missing?", "Clear value for the partner, simple enablement, and one owner on each side."),
             QA("You have \$30k for events targeting \$100k+ deals. Booth or something else?", "Small curated dinners or roundtables for target buyers usually beat a booth."),
-            QA("A partnership was signed six months ago and has produced nothing. What's usually missing?", "Clear value for the partner, simple enablement, and one owner on each side with targets — signatures without operating cadence produce nothing."),
+            QA("45% of partner-sourced pipeline comes from one vendor, which has just launched a module that competes with your client. What do you do?", "Treat it as a concentration risk now: keep the relationship professional, but start two or three partners in adjacent categories, move the shared customers onto direct relationships (lifecycle, success, community), and cap any single partner at about a third of pipeline. Don't wait for the leads to dry up."),
+            QA("A partnership was signed six months ago and has produced nothing — but the partner's CEO says they're 'fully committed'. What do you check, and what do you change?", "Clear value for the partner, simple enablement, and one owner on each side with targets — signatures without operating cadence produce nothing."),
         ),
         example = """
 ShiftWell partner deal with a practice-management software vendor: an integration (appointments sync), a 20% referral fee on first-year revenue, co-written guide for multi-practitioner clinics, and joint webinar for the vendor's customers. One partner manager owns it on each side. Target: 25% of new pipeline from the partner within two quarters.
@@ -424,6 +426,10 @@ What helps:
 - Third-party mentions: reviews, comparison sites, communities, press, partner pages, and analysts. Models lean heavily on what others say about you.
 - Consistent facts: the same category, audience and differentiators described the same way everywhere.
 - Being part of the conversation: original data and research that others cite.
+- Being reachable: check robots.txt, CDN and bot-protection settings — Cloudflare has blocked known AI crawlers by default on new sites since mid-2025 — and make sure key pages render without JavaScript. An assistant can't recommend what its crawler can't read.
+- For e-commerce, product feeds: assistants now show and sell products from structured catalogues (Shopify's Catalog and Agentic plan, Google's Universal Commerce Protocol, OpenAI's Agentic Commerce Protocol). Complete, accurate feeds are the new product page.
+
+Paid placement now exists too: ChatGPT ads (self-serve since May 2026) and ads in Google's AI Mode. Being in the answer is partly a media decision — but paid placement doesn't fix an inaccurate organic description.
 
 How to measure: regularly ask several AI assistants the category's key questions ("best scheduling software for clinics with shared rooms") and track whether and how you're mentioned; ask every new lead "how did you hear about us?" — analytics won't see the conversation that sent them.
 
@@ -443,7 +449,7 @@ This changes fast. Treat specifics as hypotheses to test, not rules — and keep
             QA("Three AI assistants describe your client as 'a general scheduling tool'. What's the fix?", "Consistent descriptions of category, audience and differentiators across your site, partners, reviews and profiles; answer-shaped pages; and citable original data — then re-check monthly."),
         ),
         example = """
-Week-one check for ShiftWell: three assistants asked "best scheduling software for physiotherapy clinics with shared rooms". Mentioned by one of three, described as "general scheduling tool".
+Week-one check for ShiftWell: three assistants, logged out, each asked "best scheduling software for physiotherapy clinics with shared rooms" five times (answers vary run to run). ShiftWell appeared in 4 of 15 answers, usually described as a "general scheduling tool". Re-run the same set monthly and track share of answers, not a single yes or no.
 Actions: comparison and use-case pages; push for reviews on two software review sites; consistent "scheduling for multi-practitioner clinics" description on partner pages and profiles; publish a room-utilisation benchmark others can cite.
 
 Elsewhere — Northline (DTC): asked "most durable rain jacket for long hikes", assistants mentioned two big brands and not Northline. Fixes: independent reviews on outdoor review sites, a published zip-durability test others could cite, and consistent product descriptions across retailers. Four months later, Northline appeared in two of three assistants' answers for that question.
@@ -515,8 +521,9 @@ Beware vanity wins: a higher click-through rate that brings worse leads is a los
             QA("A landing-page test shows +40% conversion after three days and 60 conversions. Ship it?", "Not yet: the sample is too small and the window too short — novelty and noise. Run to the pre-set size or duration, and check lead quality downstream."),
         ),
         example = """
-Hypothesis: if the demo form asks for number of practitioners and routes 5+ to sales within 10 minutes, qualified demo-to-opportunity rate will rise from 30% to 40%, because interviews show speed matters to office managers.
-Metric: demo → opportunity rate. Duration: 6 weeks (~300 demos). Kill: below 33% at week 6. Owner: Sara. Review: 15 March.
+Hypothesis: for clinics with 5+ practitioners, a sales call within 10 minutes of the demo request will raise demo-to-opportunity rate from 30% to 40%, because interviews show speed matters to office managers.
+Design: only 5+ demos are in the test, alternating weeks between 10-minute and next-day follow-up — so a change in mix can't fake the result.
+Metric: demo → opportunity rate. Duration: 8 weeks (~300 demos). Kill: below 33% in the fast weeks at week 8. Owner: Sara. Review: 15 March.
 
 Elsewhere — Northline (DTC): high volume allowed proper A/B tests on product pages — the 5-year zip guarantee badge lifted add-to-cart 7% across 40,000 sessions. But the most valuable experiment was a geo holdout on paid social prospecting, which showed only about half of platform-reported conversions were incremental.
 """.trim(),

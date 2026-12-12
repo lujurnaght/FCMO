@@ -97,7 +97,7 @@ As a fractional, your best long-term value can be hiring and developing the pers
         example = """
 Scorecard — Demand Generation Marketer, ShiftWell.
 Mission: produce qualified demos from multi-practitioner clinics efficiently.
-Outcomes (6 months): qualified demos/month 12 → 30; cost per qualified demo ≤ $450; partner co-marketing live with 2 vendors.
+Outcomes (6 months): qualified demos/month 120 → 180; media cost per qualified demo ≤ $240; partner co-marketing live with 2 vendors.
 Competencies: paid search, landing pages, analytics, clear writing, comfort with sales.
 Trial project: "Here's last quarter's funnel data — what would you change first and why?"
 
@@ -223,7 +223,7 @@ Be humble in reporting: show ranges and say what you don't know. Credibility com
 """.trim(),
         listOf(
             "Add self-reported attribution to every form and sales call.",
-            "Run one incrementality test per quarter on the biggest spend line.",
+            "Run one or two incrementality tests a year on the largest spend lines; quarterly only where volume allows.",
             "Agree definitions with sales in writing.",
         ),
         listOf(
@@ -233,8 +233,8 @@ Be humble in reporting: show ranges and say what you don't know. Credibility com
             QA("Self-reported attribution says 30% of deals came from podcasts; the CRM says 2%. Which is right?", "Neither alone: they measure different things. Self-reported catches demand creation that tracking misses; tracking catches the capture touch. Use both, and test incrementally where spend is large."),
         ),
         example = """
-Northline paused paid social in two regions for four weeks. Revenue in those regions fell only 6% versus comparable regions — most "paid" sales would have happened anyway (returning customers).
-Decision: cut prospecting spend 30%, exclude past buyers from paid audiences, move budget to retention flows.
+Northline paused all paid social in two regions for ten weeks, plus four weeks after to catch lagged effects. Meta's own reporting credited paid social with 12% of revenue in those regions; revenue fell 6% versus comparable regions — so about half of what the platform claimed was incremental, matching the earlier prospecting test.
+The waste concentrated in retargeting and in ads reaching past buyers. Decision: exclude past buyers from paid audiences, cut retargeting by two-thirds, keep prospecting at its current level, and run a prospecting-only holdout next quarter before touching it.
 
 Elsewhere — Crewline (PE): honest measurement meant reconciling marketing's numbers with finance's. Pipeline by source was rebuilt so that won revenue matched the finance system to within 2% — the operating partner trusted nothing until it did. Only then did channel P&Ls drive budget decisions.
 """.trim(),
@@ -303,7 +303,7 @@ Build it where the data lives (the CRM or a simple BI tool), automate the refres
             QA("The CEO's dashboard has 42 metrics and no one changes anything because of it. What do you do?", "Cut to ten numbers in funnel order, each with actual, target, trend and owner — and review them weekly with decisions recorded."),
         ),
         example = """
-ShiftWell weekly dashboard (one screen): qualified demos 27 (target 30, ↑) · pipeline created $118k (↑) · demo→opp 38% (↑) · win rate 22% (→) · payback 12 mo (↓ good) · cost/opp partners $310, search $690 · cycle 41 days (↓) · coverage next quarter 3.4× (target 4×, ⚠) · churn 1.4%/mo (↓) · NRR 108%.
+ShiftWell weekly dashboard (one screen): qualified demos this week 38 (target 40, ↑) · pipeline created this week $109k (↑) · demo→opp 38% (↑) · win rate 22% (→) · payback 12 mo (↓ good) · cost/opp partners $310, search $690 · cycle 41 days (↓) · coverage next quarter 3.4× (target 4×, ⚠) · churn 1.4%/mo (↓) · NRR 104% (↑ from 96%, target 105%).
 
 Elsewhere — Northline (DTC): the ten numbers were different — new customers, new-customer CAC, first-order contribution, AOV, repeat rate (60/90-day), revenue per email recipient, return rate, MER, stock cover on top products, and NPS from post-purchase surveys.
 """.trim(),

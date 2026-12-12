@@ -83,12 +83,13 @@ Design principles:
 - Human gates where judgment or reputation is at stake: anything customer-facing, anything with numbers going to the CEO or board, anything that commits money.
 - Evaluation: keep a small set of test inputs with known good outputs for each workflow and re-run them when models or prompts change.
 - Documentation: inputs, steps, tools, review checklist and owner for each workflow — so it's repeatable, teachable to the client's team, and part of your method.
-- Confidentiality: agree in writing what client data may go into which tools.
+- Confidentiality: agree in writing what client data may go into which tools, with data-processing terms and no-training clauses from the vendors.
+- Security: agents that read web pages, emails or reviews can be hijacked by instructions hidden in that text (prompt injection). Give each agent the least access it needs, never let one send, publish or spend without a human gate, set spending caps, and keep logs of what it did.
 
 Measure it like any investment: hours saved, cycle time (brief to live), output quality against your checklist, and — the real test — whether the bets move faster.
 """.trim(),
         listOf(
-            "Build and document one workflow a week.",
+            "Build, test and document one workflow a month; retire any that don't earn their upkeep.",
             "Own inputs, review outputs, verify facts.",
             "Agree with each client what data can go into which tools.",
         ),
@@ -190,7 +191,7 @@ Review your moat every quarter: what did each client add? If the answer is "only
         ),
         example = """
 Method: "The Pipeline Reset — Diagnose (3 weeks) · Focus (30 days) · Install (60 days)".
-Benchmarks after 8 SaaS clients: median demo → opportunity 31%; partner-sourced deals close 1.7× faster; speed-to-lead under 1 hour lifts demo → opp by a median 9 points.
+Benchmarks after 8 SaaS clients (n=8 — shown on every slide): median demo → opportunity 31%; partner-sourced deals close 1.7× faster; speed-to-lead under 1 hour is associated with a demo → opp rate 9 points higher. Directional until the sample grows; never published as 'industry' figures.
 That benchmark sheet becomes posts, a talk, and a slide in every proposal.
 
 Elsewhere — a PE-focused moat: a named method ("Commercial 100"), benchmarks from 14 PE-backed companies (median price realisation 74% of list; median share of marketing spend with no measurable pipeline 19%), and relationships with five operating partners who refer portfolio companies.
@@ -253,7 +254,7 @@ Keep a judgment journal: the decision, your reasoning, your prediction and confi
             QA("You were 80% confident in a prediction that turned out wrong. Was it a bad decision?", "Not necessarily — judge the decision by the information and reasoning at the time. Check whether 80% calibrated well across many predictions, and what you'd change in the reasoning."),
         ),
         example = """
-Journal entry: "12 Feb — Predict: moving 40% of search budget to partners raises pipeline within 60 days. Confidence 70%. Reasoning: partner-sourced deals close 1.7× faster in my benchmarks."
+Journal entry: "12 Feb — Predict: moving 40% of search budget to partners raises pipeline at least 20% within 60 days. Confidence 70%. Reasoning: partner-sourced deals close 1.7× faster in my benchmarks."
 Review 12 April: pipeline +14%, partner share 33%. Correct direction, slower than expected — partner onboarding took longer. Lesson: add 3–4 weeks for partner ramp in future forecasts.
 
 Elsewhere — a judgment journal entry from Northline: "Predict: excluding past buyers from prospecting will cut platform-reported ROAS by about 20% but raise new-customer count at similar spend. Confidence 75%." Review at 60 days: platform ROAS −24%; new customers +18%; blended contribution up. Lesson: platform ROAS is the wrong scoreboard for prospecting.
@@ -291,9 +292,9 @@ And deliberate practice in an app is a simulation. The AI panel's 'elite answer'
     ),
 
     Lesson("ai6", "AI in outbound and sales: what actually works", 8, """
-Outbound is where AI promised the most and where the backlash came fastest. The first generation of autonomous "AI SDRs" multiplied volume — and buyers noticed. Outreach's 2026 benchmarks show positive reply rates falling from about 2.1% for human outreach to about 1.3% for AI-assisted or autonomous outreach, and industry analyses report that a large share of AI SDR pilots (estimates run from 40% to 60%) were shut down within 90 days because of poor results, deliverability damage or compliance risk.
+Outbound is where AI promised the most and where the backlash came fastest. The first generation of autonomous "AI SDRs" multiplied volume — and buyers noticed. In an April 2026 analysis of 100,000 paired cold emails, Digital Applied — an agency that sells AI outbound services, so read it as vendor data — found positive replies of about 2.1% for human-written emails against 1.4% for AI-written ones, and AI copy flagged as spam far more often. Many teams abandoned their first AI SDR tools within months over poor results, damaged domains or compliance worries.
 
-But the picture isn't simply "AI doesn't work". Hybrid setups — AI doing research, list-building and drafting, humans handling relevance checks and conversations — have cut the cost per qualified opportunity sharply in several datasets (one 2026 analysis found it roughly halved, from about $487 to about $224). And some companies report strong results from AI agents running narrow, well-defined jobs with heavy human attention: re-engaging lapsed customers, following up inbound leads, recovering ghosted deals.
+But the picture isn't simply "AI doesn't work". Hybrid setups — AI doing research, list-building and drafting, humans handling relevance checks and conversations — have cut the cost per qualified opportunity sharply in several datasets (the same agency's 2026 data found it roughly halved, from about $487 to about $224 — vendor figures, but the direction matches practitioners' reports). And some companies report strong results from AI agents running narrow, well-defined jobs with heavy human attention: re-engaging lapsed customers, following up inbound leads, recovering ghosted deals.
 
 Where AI helps:
 - Signals and lists: finding accounts with real triggers (hiring, funding, technology changes, engagement with your content).
@@ -307,7 +308,7 @@ Where it backfires:
 - Named-account, senior-buyer outreach: analyses consistently find AI reply rates collapse on C-level and named-account work, where relevance and credibility matter most.
 - Volume for its own sake: more sends into crowded inboxes lowers reply rates for everyone and damages domains.
 - Unreviewed facts: one invented detail about a prospect destroys credibility.
-- Conversations: buyers increasingly detect and dislike talking to an agent pretending to be a person.
+- Conversations: buyers increasingly detect and dislike talking to an agent posing as a person — and it's increasingly unlawful. Since 2 August 2026 the EU AI Act (Article 50) requires people to be told when they're interacting with an AI system; California's bot-disclosure law covers bots used to drive sales; and in the US, AI-generated voices count as artificial under the TCPA, so AI voice calls need prior consent. Rule: no agent ever presents as human.
 
 A useful rule from 2026 practice: draw a "reply line". Everything before the reply — signal detection, research, list-building, drafting, scheduling — can be heavily automated with review. Everything after the reply — the conversation, discovery, negotiation — stays human.
 
@@ -326,14 +327,15 @@ For a fractional CMO, the job is to design the hybrid: which signals trigger out
             QA("Which metrics judge an AI-assisted outbound programme?", "Positive reply rate, meetings held, qualified pipeline, win rate and domain health — not volume."),
         ),
         example = """
-ShiftWell tried an autonomous AI SDR for a quarter: 9,000 emails, 0.6% positive replies, two domains on blocklists, and three angry replies from clinic owners who'd received four "personalised" emails with wrong details.
+ShiftWell tried an autonomous AI SDR and let it run a full quarter before anyone reviewed it: 9,000 emails, 0.6% positive replies, two domains on blocklists, and three angry replies from clinic owners who'd received four "personalised" emails with wrong details. Stop rules set before launch — spam complaints above 0.1%, bounces above 2%, or positive replies under 1% after 1,000 sends — would have ended it in week two.
 
 Redesign (the hybrid):
 - Signals: clinics posting practitioner job ads, opening a second location, or switching practice-management software.
-- Agents: research each clinic (size, rooms, specialties, software), draft a first note and two follow-ups, and book meetings for inbound replies.
-- Human: the SDR checks every fact and rewrites the hypothesis line; handles every reply and call.
+- Agents: research each clinic (size, rooms, specialties, software) and draft a first note and two follow-ups. Separately, an assistant that says it's automated replies within a minute to inbound demo requests (form fills) and offers booking times.
+- Human: the SDR checks every fact and rewrites the hypothesis line; every reply to outbound, and every call, is handled by a person.
+- Stop rules: spam complaints above 0.1% or bounces above 2% pause the sequence automatically.
 - Limits: 40 new contacts a day per inbox; warm-up and authentication fixed.
-Next quarter: 1,800 emails, 3.1% positive replies, 41 meetings (vs 23), cost per qualified opportunity down 38%. The agent's inbound follow-up alone recovered 11 meetings from demo requests that used to wait overnight.
+Next quarter: 1,800 emails, 3.1% positive replies, 41 meetings (vs 23), cost per qualified opportunity down 38%. The instant response to inbound demo requests alone recovered 11 meetings that used to wait overnight.
 """.trim(),
         exercise = Exercise(
             "Design a hybrid AI-and-human outbound programme for a company in your niche: the signals, what agents do, what humans do (where you draw the reply line), volume and deliverability rules, and the metrics you'd report.",
@@ -356,10 +358,11 @@ And a great hybrid programme can't fix a weak offer or the wrong ICP. If humans 
 A growing share of buying research now happens through AI assistants, and some purchases are starting to be made by AI agents acting for people. That changes who — or what — your marketing has to convince.
 
 Where things stand at the end of 2026:
-- B2B research: G2's April 2026 survey of over 1,000 B2B software buyers found AI chatbots now top the list of sources influencing vendor shortlists, ahead of review sites and vendor websites, with around half of buyers starting research in a chatbot.
-- Agent-led buying: Forrester predicted that in 2026 a fifth of B2B sellers would be forced into agent-led quote negotiations — buyers' agents requesting and comparing quotes within guardrails.
+- B2B research: in G2's March 2026 survey of 1,076 software buyers, AI chatbots were the top source shaping shortlists (54%, ahead of review sites at 43%) and 51% started research in a chatbot more often than in Google. G2's July 2026 buyer-behaviour report then found review sites (38%) narrowly back ahead of chatbots (37%) — the two now work as a pair: assistants build the list, reviews are how buyers check it. Gartner's May 2026 survey found 69% of buyers turn to sales reps to validate what AI told them.
+- Agent-led buying: Forrester's 2026 B2B marketing, sales and product predictions expected a fifth of B2B sellers to face agent-led quote negotiations. Its predictions for 2027 go further: agentic buying will play a role in 75% of B2B purchases, buyers will double their human interactions to check AI recommendations, and fully autonomous buying will stay concentrated in high-volume, low-risk purchases. The vendors that lose will be those whose claims buyers can't verify.
 - Consumer commerce: IBM's 2026 research found 45% of consumers already use AI for part of the buying journey, and holiday 2026 has been described as the first season where shopping agents actually pay.
-- Marketer readiness: Digiday's research found around a third of marketers have designed interfaces or workflows for agent transactions, and a similar share now treat agents as a distinct audience alongside humans.
+- Marketer readiness: Gartner's 2026 marketing survey (reported by Digiday in November) found about a third of marketers have designed interfaces or workflows for agent transactions, and a similar share treat agents as a distinct audience.
+- The commerce plumbing: Google and Shopify's Universal Commerce Protocol (January 2026) lets agents discover, cart and check out across merchants; Shopify opened its Catalog to any brand through an Agentic plan; OpenAI's Agentic Commerce Protocol connects merchants to ChatGPT, which in March 2026 pulled back from in-chat checkout toward discovery with checkout on merchant sites.
 
 What an agent needs that a human doesn't:
 - Clear, structured facts: what the product does, for whom, specifications, integrations, limits, pricing and terms — consistent across your site, feeds, marketplaces and partners.
@@ -393,8 +396,8 @@ The fractional CMO's job: run an "agent readiness" audit — what an assistant o
 Northline agent-readiness audit:
 - Asked three assistants to "find a durable waterproof hiking jacket under $300 with a long warranty": Northline appeared in one; the description cited an outdated price and no warranty.
 - Product feed missing warranty, weight and waterproof rating fields; returns policy buried in a PDF; reviews only on Northline's own site.
-Fixes (six weeks): complete product feed with structured specs and the 5-year zip guarantee; returns and warranty as clear web pages; reviews syndicated to two independent outdoor sites; agent-ready checkout through the commerce platform's new agent integration.
-Result after a quarter: Northline in three of three assistants' answers for that query; agent-referred orders 3% of online revenue, with a lower return rate than paid social orders.
+Fixes (six weeks): complete product feed with structured specs and the 5-year zip guarantee; returns and warranty as clear web pages; reviews syndicated to two independent outdoor sites; products syndicated to assistants through the store platform's agentic channel (UCP-based), with checkout either in the assistant or on Northline's site.
+Result after a quarter: Northline in three of three assistants' answers for that query; agent-referred orders 3% of online revenue, with a lower return rate than paid social orders — measured from the store platform's channel reports, because agent orders often arrive with no referrer for web analytics to see.
 
 ShiftWell (B2B): published starting prices per practitioner, a security and compliance page with downloadable documents, and a structured comparison page. Sales now hears "your pricing page was the reason we shortlisted you" on about one call in five.
 """.trim(),
@@ -402,7 +405,7 @@ ShiftWell (B2B): published starting prices per practitioner, a security and comp
             "Run an agent-readiness audit for a company in your niche: ask three AI assistants the questions your buyers ask, record what they say, list what an agent would need (facts, access, trust, comparability) that's missing, and prioritise five fixes by commercial impact.",
             listOf("Real audit with assistant answers", "Gaps mapped to facts, access, trust, comparability", "Prioritised by commercial impact", "Measurement plan included"),
         ),
-        sources = listOf("G2 — B2B buyer behaviour survey (April 2026)", "Forrester — Predictions 2026: digital commerce", "IBM Institute for Business Value — agentic commerce research (2026)", "Digiday — research on agentic commerce readiness (2026)"),
+        sources = listOf("G2 — The Answer Economy (March 2026 survey) and 2026 Buyer Behavior Report (July 2026)", "Gartner — B2B buyer survey (May 2026)", "Forrester — 2026 B2B marketing, sales and product predictions; Predictions 2027: B2B go-to-market", "IBM Institute for Business Value — agentic commerce research (2026)", "Gartner marketing survey via Digiday (November 2026)", "Google & Shopify — Universal Commerce Protocol (January 2026)"),
         checked = "2026-12-12",
         breaks = """
 Agentic buying is uneven. In many B2B categories — complex, high-value, relationship-driven purchases — agents mostly research and shortlist; people still run the buying process. Don't rebuild a client's go-to-market for agents before their buyers actually behave this way; audit, fix the facts, and monitor.

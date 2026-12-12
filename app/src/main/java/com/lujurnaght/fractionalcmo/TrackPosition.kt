@@ -175,7 +175,7 @@ Then operationalise: a scored target account list, qualifying questions on forms
             QA("Sales pushes back: 'If we stop selling to small clinics, we'll miss our number this quarter.' How do you handle the anti-ICP?", "Phase it: route small clinics to self-serve or a lighter motion now, show the win-rate and churn data, and agree a quarter-by-quarter shift — don't switch off revenue overnight."),
         ),
         example = """
-ShiftWell top 20% of customers: 8–25 practitioners, physiotherapy or multi-discipline, an office manager who owns scheduling, previously on shared calendars. Average expansion 140% in year two.
+ShiftWell top 20% of customers: 8–25 practitioners, physiotherapy or multi-discipline, an office manager who owns scheduling, previously on shared calendars. Net revenue retention 140% in year two (top-quintile customers only).
 Bottom 20%: solo or 2-person practices, price-shopping, churn within 9 months.
 ICP: multi-discipline clinics with 5–30 practitioners and an office manager. Anti-ICP: practices under 5 practitioners.
 
@@ -310,6 +310,8 @@ Madhavan Ramanujam's Monetizing Innovation argues for designing the product arou
 
 As a fractional CMO you often won't own pricing, but you should raise it. When positioning moves upmarket, pricing usually lags behind — and the mismatch quietly kills conversion or margin.
 
+Pricing in the agent era. Two shifts matter in 2026. First, when AI agents do work that people used to do, seat counts shrink while the value delivered grows — a per-seat price can fall exactly as the customer gets more from the product. Check whether your client's value metric follows users or outcomes, and look at hybrid models (a platform fee plus usage, credits or outcomes). Second, AI features carry real running costs: inference can pull software gross margins from the 80s toward 50–65%. That lowers contribution per customer and therefore the CAC the business can afford — model it before setting acquisition targets.
+
 Change pricing carefully: grandfather existing customers or give long notice, test with new customers first, and train sales on the "why" before launch.
 """.trim(),
         listOf(
@@ -324,9 +326,9 @@ Change pricing carefully: grandfather existing customers or give long notice, te
             QA("A client wants to cut prices 20% to win more deals. What do you check first?", "Win/loss reasons and discounting: are deals lost on price, or on value and fit? Cutting list price rarely fixes a value or targeting problem and drops straight off margin."),
         ),
         example = """
-ShiftWell before: one plan, $450/month flat.
-After: per-practitioner pricing — Essentials $29/practitioner (scheduling), Clinic $45 (rooms + insurance-aware booking, most popular), Group $65 (multi-location, permissions, priority support).
-A 14-practitioner clinic on Clinic: $630/month — more revenue from the best-fit customers, cheaper entry for small ones, and automatic expansion as clinics hire.
+ShiftWell before: one plan, $450/month flat, whatever the clinic's size.
+After: per-practitioner pricing — Essentials $29/practitioner (scheduling, self-serve only, no sales time), Clinic $45 (rooms + insurance-aware booking, most popular), Group $65 (multi-location, permissions, priority support).
+Effect across the range: a 14-practitioner clinic on Clinic pays $630 (+40%); a 25-practitioner one $1,125; a 7-practitioner clinic pays $315, less than before — a deliberate trade for a better-fitting tier. Small clinics land on self-serve Essentials, served without sales cost (see the self-serve lesson). Average revenue per new clinic rose from about $450 to $630, and revenue now expands automatically as clinics hire.
 
 Elsewhere — Northline (DTC): instead of discounting, good-better-best within a product line — the Trail shell ($180), the Ridge shell ($260, most popular), the Summit shell ($390, anchor). Bundles (shell + midlayer) lifted AOV from $96 to $121, which moved first-order contribution above zero after ad cost.
 """.trim(),
@@ -386,7 +388,7 @@ And never trash competitors publicly. It lowers trust. Be precise and fair; let 
             QA("A client's competitive slide lists only three rival vendors. What two layers are missing?", "Indirect alternatives and the status quo (doing nothing / spreadsheets) — often the biggest competitor."),
             QA("Sales asks for a battlecard against the main rival. What goes in it?", "When we win and lose, their claims with our answers, landmine questions, and proof."),
             QA("You have budget for one competitive research method. Which gives the most value?", "Win/loss interviews with recent buyers."),
-            QA("Win/loss shows 60% of lost deals go to 'no decision'. Where should competitive effort go?", "Into the status quo: sharper cost-of-inaction, a smaller first step, and risk reversal (JOLT) — not more battlecards against named competitors."),
+            QA("Win/loss shows 60% of lost deals go to 'no decision'. Where should competitive effort go?", "Into no-decision, not battlecards — but split it first. Buyers who prefer the status quo need a sharper case for change (cost of inaction). Buyers who agree they should change but fear getting it wrong need the opposite: a clear recommendation, fewer options, a smaller first step and risk taken off the table (JOLT). Pushing urgency on a fearful buyer makes it worse."),
         ),
         example = """
 Battlecard — ShiftWell vs BigScheduler.
@@ -395,13 +397,13 @@ We lose: single-practitioner practices (they're cheaper) and hospital groups (th
 Their claim: "All-in-one platform." Our answer: "For clinics with shared rooms, the scheduling engine is the product — ask them how they prevent room double bookings."
 Landmine: "Can you show me how two practitioners sharing one room are scheduled?"
 
-Elsewhere — Northline (DTC): the real competitor wasn't another brand, it was 'keep wearing the old jacket'. Battlecard equivalent: content on when a shell actually needs replacing, a repair service that earned trust, and a trade-in credit. Repeat customers from trade-ins became the most loyal segment.
+Elsewhere — Northline (DTC): the real competitor wasn't another brand, it was 'keep wearing the old jacket'. Battlecard equivalent: content on when a shell actually needs replacing, a repair service that earned trust, and a trade-in credit. Trade-in customers repeat at 38% within a year — well above the 31% average.
 """.trim(),
         exercise = Exercise(
             "Write a battlecard for a company in your niche against its main competitor: when we win, when we lose, their main claim and our answer, one landmine question.",
             listOf("Honest win/lose conditions", "Sharp answer to their claim", "Effective landmine", "Fair, not trash talk"),
         ),
-        sources = listOf("April Dunford — Obviously Awesome", "Matthew Dixon & Ted McKenna — The JOLT Effect (status quo)"),
+        sources = listOf("April Dunford — Obviously Awesome", "Matthew Dixon & Ted McKenna — The JOLT Effect (indecision vs status quo)"),
         withAi = """
 Competitive monitoring is now a natural agent job: websites, pricing pages, release notes, job posts and reviews summarised weekly. Use it to keep battlecards current. Win/loss interviews still need a human — buyers tell people things they'd never type into a survey.
 """.trim(),
@@ -423,7 +425,7 @@ From intelligence to tools:
 
 Landmine questions are the most useful sales tool. They're questions that lead the buyer to discover a weakness in the alternative themselves: 'How does your current tool handle two practitioners sharing a room when one runs late?' They work because the buyer reaches the conclusion, not the seller.
 
-Competing with 'no decision'. For many B2B companies, the status quo wins more deals than any competitor. Tools: quantify the cost of inaction in the buyer's numbers, offer a smaller first step (pilot, phased rollout), remove risk (guarantees, migration support), and make a clear recommendation (JOLT, Selling & closing track).
+Competing with 'no decision'. For many B2B companies, no decision wins more deals than any competitor, and it has two different causes. Status-quo preference — the buyer isn't convinced change is worth it — calls for a stronger case: quantify the cost of inaction in their numbers. Indecision — the buyer wants to change but fears making the wrong choice — is the bigger share in Dixon and McKenna's research, and urgency or fear tactics backfire on it. It calls for JOLT (Selling & closing track): judge how indecisive they are, offer a clear recommendation, limit the options and research, and take risk off the table with a smaller first step, guarantees or migration support.
 
 Keeping it current: a monthly 30-minute competitive review with sales and product; battlecards dated and updated quarterly; one owner (usually product marketing, often you).
 

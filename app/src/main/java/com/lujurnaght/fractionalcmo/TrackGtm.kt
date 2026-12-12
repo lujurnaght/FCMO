@@ -161,16 +161,16 @@ The economics: self-serve CAC must fit self-serve revenue. A cheap tier sold wit
         example = """
 ShiftWell's small clinics (under 5 practitioners) are its anti-ICP for sales: average 3 practitioners × $29 = $87 a month, 80% margin → about $70 a month contribution; churn 5.1% a month. With sales-assisted CAC of $7,500, each one destroys value.
 
-Self-serve instead: a 14-day opt-in trial of the Essentials plan, no demo. For 12-month payback, self-serve CAC must stay under about $70 × 12 = $840. At an 8% trial-to-paid rate, that means under about $67 per trial signup.
+Self-serve instead: a 14-day opt-in trial of the Essentials plan, no demo. For 12-month payback, the simple ceiling is $70 × 12 = $840 — but at 5.1% monthly churn the expected contribution in the first 12 months is only about $640, and lifetime value about $1,370. Target self-serve CAC of $450 or less (LTV:CAC about 3:1). At an 8% trial-to-paid rate, that means under about $36 per trial signup.
 PQL rule: any trial account that adds 5+ practitioners or 2+ shared rooms goes to sales within an hour — that's an ICP clinic that found the product itself.
 
-After two quarters: 60 small clinics a month self-serve at $52 per trial ($650 CAC); 7 PQLs a month routed to sales, closing at 38%. Sales stops spending time on small clinics entirely.
+After two quarters: 60 small clinics a month self-serve at $34 per trial ($425 CAC); 7 PQLs a month routed to sales, closing at 38%. Sales stops spending time on small clinics entirely.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, judge PLG fit on the four criteria, choose the entry model (trial, freemium, reverse trial or none) with reasons, write the PQL definition, and show the maximum self-serve CAC the economics allow.",
             listOf("Honest fit assessment", "Model choice tied to path to value", "Specific, usable PQL definition", "Correct self-serve economics"),
         ),
-        sources = listOf("Wes Bush — Product-Led Growth", "Kyle Poyar / ChartMogul — The Conversion Report (2026)", "OpenView Partners — product benchmarks and PQL research"),
+        sources = listOf("Wes Bush — Product-Led Growth", "Kyle Poyar / ChartMogul — The Conversion Report (2026)", "ProductLed — product-led growth benchmarks"),
         withAi = """
 AI assistants increasingly guide self-serve users through setup and answer product questions in the moment, which can lift activation. Buyers' agents may also trial and evaluate products for them. Make onboarding and documentation clear enough for both humans and machines.
 """.trim(),
@@ -235,7 +235,7 @@ Activation 22% → 41%. If the two conversion rates hold, blended trial-to-paid 
             listOf("Data-based activation definition", "Real friction identified", "Messages triggered by behaviour", "Clear link to retention or conversion"),
         ),
         template = "lifecycle",
-        sources = listOf("Wes Bush — Product-Led Growth (onboarding)", "Ramli John — Product-Led Onboarding", "Lincoln Murphy — Customer Success (time to first value)"),
+        sources = listOf("Wes Bush — Product-Led Growth (onboarding)", "Ramli John — Product-Led Onboarding", "Nick Mehta, Dan Steinman & Lincoln Murphy — Customer Success (time to first value)"),
         withAi = """
 In-product AI assistants can personalise onboarding — doing setup steps for users, answering questions, nudging toward the aha moment. Test them against your activation metric like any onboarding change. Keep the definition of activation grounded in retention data, not in how much users chat with an assistant.
 """.trim(),
@@ -263,7 +263,7 @@ For each moment, define the trigger (an event or a condition), the goal (the one
 
 B2B specifics: nurture for prospects who aren't ready (long cycles, buying committees) works best as genuinely useful content tied to their entry points, not "checking in". Account-level triggers matter: when three people from one company engage, tell sales. Customer marketing — newsletters for users, new-feature education, community invitations — reduces churn and creates expansion.
 
-DTC specifics: the core flows usually drive the majority of email revenue — welcome series, browse and cart abandonment, post-purchase (care, how-to, review request, cross-sell), replenishment where relevant, and win-back. Segment by behaviour (first-time vs repeat buyers, product category, spend), and protect margin: don't train customers to wait for discounts.
+DTC specifics: the core automated flows earn far more per recipient than campaigns — in Klaviyo's benchmarks, roughly 40% of email revenue from about 5% of sends — welcome series, browse and cart abandonment, post-purchase (care, how-to, review request, cross-sell), replenishment where relevant, and win-back. Segment by behaviour (first-time vs repeat buyers, product category, spend), and protect margin: don't train customers to wait for discounts.
 
 Rules that keep lifecycle healthy:
 - Fewer, better messages. Every message should earn its send; frequency without relevance burns the list.
@@ -295,7 +295,7 @@ After 12 months: repeat rate 36% vs 31% in the holdout. Contribution per custome
             listOf("Moments cover the full lifecycle", "Triggers are behavioural", "Clear exit rules", "Outcome-based measurement with a holdout"),
         ),
         template = "lifecycle",
-        sources = listOf("Lincoln Murphy — Customer Success", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments (holdouts)"),
+        sources = listOf("Nick Mehta, Dan Steinman & Lincoln Murphy — Customer Success", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments (holdouts)"),
         withAi = """
 Agents can write and personalise lifecycle messages at a level that used to need a team, and segment by behaviour automatically. Guard against volume: more messages, even personalised ones, can burn lists. Measure by outcome per recipient with holdouts, and keep a human editor on voice and accuracy.
 """.trim(),
@@ -324,7 +324,7 @@ Levers marketing can pull:
 - Packaging and pricing: a value metric that grows with the customer (seats, practitioners, transactions) expands revenue automatically. Tiers with clear reasons to upgrade create planned expansion.
 - Expansion triggers: usage near plan limits, a growing team, a new location, a feature they're working around — each a moment for an in-product prompt, a message, or a call from the account owner.
 - Adoption campaigns: customers who use more features retain and expand more. Education, webinars, in-app tours and success stories for under-used features.
-- Advocacy: reviews, references, case studies, referrals and communities. Happy customers are the most credible marketing a company has.
+- Advocacy: reviews, references, case studies, referrals and communities. Happy customers are the most credible marketing a company has. Review programmes have legal edges: the US FTC's rule on consumer reviews (in force since October 2024) bans buying fake reviews and offering incentives for positive ones, EU consumer law requires honesty about how reviews are collected, and G2 and Capterra have their own incentive rules. Ask every customer, disclose any incentive, and never make it conditional on the rating.
 - Account-based expansion: for larger customers, treat other teams, divisions or sites as target accounts, with the existing champion's help.
 
 Work with customer success. Expansion and retention are joint motions: success owns the relationship and health; marketing owns the programmes, content and triggers that scale it. Agree on a health score, an expansion playbook, and who contacts whom when.
@@ -353,19 +353,19 @@ ShiftWell NRR bridge, last year's cohort (start = 100):
 Churn −11 (mostly small clinics), contraction −2, expansion +9 (practitioners added on per-practitioner plans) → NRR 96%.
 
 Plan for next year:
-- Churn −6: anti-ICP acquisition stopped (Growth economics track), small clinics moved to self-serve, onboarding fixes (activation lesson).
+- Churn −8: the existing base is what NRR measures, so the savings come from saving customers already here — onboarding fixes (activation lesson), save plays for at-risk accounts, and moving struggling small clinics to self-serve Essentials instead of losing them. Stopping anti-ICP acquisition improves future cohorts, not this one.
 - Contraction −2.
-- Expansion +18: practitioner growth +9 as before; multi-location upgrades to the Group plan +6 (launch lesson); insurance-aware booking add-on +3 via in-app trigger when claims are rejected.
-Target NRR = 100 − 6 − 2 + 18 = 110%.
+- Expansion +15: practitioner growth +9 as before; Essentials → Clinic upgrades triggered in-app when claims are rejected +4; multi-location clinics moving to the Group plan +2 (about 15 clinics × 20 practitioners × $240 a year ≈ $72k).
+Target NRR = 100 − 8 − 2 + 15 = 105%. Gross revenue retention (churn and contraction only) = 90%, up from 87% — the number a PE buyer or lender will look at first.
 
-Advocacy: 25 champions recruited at go-live milestones; reference pool tracked in the CRM; quarterly customer roundtable for office managers. Review count on the two main software review sites 31 → 140 in a year.
+Advocacy: 25 champions recruited at go-live milestones; reference pool tracked in the CRM; quarterly customer roundtable for office managers. Review count on the two main software review sites 31 → 140 in a year — every customer invited, whatever their likely rating, with any incentive disclosed and within each site's rules.
 """.trim(),
         exercise = Exercise(
             "Build an NRR bridge (realistic invented numbers) for a company in your niche, then plan next year's: the levers for churn, contraction and expansion, three expansion triggers with the play for each, and the advocacy programme.",
             listOf("Correct bridge arithmetic", "Levers tied to each line", "Concrete trigger plays", "Advocacy run as a programme"),
         ),
         template = "plan90",
-        sources = listOf("Lincoln Murphy — Customer Success", "Madhavan Ramanujam & Georg Tacke — Monetizing Innovation (value metrics)", "David Skok — For Entrepreneurs (negative churn)"),
+        sources = listOf("Nick Mehta, Dan Steinman & Lincoln Murphy — Customer Success", "Madhavan Ramanujam & Georg Tacke — Monetizing Innovation (value metrics)", "David Skok — For Entrepreneurs (negative churn)"),
         withAi = """
 Agents can watch usage, support and billing signals and flag expansion and churn-risk moments for customer success. Use them to make triggers timely; keep the conversations — renewal, expansion, rescue — human, because that's where trust is decided.
 """.trim(),

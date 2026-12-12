@@ -23,8 +23,8 @@ Careful with LTV for young companies: churn data is thin, so LTV is a guess. Pay
         ),
         listOf(
             QA("CAC is \$7,500, ARPA \$630/month, gross margin 80%. What's payback?", "\$7,500 ÷ (\$630 × 0.8) = about 14.9 months."),
-            QA("ARPA \$630/month, 80% margin, 2% monthly churn. What's LTV?", "\$630 × 0.8 ÷ 0.02 = \$25,200."),
-            QA("LTV is \$25,200 and CAC \$7,500. Healthy by the classic rule?", "Yes — about 3.4:1, above the classic ~3:1."),
+            QA("ARPA \$630/month, 80% margin, 2.5% monthly churn. The board deck shows LTV computed at 1% churn 'because that's our best segment'. What do you put on the slide?", "Blended LTV: \$630 × 0.8 ÷ 0.025 = \$20,160 — and the segment figure separately. Using the best segment's churn for the whole base overstates LTV by 2.5×."),
+            QA("LTV is \$20,160 and CAC \$7,500. The CEO calls it healthy. Is it?", "No — about 2.7:1, below the classic ~3:1. The fix is mix: per-channel CAC and churn by segment will show which channel brings short-lived customers."),
             QA("Blended CAC looks fine, but one channel costs \$14,800 per customer. Why compute CAC per channel?", "Blended CAC hides channels that lose money; per-channel CAC shows where to cut and where to scale."),
             QA("Blended CAC is \$7,500 and payback 15 months — 'fine'. What's your next question?", "CAC and payback by channel and segment. Blended numbers can hide a channel with a 29-month payback behind a cheap referral channel."),
         ),
@@ -32,7 +32,7 @@ Careful with LTV for young companies: churn data is thin, so LTV is a guess. Pay
 ShiftWell: S&M cost last quarter $240,000; 32 new clinics → CAC $7,500.
 Average revenue $630/month, gross margin 80% → $504/month contribution.
 Payback = 7,500 ÷ 504 ≈ 15 months.
-By channel: partners CAC $3,100 (payback 6 months); Google Ads CAC $14,800 (payback 29 months). Blended looked "okay"; Google Ads was losing money for two years per customer.
+By channel: partners CAC $3,100 (payback 6 months); Google Ads CAC $14,800 (payback 29 months). Blended looked "okay". But Google Ads mostly brought small clinics, which churn at 5.1% a month — about 20 months of average life. A 29-month payback means those customers never pay back.
 
 Elsewhere — Northline (DTC): CAC payback is measured in orders, not months. Paid CAC $62; first-order contribution $55.70 before ad cost → the first order doesn't pay back. With a 31% 12-month repeat rate, payback arrives only for repeat buyers. The unit economics question for DTC: how many customers reach their second order, and how fast?
 """.trim(),
@@ -95,15 +95,15 @@ Build it in a sheet with assumptions in one place so you can change a rate and s
         listOf(
             QA("The CEO wants \$1M of new ARR. In what order do you build the reverse funnel?", "Revenue → deals → opportunities → qualified leads → leads → traffic or touches."),
             QA("The sales cycle is 90 days and revenue is needed in Q3. When must the leads arrive?", "One cycle earlier — in Q2 — because leads become revenue a cycle later."),
-            QA("Lead→opp is 12%, opp→win 30%, visit→lead 2%. Where do you invest first?", "In the biggest bottleneck relative to benchmarks — here probably lead → opportunity — before buying more volume."),
+            QA("Lead→opp is 12% (it was 25% a year ago), opp→win 30% (steady), visit→lead 2% (steady). Where do you invest first?", "Lead → opportunity: it halved while the other steps held, so something changed — lead quality, routing or sales follow-up. Diagnose and fix that before buying more volume."),
             QA("The reverse funnel says you need 2,400 qualified leads; you get 1,400. The CEO says 'buy more leads'. Your answer?", "First check the weakest conversion step: raising one step (e.g. lead → opportunity from 30% to 40%) can close much of the gap more cheaply than buying volume."),
         ),
         example = """
 Goal: $1.2M new ARR this year at $7,560 ACV → 159 deals.
 Win rate 22% → 723 opportunities. Lead → opp 30% → 2,410 qualified leads, ~200 a month.
-Current: 120 qualified leads a month. Gap: 80/month.
+Current: 120 qualified leads (demo requests) a month. Gap: 80/month.
 Option A: +80 leads/month via ads at ~$350 each = $28k/month.
-Option B: raise lead → opp from 30% to 40% by routing demos within 10 minutes → needs only ~150 leads/month. B is far cheaper — do it first.
+Option B: raise lead → opp from 30% to 40% by routing demos within 10 minutes → needs only ~150 leads/month. B is far cheaper — do it first, then close the remaining 30 a month with partners or ads (about $10.5k a month at $350).
 
 Elsewhere — Crewline (PE): target +$5M new ARR next year. Expansion is 40% of new revenue → $2M from upsell, $3M from new logos. At $24k ACV, 125 new logos; win rate 25% → 500 opportunities; lead → opp 20% → 2,500 qualified leads. The installed base needs its own funnel: 1,800 customers, 12% upsell rate → about 216 upsells at $9.3k ≈ $2M. Two funnels, two owners.
 """.trim(),
@@ -173,7 +173,7 @@ Look at churn reasons by segment. You'll often find that churned customers match
         ),
         example = """
 ShiftWell churn: 2.5%/month overall. Under-5-practitioner clinics: 5.1%/month. 5–30 practitioners: 0.9%/month.
-The fix isn't a retention campaign — it's stopping acquisition of small clinics. Moving the mix shifts blended churn toward ~1.3% within a year, roughly doubling average customer lifetime.
+The fix isn't a retention campaign — it's stopping acquisition of small clinics. Changing the mix pulls new-cohort churn toward ~1.3% almost immediately; blended churn gets there over two to three years as the old small-clinic cohort runs off. Average customer lifetime roughly doubles.
 
 Elsewhere — Northline (DTC): retention is repeat purchase, not churn. Cohort curves by first product showed technical-shell buyers kept buying (46% repeat within a year) while sale-item buyers mostly didn't (19%). The fix was acquisition — whom the ads targeted — more than any retention campaign.
 """.trim(),
@@ -220,7 +220,7 @@ And some churn is healthy: customers who were never a fit, leaving early. Loweri
     Lesson("num5", "Forecasting pipeline", 8, """
 Boards and CEOs want to know what's coming, not just what happened. Forecasting is how a CMO earns trust.
 
-Sales velocity is the simplest model: (opportunities × win rate × average deal size) ÷ sales cycle length (days) = revenue per day. It shows the four levers — more opportunities, higher win rate, bigger deals, shorter cycles — and lets you test which change matters most.
+Sales velocity is the simplest model: (open opportunities × win rate × average deal size) ÷ sales cycle length (days) = revenue per day. Use open pipeline — the stock of live opportunities — not opportunities created per month, or you count time twice. It shows the four levers — more opportunities, higher win rate, bigger deals, shorter cycles — and lets you test which change matters most.
 
 Pipeline coverage: compare open pipeline with the target for the period. If win rate is 25%, you need roughly 4× coverage. Low coverage two months before quarter-end is your early warning.
 
@@ -236,15 +236,15 @@ Forecasts are always wrong; good ones are explained. Write the assumptions next 
             "Write assumptions next to every forecast and explain variances.",
         ),
         listOf(
-            QA("60 opportunities, 22% win rate, \$7,560 deals, 45-day cycle. What's the sales velocity?", "(60 × 0.22 × \$7,560) ÷ 45 ≈ \$2,218 per day."),
+            QA("72 open opportunities, 22% win rate, \$7,560 deals, 45-day cycle. The CEO wants to 'just shorten the cycle' to grow faster. What's the velocity, and is that the right lever?", "(72 × 0.22 × \$7,560) ÷ 45 ≈ \$2,660 a day, about \$80k of new ARR a month. A shorter cycle pulls revenue forward once; unless fewer deals go stale, steady-state bookings depend on win rate and qualified volume. Push win rate first."),
             QA("Win rate is 25% and next quarter's target is \$500k. How much pipeline do you need?", "About 4× — roughly \$2M."),
             QA("The board stopped trusting marketing's forecasts. What makes a forecast trustworthy?", "Stated assumptions, monthly updates, and variances explained — not just a number."),
             QA("Pipeline coverage for next quarter is 2.1× at a 25% win rate, eight weeks out. What do you say and do?", "Raise it now: coverage implies roughly half the target. Present the gap, the realistic recovery (which deals, which sources), and reset expectations if needed — before the quarter, not after."),
         ),
         example = """
-ShiftWell: 60 opps/month × 22% × $7,560 ÷ 45 days ≈ $2,218/day (~$66k new ARR/month).
-Lever tests: win rate to 28% → +27%. Cycle from 45 to 35 days → +29%. Deal size +10% via per-practitioner pricing → +10%. Opps +20% via ads → +20% at a high cost.
-Cheapest big lever: shorten the cycle (faster demos, a clear trial plan).
+ShiftWell: 72 open opportunities × 22% × $7,560 ÷ 45 days ≈ $2,660/day (~$80k new ARR a month — about 32 clinics a quarter, matching the CAC example).
+Lever tests: win rate to 28% → +27%. Cycle from 45 to 35 days → +29% on paper, but mostly a one-time pull-forward. Deal size +10% by moving multi-location clinics to the Group tier → +10%. Open opportunities +20% via ads → +20% at a high cost.
+Chosen lever: win rate (tighter qualification, the double-booking story, a clear trial plan). It lifts bookings every month; the cycle work comes second, for cash timing and fewer stale deals.
 
 Elsewhere — Northline (DTC): no pipeline to forecast, so the forecast is built from cohorts: new customers per month from planned spend at an expected CAC, plus repeat revenue from each past cohort's curve. The variance explanation that kept credibility: "New-customer revenue missed by 12% because CPMs rose 20% in November; repeat revenue beat by 8%, so total is 4% behind."
 """.trim(),
@@ -282,6 +282,8 @@ Common mistakes: forecasting from reps' hopes rather than stage criteria; ignori
         breaks = """
 Stage-weighted forecasts are only as good as stage definitions. If reps move deals forward on hope, historical close rates by stage are meaningless. Fix exit criteria (RevOps track) before trusting the forecast.
 
+Cycle length is the most misread lever. Shortening it pulls revenue forward once and improves cash timing; it raises steady-state bookings only if fewer deals go stale or get lost while waiting. If opportunity creation stays flat, a faster cycle doesn't make the company bigger.
+
 The velocity formula is a lever comparison tool, not a forecasting engine. The four levers aren't independent — pushing deal size up often lengthens cycles and lowers win rates. Use it to find the cheapest lever, then test.
 
 And for young companies with few deals, any forecast is a range. Present it as one — best case, likely, worst case with the assumptions — rather than a single number you'll miss.
@@ -310,7 +312,7 @@ A CMO fluent in these numbers is treated as an executive. One who reports only l
         ),
         listOf(
             QA("Net new ARR last quarter \$190k on prior-quarter S&M of \$240k. Magic number, and is it efficient?", "0.79 — above ~0.75, efficient."),
-            QA("Net burn \$300k, net new ARR \$190k. Burn multiple, and verdict?", "1.58 — acceptable but heading toward worrying (under 1 excellent, above 2 worrying)."),
+            QA("Net burn \$300k, net new ARR \$190k. Burn multiple, and verdict?", "1.58. On David Sacks's original scale (under 1 amazing, 1–1.5 great, 1.5–2 good, 2–3 suspect, above 3 bad) it's 'good' — but investors in tighter markets expect nearer 1, so show the path down."),
             QA("Growth 25%, profit margin 10%. Does the company pass the Rule of 40?", "No — 35%."),
             QA("Magic number is 0.4 and the board is alarmed. What context do you bring?", "Which spend is new (channels that haven't matured yet), seasonality, and the sales cycle lag — then the plan to raise it. A low magic number with a clear explanation is survivable; an unexplained one isn't."),
         ),
@@ -446,12 +448,12 @@ Ask for the P&L in the diagnostic. Founders sometimes hesitate; explain that you
         ),
         listOf(
             QA("Two products: 80% and 40% gross margin. Why does the CMO care?", "Gross margin sets how much you can afford to pay for a customer — the low-margin product supports far less CAC."),
-            QA("A DTC order of \$96 at 58% margin, with \$62 ad cost. What's its contribution after marketing?", "\$96 × 0.58 − \$62 = −\$6.32 — the first order loses money."),
+            QA("A DTC order of \$96 at 58% margin, with \$62 ad cost. What's its contribution after marketing?", "\$96 × 0.58 ≈ \$55.70 of contribution, minus \$62 ≈ −\$6.30 — the first order loses money."),
             QA("Your plan pays back in 18 months; runway is 12 months. What do you do?", "Change the plan: a plan's payback must fit inside the runway (unless new funding is certain)."),
             QA("A founder refuses to share the P&L during the diagnostic. What do you do?", "Explain you can't recommend spend without margin and runway; offer a confidentiality agreement or ranges. If they still refuse, it's a signal about trust and fit — consider walking away."),
         ),
         example = """
-Northline (DTC apparel): AOV $96, gross margin 58% → $55.70. Paid CAC $62 → first order loses $6.30.
+Northline (DTC apparel): AOV $96, contribution margin 58% after product cost, shipping, fulfilment, payment fees and returns → $55.70. Paid CAC $62 → first order loses $6.30.
 Repeat rate within 12 months: 31%, second order margin $55.70 → expected 12-month contribution per customer ≈ $11.
 ROAS of 2.2 looked fine; the business barely profits per customer. Fix: retention flows and bundles that lift AOV before scaling spend.
 

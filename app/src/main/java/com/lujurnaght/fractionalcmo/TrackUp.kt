@@ -42,10 +42,10 @@ Set expectations with the board: the first year of an upmarket move produces pip
             QA("What should the board expect in year one of an upmarket move?", "Pipeline, engaged target accounts, pilots and a few lighthouse customers — not a revenue step change."),
         ),
         example = """
-ShiftWell considers physio and rehab groups with 20+ sites. Evidence: three such groups are already customers (bought one site at a time), retain at 100% and expanded 160% in a year.
+ShiftWell considers physio and rehab groups with 20+ sites. Evidence: three such groups are already customers (bought one site at a time), retain at 100% and run at 160% net revenue retention.
 
 Requirements from interviews: single sign-on, group-level reporting, an integration with the main clinical record system, a security questionnaire answered in writing, and one contract for all sites.
-Plan: Group Enterprise tier (platform fee plus per-practitioner pricing), average contract about $90k a year (vs $7,560 in the core); security pack and SSO in two quarters; one enterprise seller hired; one-to-one ABM on 40 named groups; the three existing group customers as references.
+Plan: Group Enterprise tier (platform fee plus per-practitioner pricing), average contract about $90k a year (vs $7,560 in the core); security pack and SSO in two quarters; one enterprise seller hired; one-to-one ABM on the 10 largest named groups and one-to-few on 30 more; the three existing group customers as references.
 Year one: 22 of 40 groups engaged, 9 pilots, 4 signed ($360k ARR). Core motion kept fully funded and still grew 24%.
 """.trim(),
         exercise = Exercise(
@@ -66,7 +66,7 @@ And moving down-market (smaller customers, self-serve) has its own traps: lower 
     ),
 
     Lesson("up2", "Selling to enterprise buying committees", 7, """
-In complex B2B purchases, nobody buys alone. Gartner describes a typical buying group for a complex solution as six to ten decision-makers, each with their own concerns — and buyers spend only a small part of the buying process with suppliers at all (around 17% of their time, shared across every supplier they're considering). Most of the decision happens when you're not in the room.
+In complex B2B purchases, nobody buys alone. Forrester's 2026 State of Business Buying (nearly 18,000 buyers) found buying groups growing: when a purchase includes generative AI features, the group doubles, from seven people to fourteen, and procurement is a decision-maker in 53% of purchases. Nearly all buyers (94%) use AI during the process. Gartner's May 2026 survey found 69% of B2B buyers turn to sales reps to check what AI has told them — reps matter most at the moments of doubt. And Gartner's older finding still holds in spirit: buyers spend only a small part of the journey with suppliers (around 17% of their time in its 2019 research, shared across every supplier). Most of the decision happens when you're not in the room.
 
 Map the buying committee for every target account:
 - Economic buyer: owns the budget and the final decision (often a COO, CFO or CEO).
@@ -117,7 +117,7 @@ Mutual action plan: 11 steps over 14 weeks, owners on both sides. Signed in week
             listOf("Complete committee map with real concerns", "Useful champion kit", "Realistic mutual action plan", "Multi-threading built in"),
         ),
         template = "discovery",
-        sources = listOf("Gartner — research on the B2B buying journey and buying groups", "Brent Adamson, Matthew Dixon & others — The Challenger Customer", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization (mutual action plans)"),
+        sources = listOf("Forrester — The State of Business Buying, 2026", "Gartner — B2B buyer survey (May 2026) and research on the B2B buying journey", "Brent Adamson, Matthew Dixon & others — The Challenger Customer", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
         withAi = """
 Buying committees increasingly use AI to research vendors, summarise proposals and even run parts of procurement. Make the champion kit and proposal easy for an AI to summarise accurately, and keep human relationships with each member — trust still decides enterprise deals.
 """.trim(),
@@ -171,10 +171,11 @@ And protect the home market. International expansion consumes leadership attenti
         ),
         example = """
 Crewline considers Canada (the PE plan's "next chapter").
-Evidence: 4% of trial signups already from Canada with no marketing; CoolBook (acquired HVAC tool) has 40 Canadian customers; trades and buying behaviour similar; two local competitors, neither strong in commercial HVAC; requirements — CAD pricing, provincial sales taxes, French for Quebec, and customer questions about data storage.
+Evidence: 4% of trial signups already from Canada with no marketing; CoolBook (acquired HVAC tool) has 40 Canadian customers; trades and buying behaviour similar; two local competitors, neither strong in commercial HVAC; requirements — CAD pricing, provincial sales taxes, French for Quebec (Bill 96 tightened French-language rules for commerce and contracts), Canada's anti-spam law (CASL) for any email outreach, and customer questions about data storage.
 Decision: start with English-speaking provinces; Quebec later with French product and support.
-Test (two quarters): CAD pricing page, localised search campaigns, partnership with a national HVAC contractors' association, outreach to 150 target contractors by a US-based senior seller.
-Success criteria: 60 customers, CAC within 20% of the US figure. Result: 71 customers, CAC 12% higher than the US. Next: a Toronto-based country lead and data hosting in Canada.
+Test (two quarters): CAD pricing page, localised search campaigns, partnership with a national HVAC contractors' association, and outreach to 150 target contractors by a US-based senior seller — CASL-compliant (implied consent from published business contacts, relevance to their role, dated records, unsubscribe in every message).
+Success criteria: 15 new logos (not counting CoolBook's 40 migrating accounts), CAC within 20% of the US figure. Kill criteria: fewer than 8 new logos or CAC above 1.5× the US by the end of Q2 — stop and keep serving existing Canadian customers from the US.
+Result: 18 new logos plus 36 of the 40 CoolBook accounts migrated; CAC 12% higher than the US. Next: a Toronto-based country lead and data hosting in Canada.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, choose the next country with evidence on the five factors, design a two-quarter entry test (demand tests, partners, first sales), what you'd localise first, and the success and kill criteria.",
@@ -224,10 +225,10 @@ If you do pursue a new category: write the point of view (the problem, why now, 
             QA("How do you measure category adoption?", "Search interest in the category term, analysts and press using it, competitors adopting the language."),
         ),
         example = """
-Ledgerly (fintech for agencies, $2.5M ARR, 18 months of runway) wants to launch the category "Agency Finance OS".
+Ledgerly (fintech for agencies, bootstrapped and profitable, $2.5M ARR — it can fund one major bet a year) wants to launch the category "Agency Finance OS".
 Test: 12 agency founders shown the category name — 2 understood it; asked what it replaces, most said "our accountant and spreadsheets". Search interest in the term: none. Budget line: "accounting software".
 Decision: position as "cash-flow forecasting for agencies" — a clear subsegment of finance software buyers already budget for — with a sharp point of view: "Agencies don't go broke from lack of profit; they go broke waiting to get paid."
-Six months later: demo-to-opportunity rate 24% → 36%; sales cycle 52 → 38 days. Point of view used in content and the pitch; the "OS" story saved for later, when the product covers more of the finance workflow and the company has the funding to teach it.
+Six months later: demo-to-opportunity rate 24% → 36%; sales cycle 52 → 38 days. Point of view used in content and the pitch; the "OS" story saved for later, when the product covers more of the finance workflow and the company can afford to teach it.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche (or one you know) that talks about creating a category, test the case against the five requirements, then write the alternative 'big fish, small pond' positioning and the point of view you'd use either way.",

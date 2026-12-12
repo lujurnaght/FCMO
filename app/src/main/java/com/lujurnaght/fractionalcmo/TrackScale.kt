@@ -8,7 +8,7 @@ A solo fractional CMO hits a ceiling around three or four retainers. Past that, 
 
 Five ways to break the ceiling, usually combined:
 
-1. Raise your price. The cheapest lever. With proof in a niche and a full calendar, new clients should pay more (Pipeline track: raise when you're over 80% booked or winning almost everything). Going from $10k to $15k a month on three retainers adds $15k a month with no extra hours.
+1. Raise your price. The cheapest lever. With proof in a niche and a full calendar, new clients should pay more (Pipeline track: raise when you're over 80% booked or winning almost everything). Moving from $10k to $15k as each of three retainers renews or is replaced adds $15k a month within about a year, with no extra hours. Existing clients get notice and a reason — the results — at renewal.
 
 2. Productise the diagnostic. A fixed-scope, repeatable diagnostic with templates and a clear method can be sold more often, delivered faster, and partly delegated. It's also the best feeder for retainers.
 
@@ -39,11 +39,11 @@ Track the right numbers once you leverage: revenue, gross margin after associate
 Year one, solo: three retainers at $10k = $30k a month, about five days a week including your own pipeline.
 
 Year three, leveraged:
-- One retainer you lead personally at $15k (two days a week).
+- One retainer you lead personally at $15k (one anchor day a week, plus calls).
 - Three associate-led retainers billed at $12k each; each associate costs $6,500 a month; you spend half a day a week on each (strategy reviews, monthly exec meeting). Margin: 3 × $5,500 = $16,500.
 - One productised diagnostic a month at $18k; an associate does about 60% of the work for $5k. Margin $13k; about one day a week of your time.
 - Four advisory clients at $3k (about half a day a week in total).
-Revenue: $15k + $36k + $18k + $12k = $81k a month. Margin before overheads: $15k + $16.5k + $13k + $12k = $56.5k. Your time: still about five days a week.
+Revenue: $15k + $36k + $18k + $12k = $81k a month. Margin before overheads: $15k + $16.5k + $13k + $12k = $56.5k. Your time: about five days a week — 1 on your own client, 1.5 on associates, 1 on diagnostics, 0.5 on advisory, and 1 reserved for selling, hiring and running the firm. Without that last day the firm hits the same prospecting ceiling the solo practice did.
 """.trim(),
         exercise = Exercise(
             "Design your practice for three years from now: which leverage models you'll use, the monthly revenue and margin from each (show the math), your days per week, and the one risk each model adds.",
@@ -212,13 +212,13 @@ Other useful structures: prepayment discounts, a reduced fee with a case-study a
             QA("Why should equity vest over the engagement?", "You earn it as you deliver; it protects both sides if the engagement ends early."),
             QA("Five rules for a performance fee?", "Precise metric, written baseline, factors you control, a cap and timing, and a base fee that covers your cost."),
             QA("Roughly what size are typical advisor equity grants?", "Small — fractions of a percent, larger at earlier stages and deeper involvement (FAST and Carta guidance)."),
-            QA("A founder offers a performance bonus on profit. Why push for revenue instead?", "Profit depends on costs and decisions you don't control; revenue (or pipeline) above the current baseline is what your work actually moves."),
+            QA("A founder offers a performance bonus on net profit. What do you counter with, and why?", "Gross profit or qualified pipeline above the current baseline, excluding price changes, with quality gates (margin floor, CAC ceiling). Net profit depends on costs you don't control; pure revenue can be bought with discounts — the gates stop the bonus rewarding unprofitable growth."),
         ),
         example = """
 Offer: $6,000 a month plus 0.5% in options vesting over 24 months, instead of $9,000 cash. Post-money valuation $12M.
 Cash forgone over 24 months: $3,000 × 24 = $72,000, certain and now.
-Equity: 0.5% of $12M = $60,000 on paper today. Assume later rounds dilute it to about 0.25% by exit.
-- Exit at $100M: about $250,000. Exit at $40M: about $100,000. Failure or small sale: close to zero.
+Equity: options carry a strike price set at roughly the current fair value of common stock, so their value today is close to zero — you gain only from growth above the strike. 0.5% of the company at a post-money of $12M looks like "$60,000" but isn't. Assume later rounds dilute it to about 0.25% by exit, investors' liquidation preferences (1× non-participating is common) are paid first, and exercising costs about $18,000.
+- Exit at $100M: about $250,000 − $18,000 ≈ $230,000 before tax. Exit at $40M: about $80,000, less if preferences bite. Failure or small sale: zero.
 If you think there's roughly a 20% chance of an exit of $40M or more, the expected value is around $20,000–50,000 — less than the $72,000 forgone, and years later.
 Counter-offer: $8,000 a month plus 0.25% vesting over 24 months, with acceleration if the company is sold. Accepted at $8,000 + 0.3%.
 """.trim(),
@@ -236,7 +236,7 @@ Practical guardrails for upside deals.
 
 Get the base first. Before accepting any reduced-cash deal — equity or performance pay — have a stable base of recurring income that covers your life and business (many fractionals use a rough threshold around $20k a month, adjusted to their own costs) plus about six months of savings, and a pipeline that could replace a client. Upside deals taken out of necessity are usually bad deals.
 
-Prefer revenue share over profit share. If you take a performance component, tie it to revenue (or qualified pipeline) above the current run rate, not to profit. Profit depends on costs and decisions you don't control — supply chains, salaries, how owners pay themselves. Example: '$5,000 a month plus 5% of monthly revenue above the current $180k baseline, with the bonus capped at $8,000 a month, reviewed quarterly.'
+Tie performance pay to what your work moves, with quality gates. Net profit depends on costs and decisions you don't control — supply chains, salaries, how owners pay themselves. Revenue alone can be gamed by buying unprofitable growth (deep discounts, expensive acquisition) and rewards price rises you didn't make. Better: gross profit or qualified pipeline above the current baseline, excluding price changes, with gates (gross margin above an agreed floor, CAC under a ceiling). Example: '$5,000 a month plus 5% of monthly gross profit above the current baseline, excluding list-price changes, paid only while blended CAC payback stays under 15 months, capped at $8,000 a month, reviewed quarterly.' In regulated sectors — US healthcare providers, for instance — percentage-based marketing fees can breach fee-splitting or anti-kickback rules. Check before proposing one.
 
 Structure it at the start. Upside terms are far easier to agree with a new client than to add later for the same work.
 
@@ -292,7 +292,7 @@ The upside: clients know you work with others like them. Being visibly scrupulou
 Your conflicts policy (one page, sent with every proposal):
 "I specialise in B2B software for trades and clinics. I work with one company per directly competing product and segment at a time; 'direct competitor' means a company selling a substantially similar product to the same segment and regularly competing for the same deals. I never share or use one client's confidential information for another. Benchmarks I publish are aggregated across at least five companies and never identify a client. I receive no fees from vendors I recommend; if that ever changes, I'll tell you first."
 
-A test: a second field-service software company approaches you while you work with Crewline. Their product serves residential plumbers; Crewline serves commercial HVAC and plumbing. Overlap in deals: rare. You disclose the relationship to both, get written consent, assign the work to a different associate, and keep separate workspaces.
+A test: a second field-service software company approaches you while you work with Crewline. Their product serves residential plumbers; Crewline serves commercial HVAC and plumbing. Overlap in deals: rare. You ask each for written consent to work with "another field-service software company in an adjacent segment" — without naming either to the other unless the relationship is already public, because the approach itself is confidential. You assign the work to a different associate, keep separate workspaces and AI tools, and never pass information between them: a consultant who carries one competitor's plans or prices to another can become the hub of an illegal information exchange.
 """.trim(),
         exercise = Exercise(
             "Write your conflicts and confidentiality policy (one page): your definition of a direct competitor, your rule (exclusivity or consent), how you handle data and AI tools, benchmarks, case studies and referral fees — and apply it to one realistic conflict.",

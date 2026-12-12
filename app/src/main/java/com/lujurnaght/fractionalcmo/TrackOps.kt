@@ -137,6 +137,8 @@ Routing: getting the right lead to the right person, instantly.
 - Route by rules that mirror your segments and territories: fit level, region, segment, product. Round robin within a team, with availability (holidays, capacity) respected.
 - Send poor-fit leads somewhere useful rather than to sales: self-serve, a nurture track, or a polite resource.
 
+AI assistants on inbound. An AI assistant can answer, qualify and book within seconds, around the clock — the cheapest way for a small team to hit a 15-minute SLA. Two rules. It must say it's an AI: in the EU, Article 50 of the AI Act has required people to be told when they're interacting with an AI system since 2 August 2026, and California's bot-disclosure law covers bots used to drive sales. And it hands off to a person the moment the buyer asks, a deal looks qualified, or the conversation leaves its script.
+
 Instant booking. For qualified demo requests, let the buyer book a meeting on the form's thank-you page, routed to the right rep's calendar. It removes the email back-and-forth entirely — and a meeting booked in the moment shows up far more reliably than one arranged two days later.
 
 Service levels and measurement:
@@ -172,7 +174,8 @@ Results over 8 weeks: median response 47 minutes (after the sales SLA in Leading
             "Design the lead routing for a company in your niche: form fields, enrichment, account matching, routing rules by fit, instant booking, SLA, out-of-hours handling, and the three numbers you'd report weekly.",
             listOf("Account matching included", "Rules mirror segments and fit", "Instant booking and SLA", "Right metrics (median, 90th percentile, meeting-held rate)"),
         ),
-        sources = listOf("James Oldroyd, Kristina McElheran & David Elkington — 'The Short Life of Online Sales Leads' (Harvard Business Review, 2011)", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        sources = listOf("James Oldroyd, Kristina McElheran & David Elkington — 'The Short Life of Online Sales Leads' (Harvard Business Review, 2011)", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "European Commission — Guidelines on the transparency obligations of Article 50 of the AI Act (July 2026)"),
+        checked = "2026-12-12",
         withAi = """
 AI assistants can answer and qualify inbound requests in seconds and book meetings directly, which makes very fast response achievable for small teams. Keep the routing rules and handoff to a human clear, and tell buyers when they're talking to an assistant.
 """.trim(),
@@ -223,7 +226,7 @@ The MQL as a target is the trap. Once marketing is measured on MQL volume, scori
             QA("Why shouldn't marketing be targeted on MQL volume?", "Scores inflate to hit the target; measure qualified pipeline and revenue instead."),
         ),
         example = """
-ShiftWell scoring from 18 months of deals (212 won, 540 lost or no decision):
+ShiftWell scoring from 18 months of deals (212 won, about 950 lost or no decision):
 Fit: 5–30 practitioners (+30), multi-discipline or physio (+15), office manager or owner role (+10), uses one of the two partner practice-management systems (+15); under 5 practitioners (−40), competitor domain (−100).
 Intent: demo request (+40), pricing page twice in 7 days (+20), comparison page (+15), 3+ people from one clinic in 14 days (+25); behaviour points decay 50% every 21 days.
 Grid: A1/A2 = 18% of new leads, 71% of closed-won revenue in back-testing. Sales SLA: A1 within 15 minutes; A2 same day; A3 to ABM; D-anything to self-serve.
@@ -233,7 +236,7 @@ Grid: A1/A2 = 18% of new leads, 71% of closed-won revenue in back-testing. Sales
             listOf("Fit and intent separated", "Weights grounded in won/lost reasoning", "Negatives and decay included", "Validation against revenue"),
         ),
         template = "revopsaudit",
-        sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Aaron Ross — Predictable Revenue", "OpenView Partners — PQL research (product usage as intent)"),
+        sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Aaron Ross — Predictable Revenue", "Kyle Poyar / ChartMogul — The Conversion Report (2026) (product usage as intent)"),
         withAi = """
 AI models can score leads using far more signals than a points system — but they need the same discipline: built from won/lost data, checked against revenue, explainable to sales and reviewed for bias toward the past. Product usage and AI-assistant referrals are new intent signals worth adding.
 """.trim(),
@@ -260,8 +263,9 @@ Capture source at the first touch and keep it. Store UTMs and referrer on the fi
 Feed revenue back to the ad platforms. This is the single biggest upgrade for paid B2B: instead of optimising for form fills, send downstream events — qualified lead, opportunity created, closed won, with value — from the CRM back to Google, Meta and LinkedIn (offline conversion imports, enhanced conversions for leads, conversion APIs). The algorithms then look for people like your buyers, not people who fill forms.
 
 Consent and privacy are part of the design, not legal's afterthought:
-- In the EU, EEA and UK, consent is required for most tracking and ad personalisation. Since March 2024, Google has required advertisers serving ads to EEA users to send consent signals (Consent Mode v2) through a consent management platform; uploaded customer data needs consent too.
-- In the US, state privacy laws (California's CCPA/CPRA and others) give people rights over their data and require opt-outs for "sale" or "sharing".
+- In the EU and EEA, consent is required for most tracking and all ad personalisation. Since March 2024, Google has required advertisers serving ads to EEA users to pass consent signals (Consent Mode v2), usually through a consent management platform; uploaded customer data needs consent too.
+- In the UK, the Data (Use and Access) Act changed the cookie rules from 5 February 2026: analytics used only by the site owner to improve the site, plus some functional and security cookies, no longer need prior consent (people must still be able to object). Advertising and cross-site tracking still need consent, and PECR fines now reach UK GDPR levels. Third-party analytics that reuse your data for their own purposes don't qualify.
+- In the US, about 20 states now have comprehensive privacy laws. Several require honouring the Global Privacy Control browser signal as an opt-out of "sale" or "sharing". The biggest practical risk is litigation: class actions over tracking pixels and session replay under wiretap laws (such as California's CIPA) and the Video Privacy Protection Act. Audit which pixels fire where — especially on health, finance or video pages.
 - Server-side tracking can improve data quality and control, but it doesn't remove the need for consent.
 A fractional CMO isn't the company's lawyer — but should make sure the client has a consent setup, a privacy policy that matches reality, and a clear rule for what customer data goes into which tools (including AI tools).
 
@@ -283,9 +287,9 @@ Expect gaps. Privacy changes, ad blockers and cross-device journeys mean trackin
 ShiftWell tracking fix:
 - Tracking plan of nine events from first visit to won; UTM builder shared with the agency; monthly audit.
 - First-touch UTMs stored in a cookie (after consent) and written to hidden form fields → CRM original source.
-- Offline conversions: "qualified demo" (5+ practitioners) and "opportunity created" sent from the CRM to Google Ads daily; bidding switched from form fills to opportunity created.
+- Offline conversions: "qualified demo" (5+ practitioners) and "opportunity created" sent from the CRM to Google Ads daily; bidding switched from form fills to "qualified demo" with conversion values (search produces too few opportunities a month for the algorithm to learn from), with opportunity and won imported as secondary conversions for measurement.
 - Consent: certified consent platform for EU visitors (some clinics in Ireland); privacy policy rewritten to match the tools actually used.
-Result after 10 weeks at the same spend: share of search leads from 5+ practitioner clinics 52% → 74%; opportunities from search +31%.
+Result after 10 weeks at the same spend: share of search-sourced leads from 5+ practitioner clinics 52% → 74%; opportunities from search +31%.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, write the tracking plan (events, properties, owner), the UTM convention, the downstream events you'd send back to each ad platform, and the consent and data rules you'd check before scaling.",

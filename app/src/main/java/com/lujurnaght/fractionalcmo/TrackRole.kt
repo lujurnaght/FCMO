@@ -138,7 +138,7 @@ Four shapes, each with its own economics:
 
 - Diagnostic: two to four weeks, fixed fee, ends in a written diagnosis, a 90-day plan and a board narrative. Your front door.
 - Retainer: ongoing, a set rhythm (often one to three days a week), you own the plan and lead the people, measured on outcomes. Your core business.
-- Interim: near full-time for a few months, usually while the company hires a permanent leader or through a crisis. Higher fee, fewer clients at once.
+- Interim: three to five days a week for a few months, usually while the company hires a permanent leader or through a crisis. Higher fee, fewer clients at once.
 - Advisory: a few hours a month coaching an existing head of marketing. Low effort, lower fee, often long-lived.
 
 Top operators lead with the diagnostic. It's easy to buy, proves your thinking on their real problem, and the roadmap it produces is what the retainer executes. The diagnostic sells the retainer.
@@ -162,7 +162,7 @@ Mix shapes deliberately. A healthy fractional business often looks like two or t
         ),
         example = """
 Retainer scope, written well:
-"I own the marketing plan and budget; lead Sara (marketer) and the paid agency; run a weekly 45-minute growth meeting; deliver the monthly board metrics page; and join quarterly planning. Target: marketing-sourced pipeline from $300k to $900k a quarter by Q4. Two days a week, $9,000/month, 30 days' notice after the first three months."
+"I own the marketing plan and budget; lead Sara (marketer) and the paid agency; run a weekly 45-minute growth meeting; deliver the monthly board metrics page; and join quarterly planning. Target: marketing-sourced pipeline from $300k to $900k a quarter by Q4. One anchor day a week plus the weekly meeting, $9,000/month, 30 days' notice after the first three months."
 
 Elsewhere — Northline (DTC): an interim shape fit better than a retainer. The head of marketing left two weeks before peak season, so the engagement was three days a week for four months, with a defined end: run the season, rebuild the retention flows, hire and onboard the replacement. Then a step down to advisory at $3k a month.
 """.trim(),
@@ -201,7 +201,7 @@ And the 'healthy mix' depends on your life and market. Some top fractionals run 
     Lesson("role5", "Operating a fractional practice", 7, """
 You're running a small business, not just doing marketing. The best fractionals treat their practice with the same discipline they bring to clients.
 
-Capacity: most fractional CMOs can serve three or four retainer clients well at once. More than that and quality drops — and quality is your only marketing. Price so that three clients reach your income target.
+Capacity: most fractional CMOs can serve three or four retainer clients well at once, at roughly one day a week each (four or five days a month) plus meetings. More than that and quality drops — and quality is your only marketing. Price so that three clients reach your income target.
 
 Calendar: give each client fixed days or half-days. Protect one block a week for your own pipeline and one for thinking. Batch meetings so you have deep-work time.
 
@@ -209,7 +209,11 @@ Boundaries: agree response times ("same business day"), channels (Slack, not Wha
 
 Tools: a CRM for your own pipeline (this app's Field to start), a shared document per client for decisions and plans, a dashboard per client, and your agent stack.
 
-Admin and legal: a company or legal entity, a standard contract (scope, fees, term, notice, confidentiality, IP, liability), professional insurance where relevant, invoicing monthly in advance, and a buffer of savings for gaps between clients.
+Admin and legal: a company or legal entity, a standard contract (scope, fees, term, notice, confidentiality, IP, liability cap), professional indemnity insurance, invoicing monthly in advance, and a buffer of savings for gaps between clients.
+
+Two risks niche specialists meet early:
+- Conflicts. Specialising in one buyer type means competitors will want to hire you. Write a conflicts policy before it happens: whether you'll serve direct competitors at the same time (most top fractionals won't, or only with both clients' informed consent), and how you keep each client's data and plans strictly separate.
+- The title. Being called "CMO" can create officer-level expectations and, in some countries, officer-level liability. Avoid signing authority and spending approval beyond what the contract states, check whether the client's directors' and officers' (D&O) insurance covers you, and keep your status as an independent contractor real — your own tools, your own schedule, several clients.
 
 Keep a weekly CEO review of your own business: pipeline, cash, client health (green/amber/red), and one improvement to your method.
 """.trim(),
@@ -238,7 +242,7 @@ Elsewhere — a services-firm client: a 40-person accounting firm wanted the fra
 Agents can raise how many clients you serve well — but capacity is attention, not hours. The limit becomes how many companies you can understand deeply enough to make good calls. Use agents to cut admin and production per client, then decide deliberately whether to take more clients, raise prices, or spend the time on ownership positions.
 """.trim(),
         deeper = """
-Designing your week. A common pattern with three retainers: two fixed client days each (Mon–Tue, Wed–Thu, or split half-days), with Friday for your own business — pipeline, content, the weekly review and learning. Protect at least half a day a week for prospecting even when full; the pipeline you build now is next quarter's income.
+Designing your week. A common pattern with three retainers: one anchor day per client (for example Monday, Wednesday and Thursday) plus a half-day slot for each client's meetings and urgent work, with Friday for your own business — pipeline, content, the weekly review and learning. Protect at least half a day a week for prospecting even when full; the pipeline you build now is next quarter's income.
 
 Capacity is attention, not hours. The real limit isn't calendar time, it's how many companies you can hold in your head well enough to make good calls: their numbers, their people, their politics. When you start confusing clients' details, or a client's weekly meeting feels like a status update you haven't prepared for, you're over capacity — even if hours look fine.
 
@@ -252,9 +256,11 @@ Protecting quality across clients:
 The business admin that matters most. A proper contract with liability limits, notice and IP terms; professional liability insurance where it's standard; a separate business account; and a simple CRM for your own pipeline. Set it up once, review annually.
 """.trim(),
         breaks = """
-Three or four retainers is a guide for full-scope CMO work at two days a week. Lighter advisory clients can number many more; an interim role may be your only client. Count load in days and attention, not logos.
+Three or four retainers is a guide for full-scope CMO work at about one day a week each. A client who needs two days a week counts as two slots. Lighter advisory clients can number many more; an interim role may be your only client. Count load in days and attention, not logos.
 
 Rigid fixed days don't suit every client. A PE-backed company in its first 100 days may need you most days for a month; a quiet client may need you only at month-end. Agree a rhythm, then flex deliberately and openly.
+
+Contractor status is tested differently by country — the UK's off-payroll rules (IR35) and US worker-classification tests both look at control, substitution and how integrated you are. A single client who sets your hours and treats you as staff can turn you into an employee for tax purposes.
 
 And the admin list (entity, contract, insurance) varies by country. What's standard in one place — professional liability insurance, a limited company — may be optional or structured differently elsewhere. Get local advice once and set it up properly.
 """.trim(),
@@ -339,7 +345,7 @@ And the CEO won't always say 'that's exactly it'. Sometimes the honest diagnosis
     Lesson("role3", "The first 90 days", 8, """
 Days 1–30: listen and diagnose. If you ran a diagnostic, you're ahead; if not, do its work now. Record the baseline numbers on day one — you can't prove improvement without them.
 
-Days 31–60: decide and win early. Confirm positioning, ICP, the two or three bets, budget and metrics. Ship one or two quick wins that earn trust: kill wasted spend, fix the leakiest funnel step, add qualification to the demo form, rewrite the confusing headline. Quick wins should save money or fix leaks — not add work.
+Days 31–60: decide and win early. Confirm positioning, ICP, the two or three bets, budget and metrics. Ship one or two quick wins that earn trust: kill wasted spend, fix the leakiest funnel step, add qualification to the demo form, rewrite the confusing headline. Quick wins should save money or fix leaks — not add work. A clear money-saving or leak-fixing win can ship as early as week two or three if the evidence is obvious; anything that needs the full diagnosis waits for it.
 
 Days 61–90: install the machine. Owners for every bet, a weekly growth meeting, one dashboard, a testing rhythm, and a decision log. By day 90, the plan must run on the days you're not in the room.
 
@@ -361,7 +367,7 @@ At day 90, present a short review: baseline vs now, what worked, what didn't, an
             QA("Day 20: the CEO wants a new campaign launched next week. Your diagnosis isn't done. What do you do?", "Offer a quick win that saves money or fixes a leak this week, and protect the diagnosis — launching campaigns before understanding why customers buy is the classic failure."),
         ),
         example = """
-Day-90 review for ShiftWell: qualified demos/month 12 → 27; demos from under-5-practitioner clinics 48% → 11%; win rate 14% → 22%; Google Ads spend −35% with more pipeline. What didn't work: the webinar series (2 deals, high effort) — stopped. Next quarter: partner channel scale-up and pricing page test.
+Day-90 review for ShiftWell: qualified demos/month 120 → 165; demos from under-5-practitioner clinics 48% → 11%; win rate 14% → 22%; Google Ads spend −35% with more pipeline. What didn't work: the webinar series (2 deals, high effort) — stopped. Next quarter: partner channel scale-up and pricing page test.
 
 Elsewhere — Crewline (PE-backed): the 90 days compressed into a 100-day plan with dollar milestones. Baseline on day one included the channel P&L and price realisation, not just funnel metrics. The quick win wasn't a fixed headline — it was cutting three trade shows that produced almost no pipeline: $350k of EBITDA, visible to the operating partner in month two.
 """.trim(),

@@ -87,7 +87,7 @@ The structure that works for fractionals is a ladder:
 
 Name the diagnostic. "Growth Diagnostic" or "Pipeline Audit" is fine; a name turns a vague service into a product someone can forward to a co-founder.
 
-Reduce risk where you can: a clear end date, a deliverable list, and if you're confident, a guarantee on the diagnostic ("if the plan isn't useful, you don't pay the second half"). Risk reversal costs less than you think, because good clients rarely invoke it.
+Reduce risk where you can: a clear end date, a deliverable list, and if you're confident, a guarantee on the diagnostic tied to things both sides can check ("if I don't deliver the agreed interviews, analysis and 90-day plan by the agreed date, answering the questions we wrote down at the start, you don't pay the second half"). A guarantee on whether the plan feels "useful" invites a client who wants a free plan to say it wasn't. Risk reversal costs less than you think, because good clients rarely invoke it.
 
 Finally, make the first result arrive fast. Something tangible in week one — a teardown of their funnel, a fixed leak, a killed wasteful campaign — buys the trust that lets the rest of the engagement happen.
 """.trim(),
@@ -108,7 +108,7 @@ Finally, make the first result arrive fast. Something tangible in week one — a
 Week 1: interviews with you, sales and 6 customers; funnel and spend audit.
 Week 2: diagnosis — where pipeline really comes from, what's wasted, the 3 bets.
 Week 3: 90-day plan, budget, metrics, and the slide your board will want.
-If the plan isn't useful, you don't pay the second half.
+If I don't deliver the agreed diagnosis and 90-day plan by the agreed date, you don't pay the second half.
 
 Then, if you want me to run it: Growth Lead retainer — $9,000/month, two days a week, I own the plan, lead your marketer and agency, weekly sync, monthly board metrics."
 
@@ -135,7 +135,7 @@ Designing your offer, step by step.
 5. Raise perceived value with Hormozi's levers: make the outcome concrete, add proof (case studies, numbers, references), shorten time to the first result (a quick win in month one), and reduce client effort (you bring the method, templates and team).
 6. Write a one-page offer: who it's for, the problem, the outcome, how it works, what's included, timeline, price or price range, proof, and how to start.
 
-Risk reversal options: the diagnostic fee credited against the retainer; a guarantee on the diagnostic ('if it's not useful, don't pay the second half'); a three-month minimum with a clear exit. Choose terms you can honour without being exploited.
+Risk reversal options: the diagnostic fee credited against the retainer; a guarantee on the diagnostic tied to agreed deliverables and dates (not to whether it felt useful); a three-month minimum with a clear exit. Choose terms you can honour without being exploited.
 
 Testing the offer. Show it to five people in your niche (prospects or friendly founders) and ask: what would stop you buying this? What's unclear? What would make it a no-brainer? Rewrite based on answers.
 
@@ -164,7 +164,7 @@ Never price by the hour. Jonathan Stark's point: hourly billing punishes you for
 
 Use options. Three prices (diagnostic, core, premium) let the client choose how to work with you instead of whether to. The premium option anchors the core one and is sometimes bought.
 
-Raise prices on new clients when you're more than 80% booked or winning almost everything — a near-100% close rate means you're too cheap. Existing clients keep their rate until renewal.
+Raise prices on new clients when you're more than 80% booked or when almost nobody pushes back on price. If you qualify hard, you should win most proposals — so watch the pushback, not the win rate: if fewer than one in four prospects question the price, you're probably too cheap. Existing clients keep their rate until renewal.
 
 Early on, the right move is often a lower price with a case-study agreement: a reduced fee in exchange for permission to publish results and a testimonial. That's buying proof, not discounting — and it should end after your first two or three clients.
 """.trim(),
@@ -187,7 +187,7 @@ Strong: "I don't bill by the hour — it would make me slower to help you. Most 
 
 The founder now compares you with a full-time hire and with the cost of their stuck pipeline — not with a freelancer's hourly rate.
 
-Elsewhere — PE pricing: a PE-backed client's operating partner compared the fractional with an interim executive at $1,500–2,500 a day, not with a freelancer. The 100-Day Commercial Plan was priced against the value at stake: identifying $1M of EBITDA is worth about $12M at a 12× exit multiple, which made $28k an easy decision.
+Elsewhere — PE pricing: a PE-backed client's operating partner compared the fractional with an interim executive at $1,500–2,500 a day, not with a freelancer. The 100-Day Commercial Plan was priced against the value at stake: a plan that credibly delivers even $300k of EBITDA is worth about $3.6M at a 12× exit multiple (operating partners discount "identified" EBITDA heavily until it shows up in the run-rate), which made $28k an easy decision.
 """.trim(),
         exercise = Exercise(
             "Set your three price points (diagnostic, core retainer, premium) and write the two or three sentences you'd say when a founder asks \"what's your rate?\".",
@@ -226,11 +226,15 @@ And value-based pricing requires that the client believes the value. Early in yo
     Lesson("pip11", "Your own pipeline math", 7, """
 Run your own business the way you'll ask clients to run theirs: backwards from the number.
 
-Say the goal is $30,000 a month in retainers. At $9,000 average, that's three to four clients. Retainers end — average engagements last somewhere between six and eighteen months — so you also need a steady flow of new ones: roughly one new client every quarter just to stay level, more to grow.
+Say the goal is $27,000 a month in retainers. At $9,000 average, that's three clients. Retainers end — average engagements last somewhere between six and eighteen months — so you also need a steady flow of new ones: roughly one new client a quarter just to stay level, more to grow.
 
-Now the funnel. If you win one in three proposals, you need three proposals per client. If one in two discovery calls leads to a proposal, that's six calls. If one in five real conversations becomes a call, that's thirty conversations. And if one in ten outreach touches starts a conversation, three hundred touches. Your rates will differ; the method won't.
+Now the funnel, per client signed. If you qualify hard before proposing, you should win about one in two proposals: two proposals. If two in five discovery calls lead to a proposal, five calls. If three in ten real conversations become a call, about seventeen conversations.
 
-That's why Hormozi's Rule of 100 exists: a hundred primary actions a day — outreach, or content minutes — for a hundred days. Volume early is how you get the data to improve the rates.
+Where conversations come from is the part most people get wrong. Count per person approached, not per message. A warm contact — a past colleague, client or investor who knows your work — turns into a real conversation perhaps one time in three or four. A cold prospect, even with a good trigger and a four-touch sequence, perhaps one time in twenty. So seventeen conversations from cold alone needs about 340 prospects and well over a thousand messages — per client. In a niche of a few hundred target companies, cold outreach can't carry the practice; it can supply perhaps a third of your conversations. Warm outreach, referrals and visible content must supply the rest.
+
+Then add the lag. Fractional work often closes three to six months after the first conversation. Activity this quarter fills your calendar next quarter or the one after.
+
+Hormozi's Rule of 100 — a hundred primary actions a day for a hundred days — is a ramp-phase idea for large markets: volume early gives you data to improve the rates. In a narrow niche, apply it to warm outreach and content, not cold volume, or you'll burn the list.
 
 Two leading indicators matter most: conversations started and discovery calls held. Everything else follows from them. Track them weekly (that's what Field does in this app).
 
@@ -245,19 +249,19 @@ Finally, protect the flow. Fractionals tend to stop prospecting when busy, then 
         ),
         listOf(
             QA("You want 3 clients this year. In what order do you build your own reverse funnel?", "Revenue target → clients → proposals → calls → conversations → touches."),
-            QA("You keep sending 'a few notes when I have time'. What does Hormozi's Rule of 100 prescribe?", "100 primary actions a day — outreach or content — for 100 days."),
+            QA("Your niche has about 250 target companies. A coach tells you to send 100 cold messages a day. What do you do instead?", "Keep the discipline, change the mix: a fixed daily block, with most actions going to warm contacts, referral asks and content. At 100 cold messages a day you'd work through the whole niche in a few weeks and burn your name in it."),
             QA("Revenue is lagging. Which two leading indicators show whether pipeline is coming?", "Conversations started and discovery calls held."),
             QA("You're fully booked and stop prospecting. What happens in four months?", "The feast-and-famine trap: engagements end and the pipeline is empty."),
-            QA("You need 60 touches a week but manage 20. Which rate would you try to improve first, and how?", "Usually conversation → call: better targeting (triggers), sharper notes, and warm outreach first. Doubling that rate halves the touches you need."),
+            QA("You need 40 touches a week but manage 15. Which rate would you try to improve first, and how?", "Touch → conversation, by shifting the mix toward warm contacts and referral asks, which start conversations five to eight times as often as cold notes; then sharper triggers for the cold part. Raising that one rate cuts the touches you need more than anything else."),
         ),
         example = """
-Target: $27,000/month → 3 clients at $9,000.
-Close rate on proposals: 33% → 9 proposals over the ramp.
-Call → proposal: 50% → 18 discovery calls.
-Conversation → call: 25% → 72 conversations.
-Touch → conversation: 10% → 720 touches.
-
-Spread over 12 weeks: 60 touches a week, about 12 a day. That's why the outreach target in Field is 60 a week and 12 a day — and every rate you improve lowers it.
+Target: $27,000/month → 3 clients at $9,000, signed over the first nine months.
+Proposal → signed: 50% → 6 proposals.
+Call → proposal: 40% → 15 discovery calls.
+Conversation → call: 30% → 50 conversations.
+Sources: two-thirds warm (about 33 conversations from about 110 warm contacts at 30%), one-third cold (about 17 conversations from about 340 cold prospects at 5%, four touches each).
+Messages: about 110 warm notes plus about 1,360 cold touches over nine months — roughly 40 a week, 8 a day. That's the outreach target in Field. Most of the first quarter's touches should be warm; cold volume rises once the warm list is used.
+Lag: expect the first signed client two to four months in, not in week three.
 
 Elsewhere — a referral-led practice: after two years, a fractional's funnel was 70% referrals from two VC partners and past clients. Their math changed: 3 clients a year needed about 6 proposals, 10 calls, and roughly 15 qualified introductions — so the leading indicator became 'introductions requested and received per month', not touches.
 """.trim(),
@@ -291,7 +295,7 @@ Common mistakes: waiting for referrals; activity without targeting (100 generic 
 Spend about a tenth of your prospecting time on bigger fish: companies one or two sizes above your usual client, with bigger problems and bigger budgets. The hit rate is lower, but one win can change your income and your skills, and the conversations teach you what larger buyers expect. Do it only once your core pipeline is reliably producing — this is the stretch, not the base.
 """.trim(),
         breaks = """
-Hormozi's Rule of 100 assumes a market large enough for high volume. In a narrow niche with 300 target companies, a hundred touches a day would exhaust the list in weeks and burn your reputation. Use depth over volume: fewer, better-researched touches.
+Hormozi's Rule of 100 assumes a market large enough for high volume. In a narrow niche of a few hundred target companies, a hundred cold touches a day would exhaust the list in weeks and burn your reputation. Use depth over volume: fewer, better-researched touches, and refill the cold list with companies whose trigger is new this week, not with the same names again.
 
 Conversion rates in your own funnel are small-sample numbers in year one. Don't over-read a month; look at 90-day trends.
 
@@ -454,7 +458,7 @@ The body delivers on the hook with proof, in short lines and plain words. One id
 
 Specificity is credibility. "We improved conversion" is forgettable; "Demo-request to meeting went from 41% to 73% after we called every lead within 10 minutes" is memorable — and it signals you've actually done it.
 
-End with a soft call to action that fits the post: a question that invites experience ("What was your first marketing hire?"), or a low-key offer ("I wrote up the full checklist — comment 'checklist' and I'll send it"). Hard pitches in posts repel.
+End with a soft call to action that fits the post: a question that invites experience ("What was your first marketing hire?"), or a low-key offer ("I wrote up the full checklist — it's in my Featured section, or message me and I'll send it"). Avoid "comment X to get it" — LinkedIn treats it as engagement bait. Hard pitches in posts repel.
 
 Write for your reader's vocabulary, not marketing jargon. Founders say "we're not getting enough good leads", not "our MQL-to-SQL conversion is suboptimal".
 
@@ -527,7 +531,7 @@ Build a list of 100–200 companies that fit your niche exactly. For each: compa
 Triggers are why now: a recent funding round, a new head of sales, a marketing job post (they're feeling the pain), a founder posting about growth, a product launch, a price change, a key marketing person leaving. Companies with a trigger reply far more often.
 
 Tier the list:
-- Tier 1 (20): perfect fit plus a trigger. Fully personalised research and outreach.
+- Tier 1 (about 20 at a time): perfect fit plus a trigger. Fully personalised research and outreach. Tier 1 is a rolling list: each week, accounts move in when a new trigger appears (a hire, a funding round, a post) and out once contacted.
 - Tier 2 (50): perfect fit, no trigger. Personalised first line, lighter research.
 - Tier 3 (rest): good fit. Lighter-touch sequences and content warming.
 
@@ -549,7 +553,7 @@ Keep the list alive in Field → Pipeline: move people through stages and note t
             QA("Your AI research agent says a target founder 'recently raised a Series B'. What do you do before using it?", "Verify it yourself — one wrong fact in the first line destroys credibility."),
         ),
         example = """
-Tier 1 entry: "Ledgerly — fintech tool for agencies, ~40 people, raised a seed extension in September. Founder Karim posted last week that 'outbound isn't working anymore'. Job post for a 'Growth Marketer' (junior, broad remit — they don't know what they need yet). Homepage leads with features, not the problem."
+Tier 1 entry: "Ledgerly — fintech tool for agencies, bootstrapped and profitable, ~18 people, $2.5M ARR. Founder Karim posted last week that 'outbound isn't working anymore'. Job post for a 'Growth Marketer' (junior, broad remit — they don't know what they need yet). Homepage leads with features, not the problem."
 
 Observation for the first line: "Saw your post on outbound and the Growth Marketer opening — usually when both show up together, the real gap is the plan above the hire, not the hire."
 
@@ -592,7 +596,7 @@ And some niches don't have public signals — private, quiet companies in tradit
     Lesson("pip3", "Outbound founders answer", 8, """
 Founders delete templates within a sentence. They answer notes that show you understood their situation and that cost them little to reply to.
 
-The structure: observation → hypothesis → proof → small ask. Four to six sentences, written like a person.
+The structure: observation → hypothesis → proof → small ask. Under 90 words — usually four or five sentences — written like a person.
 
 - Observation: something specific and true about them (from your research).
 - Hypothesis: what it suggests about their problem — framed as a guess, not a diagnosis.
@@ -610,7 +614,7 @@ Never: open with "I hope this finds you well", talk about yourself first, attach
 Hormozi's core four apply to you too: warm outreach (people who know you), cold outreach, content, and paid. Start with warm — your network, ex-colleagues, past clients — before cold. It converts several times better and teaches you what resonates.
 """.trim(),
         listOf(
-            "Observation → hypothesis → proof → small ask, under six sentences.",
+            "Observation → hypothesis → proof → small ask, under 90 words.",
             "Start with warm outreach before cold.",
             "Prefer interest-based asks for cold founders.",
         ),
@@ -653,7 +657,14 @@ Channels: email for detail and deliverability control; LinkedIn messages and con
 
 Testing your outreach: track reply rates by message type, trigger and tier. Change one element at a time (the hypothesis, the ask) and compare over at least 50 sends.
 
-Compliance basics: follow the rules for cold outreach where your prospects are (opt-out, consent rules for some regions), keep volumes modest per inbox, and stop when someone says no.
+Compliance basics — the rules follow the recipient, not you:
+- US (CAN-SPAM): commercial email is allowed without consent if it's honest, identifies you, includes a postal address and a working opt-out honoured within ten business days.
+- UK (PECR and UK GDPR): cold email to corporate addresses is allowed on legitimate interest if it's relevant to the person's role and offers an easy opt-out; sole traders and some partnerships count as individuals and need consent.
+- EU: it varies by country. Germany requires prior consent even for most B2B email; France and others allow relevant B2B email with an opt-out. Check before sequencing a country.
+- Canada (CASL): consent is required, though it can be implied when someone publishes their business address and your message is relevant to their role. Identify yourself, include an unsubscribe, and keep records. Penalties reach C$10M per violation for companies.
+- Mailbox rules: Gmail and Yahoo (since 2024) and Outlook.com (since May 2025) require authentication (SPF, DKIM, DMARC), one-click unsubscribe for bulk senders and spam complaints under 0.3%; Gmail began rejecting non-compliant mail in November 2025.
+- LinkedIn: automation tools that send messages or invitations on your behalf breach its User Agreement and get accounts restricted; invitations are capped weekly.
+- Practice: send from a separate, warmed-up domain, keep volumes per inbox low, and stop the moment someone says no.
 
 Common mistakes: long messages; talking about yourself first; vague hypotheses; asking for 30-minute calls immediately; and generic AI personalisation ('I loved your recent post!').
 """.trim(),
@@ -695,8 +706,8 @@ Track replies by touch number. If almost all replies come from touch 1, your fol
             QA("Almost all your replies come from touch 4, the close-out. What does that suggest?", "Your first note is weak (or timing is the issue). Rework touch 1's observation and hypothesis; the close-out is doing the work the opener should."),
         ),
         example = """
-Day 3: "One thing I noticed on your pricing page: the demo button sits below three feature blocks. In most of the SaaS funnels I've audited, moving the primary CTA above the fold lifts demo requests by a meaningful margin. Free to steal."
-Day 14: "I'll assume now isn't the time. If 'where does the next $1M of pipeline come from' lands on your desk this year, I'm one message away. Good luck with the launch."
+Day 3: "One thing I noticed on your pricing page: the demo button sits below three feature blocks, and the plan comparison asks visitors to choose before they've seen what the product does. In the last fintech funnel I audited, moving the demo ask to the top and cutting the table to two plans took demo requests from 41 to 63 a month. Free to steal."
+Day 14: "I'll assume now isn't the time. If 'where does the next $1M of pipeline come from' lands on your desk this year, I'm one message away. Good luck with the new hire."
 
 Elsewhere — a longer cadence for PE operating partners: touch 1 (note with a checklist offer), touch 2 at day 7 (a short case on a price waterfall), touch 3 at day 21 (an invitation to a small roundtable), then quarterly value-add touches. Operating partners move slowly, but they remember who was useful.
 """.trim(),
@@ -792,7 +803,7 @@ Protect the relationship: be selective about referred clients you take (a bad en
 
 Common mistakes: vague asks; only asking at the end of engagements; never giving referrals yourself; and neglecting referrers between introductions.
 
-The referral ratio to aim for: new referrals arriving faster than clients leave. If your clients stay about a year and you serve three or four, roughly one good referral a quarter keeps the practice full without any cold outreach — and lets you replace weaker clients with better ones. Track it: referrals received per quarter versus clients ended per quarter. If referrals fall behind, that's an early signal about client results or about how (and how often) you ask.
+The referral ratio to aim for: new referrals arriving faster than clients leave. If your clients stay about a year and you serve three or four, roughly one signed client from referrals a quarter keeps the practice full without any cold outreach. At about one signed client per five qualified introductions, that means four or five good introductions a quarter — and lets you replace weaker clients with better ones. Track it: referrals received per quarter versus clients ended per quarter. If referrals fall behind, that's an early signal about client results or about how (and how often) you ask.
 """.trim(),
         breaks = """
 Referral partners with financial incentives (agencies, tool vendors paying commissions) can create conflicts. Disclose any fees to clients and refer on merit (Scaling track).

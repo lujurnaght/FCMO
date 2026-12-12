@@ -42,7 +42,7 @@ The CMO's role is to make the case for brand in the language of the business: pi
         example = """
 ShiftWell, month two. Sales data: when a prospect says they'd heard of ShiftWell before the first call, win rate is 31%; when they hadn't, 11%. Average discount: 9% vs 19%.
 
-Only 22% of deals are in the "heard of us" group. Moving that share to 40% at the same win rates lifts blended win rate from about 15% to about 19% with no extra leads — the equivalent of roughly a quarter more pipeline.
+Only 22% of deals are in the "heard of us" group. Moving that share to 40% at the same win rates would lift blended win rate from about 15% to about 19% with no extra leads — roughly a quarter more pipeline. Treat that as an upper bound: "heard of us" prospects skew toward referrals, partner deals and better-fit clinics, so compare win rates within the same source and segment before you promise it.
 
 That's the brand case, made in the CEO's numbers: not "we need awareness", but "known buyers close three times as often and at half the discount, and we can measure whether we're growing the known pool."
 """.trim(),
@@ -108,10 +108,10 @@ For B2B, assets matter even more than most founders think. Categories look alike
 Northline (DTC outdoor apparel, $8M). The team uses dark green, a mountain-line logo and the tagline "Built for the long way round".
 
 Test with 150 outdoor-apparel buyers, brand name hidden:
-- Dark green: 34% name a brand, but only 18% of those say Northline — the big outdoor brands own green. High fame, low uniqueness: stop relying on it.
+- Dark green: only 6% link it to Northline (34% name a brand for it, and just 18% of them say Northline) — and the big outdoor brands own green. Low fame, low uniqueness: stop relying on it.
 - Mountain-line logo: 9% name a brand; 80% of those say Northline. Low fame, high uniqueness: invest.
 - Tagline: 6% recognise it; most guess wrong. Ignore for now.
-- The orange zip pull on every jacket (nobody thought of it as an asset): 21% name a brand, 74% say Northline. High fame, high uniqueness — the strongest asset the brand has.
+- The orange zip pull on every jacket (nobody thought of it as an asset): 21% name a brand and 74% of those say Northline — 15% link it to Northline, the highest fame of any asset, and highly unique. Not famous yet, but the best candidate to build.
 
 Decision: orange becomes the accent colour in every ad, the zip pull opens every video, the mountain line is used everywhere for two years. Green stays only as a background.
 """.trim(),
@@ -229,11 +229,11 @@ The CMO's job is to set the split deliberately for the company's stage, runway a
             QA("The CEO wants to cut brand spend after one quarter without results. What's your answer?", "Brand effects build over 6–24 months; cutting now wastes what's already spent. Show leading indicators (share of search, branded search, 'heard of us' on deals) instead."),
         ),
         example = """
-ShiftWell sells into a segment — multi-practitioner clinics — worth about $35M a year in software revenue. ShiftWell's $3.2M is about 9% share of market.
+ShiftWell sells into a segment — multi-practitioner clinics — worth about $35M a year in software revenue. ShiftWell's revenue from that segment (excluding small clinics) is about $2.6M: roughly 7% share of market.
 
-All advertising in the segment is estimated at $1.35M a year (ad libraries, search tools, conference sponsorships). ShiftWell's $216k of Google Ads is 16% SOV. ESOV = 16 − 9 = +7 points.
+All advertising in the segment is estimated at $1.35M a year, of which about $500k is reach and brand activity (video, LinkedIn awareness, conference sponsorships) and the rest search. ShiftWell spends $216k — all of it on Google search, none on reach. ESOV evidence is about voice that builds memory, so count reach spend: ShiftWell's share of voice there is about 0% against a 7% market share. ESOV ≈ −7 points.
 
-Expectation from the B2B average: 7 × 0.07 ≈ 0.5 points of extra segment share a year ≈ $175k of additional ARR a year, compounding as customers stay. But all $216k is search activation; brand is 0%.
+Expectation from the B2B average: negative ESOV predicts slow share loss — roughly 0.5 points a year ≈ $175k of ARR — as competitors build memory and ShiftWell harvests it. Moving $75k into reach would take its brand SOV to about 15% (ESOV ≈ +8): the same arithmetic then predicts share gain instead of loss.
 
 Plan: keep total spend flat; move about 35% ($75k) into brand — a recurring video series on running multi-practitioner clinics, distinctive LinkedIn creative to clinic owners and office managers, and two industry-conference sponsorships — while trimming the weakest search terms. Leading indicators: share of search vs the two main competitors, branded search volume, "heard of us before the call" on deals. Review at 6 and 12 months.
 """.trim(),
@@ -259,7 +259,7 @@ Low-price, high-intent products bought on the spot (a $20 tool found through sea
     ),
 
     Lesson("br5", "Judging creative", 7, """
-After the size of the brand and the market, the quality of the creative work is one of the biggest drivers of marketing effectiveness. Binet and Field's IPA analyses found that highly creatively awarded campaigns were far more efficient at driving share growth per pound of spend than ordinary ones. Yet in most companies, creative is judged by whoever is most senior in the room, by taste.
+After the size of the brand and the market, the quality of the creative work is one of the biggest drivers of marketing effectiveness. Peter Field's analysis of the IPA databank against the Gunn Report (Selling Creativity Short, 2016) found that highly creatively awarded campaigns were far more efficient at driving share growth per pound of spend than ordinary ones. His follow-up, The Crisis in Creative Effectiveness (2019), found that advantage had fallen sharply as award-winning work turned short-term and activation-led — creativity pays when it's used to build long-term memory. Yet in most companies, creative is judged by whoever is most senior in the room, by taste.
 
 A CMO's job is to judge creative against the brief and the evidence, and to make the team's work better without doing it for them.
 
@@ -315,7 +315,7 @@ Second version: a 25-second scene, real office manager, real clinic, a patient t
             listOf("Sharp use of the five questions", "Feedback tied to a brief", "Problems, not dictated fixes", "Taste and evidence both visible"),
         ),
         template = "brief",
-        sources = listOf("Les Binet & Peter Field — The Long and the Short of It (IPA)", "Orlando Wood — Lemon (IPA)", "Les Binet & Peter Field — The 5 Principles of Growth in B2B Marketing"),
+        sources = listOf("Peter Field — Selling Creativity Short (IPA, 2016) and The Crisis in Creative Effectiveness (IPA, 2019)", "Les Binet & Peter Field — The Long and the Short of It (IPA)", "Orlando Wood — Lemon (IPA)", "Les Binet & Peter Field — The 5 Principles of Growth in B2B Marketing"),
         withAi = """
 With AI producing creative options in volume, the CMO's judgment of creative matters more: choosing the few pieces that are noticed, unmistakably yours and true. Use the five questions on AI output the same way you would on an agency's. Insist on real people, real proof and distinctive assets; reject the flat, generic look generated work defaults to.
 """.trim(),
@@ -378,10 +378,10 @@ ShiftWell brand page, Q4 (brand investment started in Q2):
 - Average CEPs linked among those aware of ShiftWell: 0.4 → 0.7.
 - Share of search vs two main competitors: 11% → 15%.
 - "Heard of us before" on new opportunities: 22% → 34%.
-- Win rate known/unknown: 31% / 12%. Discount known/unknown: 9% / 18%.
+- Win rate known/unknown: 38% / 15% (within the same lead sources) — blended about 23%. Discount known/unknown: 9% / 18%.
 - Branded search CPC: $2.10; category terms: $14.80 — every buyer who searches the name instead of the category saves about $12.70 a click.
 
-Two sentences for the board: "More clinic managers now know us and think of us in the situations we're targeting, and it's visible in search. A third of new opportunities already knew us, and those deals close more than twice as often at half the discount."
+Two sentences for the board: "More clinic managers now know us and think of us in the situations we're targeting, and it's visible in search. A third of new opportunities already knew us, and — comparing like-for-like lead sources — those deals close more than twice as often at half the discount."
 """.trim(),
         exercise = Exercise(
             "Design the brand measurement plan for a company in your niche: the survey questions (and sample), the search signals, the CRM fields, and the one-page brand report you'd show the board each quarter, with the two sentences you'd hope to say after 12 months.",

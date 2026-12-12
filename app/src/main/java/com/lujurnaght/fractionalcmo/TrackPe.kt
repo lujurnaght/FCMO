@@ -24,7 +24,7 @@ Price yourself accordingly. PE work is often interim or near full-time in the fi
         listOf(
             "Map every marketing initiative to a line in the value creation plan, in dollars.",
             "Speak EBITDA, cash and timing with the operating partner — never awareness first.",
-            "Price your work against the value created at the exit multiple.",
+            "Use exit value to justify a premium; structure the fee as a retainer or day rate, with any upside tied to EBITDA milestones or a small equity stake.",
         ),
         listOf(
             QA("The three sources of PE returns?", "EBITDA growth, multiple expansion, and debt paydown."),
@@ -42,7 +42,7 @@ Rachel, the operating partner, asks for your first-100-days plan "and how it sho
             "A PE fund has just bought a company in your niche (invent realistic numbers). Write the three value creation plan lines marketing would own or support, each with an owner, timing and an estimated dollar impact on revenue or EBITDA.",
             listOf("Initiatives tied to EBITDA or revenue in dollars", "Realistic timing and ownership", "Commercial, not marketing-jargon", "Credible to an operating partner"),
         ),
-        sources = listOf("Bain & Company — Global Private Equity Report 2026", "Brian Ayash & others — writing on PE value creation plans", "Robert Kaplan & David Norton — The Strategy-Focused Organization (initiatives tied to value)"),
+        sources = listOf("Bain & Company — Global Private Equity Report 2026", "Bain & Company — writing on full-potential plans in private equity", "Robert Kaplan & David Norton — The Strategy-Focused Organization (initiatives tied to value)"),
         withAi = """
 PE funds are pushing AI across portfolios to raise margins: support, back-office, content and analysis with fewer people. Expect value creation plans to include AI-driven cost lines, and be ready to show how marketing gets more output per dollar with agents while protecting growth.
 """.trim(),
@@ -90,9 +90,9 @@ Watch the definitions: some companies capitalise certain costs or report "adjust
 Crewline, year-one marketing contribution to the EBITDA bridge (CFO-agreed definitions):
 - Trade shows from $600k to $250k (two of five shows produced 85% of show-sourced pipeline): +$350k EBITDA.
 - Price discipline on new bookings and renewal uplifts (with finance and sales — see the pricing lesson): planned conservatively at 3% better price realisation on a $22M base ≈ +$660k, nearly all to EBITDA.
-- Installed-base upsell programme: +$1.1M revenue at about 75% gross margin, minus $200k programme cost ≈ +$625k EBITDA.
-Total ≈ +$1.6M EBITDA — on an EBITDA base of about $4M (18% of $22M), that's a 40% increase from marketing-led lines alone.
-At a 12× exit multiple, +$1.6M EBITDA ≈ +$19M of enterprise value.
+- Installed-base upsell programme: +$1.1M revenue at about 75% gross margin ≈ +$825k EBITDA. Its cost is already inside the trade-show line: of the $760k cut across channels, $410k was reallocated to partners, paid search and this programme (see the first-100-days lesson), so the trade-show line is shown net.
+Total ≈ +$1.8M EBITDA — on an EBITDA base of about $4M (18% of $22M), that's a 45% increase from marketing-led lines alone.
+At a 12× exit multiple, +$1.8M EBITDA ≈ +$22M of enterprise value — identified, not yet delivered; operating partners discount plans until the run-rate shows up.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche (invented but realistic numbers), build marketing's contribution to next year's EBITDA bridge: at least three lines (growth, price, efficiency or retention), each with the math, then the enterprise value effect at a stated multiple.",
@@ -128,7 +128,7 @@ Days 31–60: decide and win early.
 
 Days 61–100: install the machine.
 - Team and agency decisions: who stays, what's outsourced, what's hired, what's automated.
-- The monthly KPI pack for the board: pipeline and revenue by source vs plan, CAC payback, channel contribution, price realisation, NRR — with commentary written by you.
+- The monthly KPI pack for the board: pipeline and revenue by source vs plan, CAC payback, channel contribution, price realisation, gross revenue retention (GRR) and NRR — with commentary written by you. Lenders and buyers read GRR first, because expansion can hide churn.
 - The growth bets for the next 12 months, each with a milestone the board can check.
 
 Working with the operating partner:
@@ -156,6 +156,8 @@ Crewline, day 25 channel P&L (last 12 months, $2.4M spend):
 - Content and SEO $240k → strong on comparison pages; self-reported source 18% of deals. Keep.
 - Partner programme $90k → highest win rate (34%), under-funded. Scale.
 - Display, sponsored newsletters, a podcast sponsorship, two review-site packages $410k → no measurable pipeline. Cut or test with holdouts.
+- LinkedIn and paid social $300k → pipeline cost three times paid search's per opportunity; keep a small retargeting line, cut the rest.
+- Agency retainers and martech $240k → two overlapping tools and an agency billing for reporting. Consolidate.
 - Upsell email to customers $0 → 40% of new revenue arrives untracked from the base. Build a programme.
 Day 60: $760k of spend cut, $410k of it reallocated to partners, paid search and the upsell programme — a net EBITDA saving of $350k; upsell programme live; speed-to-lead fix in sales. Day 100: monthly KPI pack agreed with Rachel and the CFO.
 """.trim(),
@@ -185,6 +187,7 @@ The price waterfall (from Marn and Rosiello's work): start at list price, then s
 Where the money leaks:
 - Discounting without rules: reps discount to close, the size depends on the rep, not the deal.
 - Renewals with no uplift: prices frozen for years while costs and value grow.
+- A value metric that's eroding: if the product is priced per user and customers' AI agents now do work that users did, seat counts fall even as the value delivered grows. Audit seat trends by cohort, and consider hybrid pricing (a platform fee plus usage, credits or outcomes) before renewals shrink.
 - Free work: implementation, training and support given away.
 - Legacy customers on old plans that no longer match the value delivered.
 
@@ -217,7 +220,7 @@ Crewline price waterfall, new bookings ($4.2M last year): list 100 → negotiate
 
 Actions with the CFO and head of sales: approval bands (rep up to 10%, manager to 20%, CFO above), a trade required for anything over 10%, implementation charged as a fixed fee, free month only against annual prepayment. Renewals: 5% annual uplift written into contracts, communicated 90 days ahead with a value summary.
 
-Six months later: average discount 14%, free month only on prepaid deals (about a third), implementation fees collected on 70% of deals, win rate unchanged at 27%. Pocket price ≈ 82% of list on new bookings — 17% better realisation, worth about $720k a year at last year's volume — plus renewal uplifts of about $700k on the renewing base. Twice the conservative 3% planned in the EBITDA bridge, and most of it flows straight to EBITDA.
+Six months later: average discount 14%, free month only on prepaid deals (about a third), implementation fees collected on 70% of deals, win rate unchanged at 27%. Pocket price ≈ 82% of list on new bookings — 17% better realisation, worth about $720k a year at last year's volume — plus renewal uplifts of about $700k on the renewing base (both annualised run-rate; renewals phase in across the year). Renewal-cohort churn: 11%, against 12% the year before — the increases didn't drive customers away. Twice the conservative 3% planned in the EBITDA bridge, and most of it flows straight to EBITDA.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, sketch the price waterfall from list to pocket price (invented but realistic), name the three biggest leaks, and write the fixes: approval bands, trades, renewal uplifts, and how you'll measure realisation without losing win rate.",
@@ -304,7 +307,7 @@ What buyers and investors examine (often through commercial due diligence — co
 - Market and position: the size of the opportunity, the company's position in its segment, why customers choose it, and how it differs from competitors.
 - The growth engine: where pipeline comes from, whether it's repeatable and scalable, and how dependent it is on the founder, one channel or one partner.
 - Unit economics: CAC and payback by channel and segment, sales efficiency (magic number, burn multiple for venture companies).
-- Retention: cohort curves, logo churn and NRR by segment, reasons for churn.
+- Retention: cohort curves, logo churn, gross revenue retention and NRR by segment, reasons for churn. For SaaS assets, buyers also check the Rule of 40 (growth rate plus profit margin).
 - Pricing power: price realisation, discount trends, past price increases and their effect.
 - Customer evidence: interviews, references, reviews and case studies.
 - Data quality: whether the CRM numbers reconcile with finance. Messy data lowers trust and price.
@@ -334,7 +337,7 @@ The fractional CMO's honest role: make the story true before you make it pretty.
         example = """
 Crewline, 18 months before the planned sale (year four of the hold):
 - Data: CRM rebuilt and reconciled to finance; source fields reliable for 30 months.
-- Evidence pack: cohort retention by segment (HVAC and plumbing cohorts flatten at 88% logo retention; electricians weaker at 79% — explained and improving); NRR bridge 112%; CAC payback by channel; price realisation from 70% to 82% of list since the deal with no win-rate loss.
+- Evidence pack: cohort retention by segment (HVAC and plumbing cohorts flatten at 88% logo retention; electricians weaker at 79% — explained and improving); GRR 91% and NRR bridge 112%; CAC payback by channel; price realisation from 70% to 82% of list since the deal with no win-rate loss.
 - Growth engine documented: partner programme (31% of new pipeline), comparison-page SEO, installed-base upsell with playbooks; founder now involved in under 10% of deals.
 - Proof: 14 case studies by trade, 400+ reviews, a reference pool of 30 customers.
 - Next chapter for the buyer: the CoolBook-led HVAC expansion into Canada (pilot: 60 customers in two quarters), a payments add-on (attach rate 22% in beta), and the electrician segment's retention fix.

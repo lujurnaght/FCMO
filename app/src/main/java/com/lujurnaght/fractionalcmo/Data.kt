@@ -103,7 +103,7 @@ object Stages {
 data class Action(val kind: String, val name: String, val xp: Int, val weekly: Int, val daily: Int = 0)
 
 val ACTIONS = listOf(
-    Action("outreach", "Outreach sent", 5, 60, daily = 12),   // the Pipeline track's own math: ~60 touches a week to reach 3 clients
+    Action("outreach", "Outreach sent", 5, 40, daily = 8),   // the Pipeline track's own math: ~40 touches a week (warm and cold) to sign 3 clients in nine months
     Action("post", "Post published", 15, 3),
     Action("call", "Discovery call", 40, 2),
     Action("proposal", "Proposal sent", 60, 1),
