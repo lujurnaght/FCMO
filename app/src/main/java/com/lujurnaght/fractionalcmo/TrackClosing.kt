@@ -40,6 +40,9 @@ Elsewhere — qualifying a PE-backed prospect: pain = the VCP's commercial lines
             listOf("Questions are sharp and natural", "Covers pain, fit, power, means", "Budget asked directly", "Disqualification builds trust"),
         ),
         sources = listOf("Mahan Khalsa — Let's Get Real or Let's Not Play", "David Sandler — the Sandler selling system (pain, budget, decision)"),
+        withAi = """
+AI can research a prospect before the call and summarise likely pain, fit and decision-makers. Use it to prepare better questions; qualification itself happens in conversation, where you hear hesitation, politics and urgency.
+""".trim(),
         deeper = """
 Qualifying in practice, step by step.
 
@@ -109,6 +112,9 @@ Elsewhere — a first call with a PE operating partner: the upfront contract inc
         ),
         template = "discovery",
         sources = listOf("David Sandler — the Sandler selling system (upfront contract)", "Chris Voss — Never Split the Difference"),
+        withAi = """
+Buyers may arrive having asked an AI about you, your approach and even your likely price. Expect better-informed prospects and shorter small talk; the upfront contract and the quality of your questions matter more.
+""".trim(),
         deeper = """
 Running the first call, minute by minute (30–45 minutes).
 
@@ -183,6 +189,9 @@ Elsewhere — SPIN with Northline's COO: Problem: "How much of paid social goes 
         ),
         template = "discovery",
         sources = listOf("Neil Rackham — SPIN Selling", "Chris Voss — Never Split the Difference", "Mahan Khalsa — Let's Get Real or Let's Not Play"),
+        withAi = """
+AI call assistants can take notes, track talk ratio and suggest follow-up questions. Let them; keep your attention on the person. Discovery is where trust starts — the part no tool can do for you.
+""".trim(),
         deeper = """
 A discovery question bank, by purpose.
 
@@ -250,6 +259,9 @@ Elsewhere — a live reframe for a PE-backed company: "You don't have a growth p
             listOf("Reframe genuinely changes perspective", "Backed by a number", "Shape of answer without giving it away", "Creates desire for the diagnostic"),
         ),
         sources = listOf("Matthew Dixon & Brent Adamson — The Challenger Sale", "Blair Enns — The Win Without Pitching Manifesto"),
+        withAi = """
+Prospects can now get generic advice from AI for free, so a commercial insight must be specific — grounded in your benchmarks and patterns from similar companies. 'Free consulting' that an AI could have produced has no value; specific insight does.
+""".trim(),
         deeper = """
 Developing commercial insights for your niche.
 
@@ -312,6 +324,9 @@ Elsewhere — selling a 100-Day Commercial Plan to a PE operating partner: tied 
             listOf("Framed as their risk reduction", "Concrete deliverables and price", "Real deadline tie-in", "Clear, confident close"),
         ),
         sources = listOf("Blair Enns — The Win Without Pitching Manifesto (diagnose before prescribing)", "Alan Weiss — Million Dollar Consulting"),
+        withAi = """
+Some prospects will ask why they need a paid diagnostic when an AI can analyse their data. The answer: the diagnostic's value is judgment, interviews, politics and accountability for the plan — and you use AI to make it faster and more thorough.
+""".trim(),
         deeper = """
 Selling the diagnostic, step by step.
 
@@ -385,6 +400,9 @@ Elsewhere — a proposal to a PE-backed CEO and operating partner: the Value sec
         ),
         template = "proposal",
         sources = listOf("Alan Weiss — Million Dollar Consulting Proposals", "Blair Enns — Pricing Creativity"),
+        withAi = """
+Agents can draft proposals from call notes in minutes, so speed is no longer a differentiator; clarity and the right options are. Buyers may use AI to compare proposals — make objectives, measures and value explicit so they survive summarisation.
+""".trim(),
         deeper = """
 Writing a proposal that closes.
 
@@ -458,6 +476,9 @@ Elsewhere — Northline's COO said, "That's more than the agency." The answer: "
             listOf("Value and alternative anchored first", "Price said plainly", "Calm, curious handling of the reaction", "No discounting"),
         ),
         sources = listOf("Blair Enns — Pricing Creativity", "Jonathan Stark — Hourly Billing Is Nuts"),
+        withAi = """
+Buyers can benchmark your price with AI instantly. Anchor on the value of the problem and the outcome, not on market rates the AI will quote back to you.
+""".trim(),
         deeper = """
 Handling price conversations with confidence.
 
@@ -522,6 +543,9 @@ Elsewhere — an objection from a PE operating partner: "We've had consultants b
             listOf("Answers the underlying risk", "Specific, not generic", "Accusation audit is honest and disarming", "Moves toward a decision"),
         ),
         sources = listOf("Chris Voss — Never Split the Difference", "Mahan Khalsa — Let's Get Real or Let's Not Play"),
+        withAi = """
+Expect a new objection: 'Why can't we do this with AI and our team?' Answer with the difference between tools and outcomes: accountability, judgment, leading people and agents, and the results you've delivered elsewhere.
+""".trim(),
         deeper = """
 An objection playbook for fractionals.
 
@@ -591,6 +615,9 @@ Elsewhere — trading with enterprise procurement (see the Spar procurement role
             listOf("Doesn't cave", "Finds the real constraint", "Trades are coherent", "Relationship stays warm"),
         ),
         sources = listOf("Chris Voss — Never Split the Difference", "Blair Enns — Pricing Creativity"),
+        withAi = """
+In enterprise deals, procurement may use AI to negotiate or set terms. Stay calm, trade for value, and insist on a human counterpart for final terms.
+""".trim(),
         deeper = """
 Negotiating like a professional.
 
@@ -661,6 +688,9 @@ Elsewhere — a stalled enterprise deal: the champion went quiet after security 
             listOf("Diagnoses value vs fear", "Clear recommendation", "Risk removed", "Easy to answer"),
         ),
         sources = listOf("Matthew Dixon & Ted McKenna — The JOLT Effect", "Chris Voss — Never Split the Difference"),
+        withAi = """
+Stalled buyers often keep researching with AI, which can widen their options and deepen indecision. Limit exploration with a clear recommendation and a small, safe first step.
+""".trim(),
         deeper = """
 Reviving stalled deals, step by step.
 
@@ -724,6 +754,9 @@ Elsewhere — kickoff with a PE-backed company: the checklist included the fund'
             listOf("Complete and practical", "Right baseline metrics", "Credible week-one win", "Clear cadence and ownership"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
+        withAi = """
+Agents can prepare the agreement, invoice and kickoff plan instantly and set up access requests. Use the time to make the first week's human contact excellent.
+""".trim(),
         deeper = """
 Starting an engagement well.
 

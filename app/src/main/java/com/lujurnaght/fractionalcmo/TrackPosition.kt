@@ -43,6 +43,9 @@ Elsewhere — Northline (DTC): switch interviews with ten recent first-time buye
             listOf("Past-event questions, no hypotheticals", "Covers all four forces", "Natural and open", "Would surface usable language"),
         ),
         sources = listOf("Rob Fitzpatrick — The Mom Test", "Bob Moesta — Demand-Side Sales 101", "Clayton Christensen — Competing Against Luck"),
+        withAi = """
+Agents can transcribe, summarise and code dozens of interviews and call recordings into forces, triggers and exact quotes. That lets you research far more customers than before. But the interview itself — building trust, following an unexpected thread, hearing what isn't said — stays human. Run the conversations yourself; let agents handle the synthesis, then read the raw quotes before deciding.
+""".trim(),
         deeper = """
 Running a switch interview, step by step.
 
@@ -115,6 +118,9 @@ Elsewhere — Crewline (field-service software): alternatives buyers named were 
         ),
         template = "positioning",
         sources = listOf("April Dunford — Obviously Awesome", "April Dunford — Sales Pitch"),
+        withAi = """
+Positioning matters more when AI assistants describe and compare companies for buyers: your category, best-fit customers and differentiators must be stated so clearly and consistently that a machine repeats them correctly. Use agents to check how assistants describe your client today and to test positioning options against customer language — but the choice of where to compete is still a human judgment about where you can win.
+""".trim(),
         deeper = """
 Running the positioning process with a leadership team.
 
@@ -181,6 +187,9 @@ Elsewhere — Northline (DTC): the 'ICP' was a customer segment, not a firmograp
         ),
         template = "positioning",
         sources = listOf("April Dunford — Obviously Awesome (best-fit customers)", "Geoffrey Moore — Crossing the Chasm (beachhead segment)"),
+        withAi = """
+Agents can enrich and analyse your customer data — firmographics, usage, retention — to propose an ICP in hours, and they make account research for targeting almost free. The risk shifts: an ICP built only from data that's easy to scrape can miss the situational triggers and pains that interviews reveal. Combine both, and keep the anti-ICP decision in human hands.
+""".trim(),
         deeper = """
 Building an ICP from data, step by step.
 
@@ -252,6 +261,9 @@ Elsewhere — Crewline: value proposition "Never miss a maintenance visit on a c
             listOf("Value proposition is specific and outcome-led", "Pillars tied to real differentiators", "Credible proof", "Headline in customer language"),
         ),
         sources = listOf("April Dunford — Sales Pitch", "Geoffrey Moore — Crossing the Chasm", "Donald Miller — Building a StoryBrand"),
+        withAi = """
+Agents can draft hundreds of headline and copy variants from your messaging hierarchy and test them quickly. That makes the hierarchy itself more important: it's the brief every variant must follow. Keep proof real (agents will happily invent numbers), keep a human editor on the value proposition, and use agents to check every page and ad against the hierarchy before launch.
+""".trim(),
         deeper = """
 Building a messaging hierarchy that the whole company uses.
 
@@ -323,6 +335,9 @@ Elsewhere — Northline (DTC): instead of discounting, good-better-best within a
             listOf("Value metric grows with customer value", "Tiers map to segments", "Sensible fences", "Careful test plan"),
         ),
         sources = listOf("Madhavan Ramanujam & Georg Tacke — Monetizing Innovation", "Patrick Campbell / ProfitWell — pricing research"),
+        withAi = """
+AI can analyse win/loss data, discount patterns and usage to suggest value metrics and price points, and buyers' AI agents increasingly compare prices across vendors automatically. Expect less tolerance for hidden or inconsistent pricing. The pricing decision itself — trading off growth, margin, positioning and customer trust — remains a leadership call.
+""".trim(),
         deeper = """
 Running a pricing project, step by step.
 
@@ -387,6 +402,9 @@ Elsewhere — Northline (DTC): the real competitor wasn't another brand, it was 
             listOf("Honest win/lose conditions", "Sharp answer to their claim", "Effective landmine", "Fair, not trash talk"),
         ),
         sources = listOf("April Dunford — Obviously Awesome", "Matthew Dixon & Ted McKenna — The JOLT Effect (status quo)"),
+        withAi = """
+Competitive monitoring is now a natural agent job: websites, pricing pages, release notes, job posts and reviews summarised weekly. Use it to keep battlecards current. Win/loss interviews still need a human — buyers tell people things they'd never type into a survey.
+""".trim(),
         deeper = """
 Building a competitive intelligence system, not a one-off slide.
 
@@ -464,6 +482,9 @@ Elsewhere — Crewline (PE): Diagnosis: growth is capped because spend is spread
         ),
         template = "strategy",
         sources = listOf("Richard Rumelt — Good Strategy Bad Strategy", "A.G. Lafley & Roger Martin — Playing to Win"),
+        withAi = """
+An AI can write a plausible strategy document in seconds; that's exactly why a strategy built on a real diagnosis is worth more. Use agents to gather evidence and to argue against your draft ('what would a sceptical board member say?'). The kernel — the diagnosis, the guiding policy and the stop list — is your judgment and the leadership team's commitment, which no document generator provides.
+""".trim(),
         deeper = """
 Writing the one-page strategy with a client.
 

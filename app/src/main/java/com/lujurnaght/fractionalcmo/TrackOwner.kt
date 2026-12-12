@@ -49,6 +49,7 @@ After three years: about a quarter of her income comes from things she owns, and
             listOf("Deliberate sequence across positions", "Realistic commitment of time and money", "Practice protected", "Clear measures of progress"),
         ),
         sources = listOf("Naval Ravikant — writing on leverage and ownership (How to Get Rich)", "Morgan Housel — The Psychology of Money", "Erik Brynjolfsson & Andrew McAfee — The Second Machine Age"),
+        checked = "2026-12-12",
         breaks = """
 Ownership carries risk and illiquidity that hours don't. Equity can go to zero, audiences can stall, products can flop, businesses can fail. If your finances can't absorb losses, build savings and the practice first; ownership is a long game for money you won't need soon.
 

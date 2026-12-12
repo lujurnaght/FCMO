@@ -39,6 +39,9 @@ Elsewhere — Northline (DTC apparel): the COO asks, "Can you get our ROAS back 
             listOf("Sells decisions and accountability, not activity", "Names the alternative fairly", "Specific to the niche", "Concise and confident"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "Alan Weiss — Million Dollar Consulting"),
+        withAi = """
+With agents producing drafts, research, variants and reports, the 'engine' you lead is part human, part software. That makes the three things you're bought for sharper, not weaker: the strategy (choosing among many plausible plans), the engine (designing and supervising agent workflows plus the people who review them), and accountability for the number — which no agent can hold. Sell exactly that: a CMO's judgment and ownership, delivered with a team's output at a fraction of a team's cost.
+""".trim(),
         deeper = """
 How the job shows up week to week. In a typical two-day week, a fractional CMO spends roughly a third of the time on decisions (which bets, which budget moves, what stops), a third on the engine (briefing and reviewing the people, agencies and agents doing the work, removing blockers), and a third on the number (the weekly growth meeting, the CEO one-to-one, reporting and the board). If execution creeps above about a fifth of your time, you're drifting into a senior-marketer role at a CMO's price — and the client will eventually notice.
 
@@ -104,6 +107,9 @@ Elsewhere — PE-backed: Crewline's trigger was the acquisition itself. The buye
             listOf("Coherent buyer focus", "Triggers are observable", "Smart places to spot them", "Opening lines fit the moment"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise"),
+        withAi = """
+Buyers now compare you not just with a full-time CMO, an agency or a junior, but with 'our team plus AI tools'. Many companies tried that in the last two years and learned that tools without a leader produce lots of output and little pipeline. That's a trigger worth listening for: 'we bought the AI tools, but nothing really changed'.
+""".trim(),
         deeper = """
 Reading a buyer's situation in the first conversation. Each buyer type has a typical fear, budget source and success measure:
 - Founder-led, post-fit: fears losing control of the story and wasting money on another marketer who doesn't work out. Budget from revenue. Success: a pipeline that doesn't depend on the founder.
@@ -165,6 +171,9 @@ Elsewhere — Northline (DTC): an interim shape fit better than a retainer. The 
             listOf("Responsibilities, not hours", "Measurable target", "Clear cadence", "Realistic terms"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting", "Blair Enns — Pricing Creativity"),
+        withAi = """
+Agents shrink the time a diagnostic takes (data prep, interview synthesis, first-pass analysis) and the execution capacity a retainer needs. Don't pass all that on as lower prices: keep pricing on outcomes, deliver faster, and use the freed time for more client contact and better judgment. The engagement shapes stay the same; the leverage inside them grows.
+""".trim(),
         deeper = """
 Designing each shape so it works.
 
@@ -225,6 +234,9 @@ Elsewhere — a services-firm client: a 40-person accounting firm wanted the fra
             listOf("Realistic capacity", "Protected prospecting and thinking time", "Clear boundaries", "Arithmetic consistent"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting", "David C. Baker — The Business of Expertise"),
+        withAi = """
+Agents can raise how many clients you serve well — but capacity is attention, not hours. The limit becomes how many companies you can understand deeply enough to make good calls. Use agents to cut admin and production per client, then decide deliberately whether to take more clients, raise prices, or spend the time on ownership positions.
+""".trim(),
         deeper = """
 Designing your week. A common pattern with three retainers: two fixed client days each (Mon–Tue, Wed–Thu, or split half-days), with Friday for your own business — pipeline, content, the weekly review and learning. Protect at least half a day a week for prospecting even when full; the pipeline you build now is next quarter's income.
 
@@ -291,6 +303,9 @@ Elsewhere — Northline (DTC) diagnosis: What: revenue +4% while paid social spe
         ),
         template = "diagnosis",
         sources = listOf("Richard Rumelt — Good Strategy Bad Strategy (diagnosis)", "Rob Fitzpatrick — The Mom Test (customer interviews)"),
+        withAi = """
+An agent can turn a data export and interview transcripts into a first draft of the funnel, channel and customer views in hours. Use it — then check every number and spend your time on what it can't do: noticing contradictions between what people said and what the data shows, reading the politics, and choosing the three bets. The CEO is buying your diagnosis, not the analysis.
+""".trim(),
         deeper = """
 Running the three weeks well.
 
@@ -356,6 +371,9 @@ Elsewhere — Crewline (PE-backed): the 90 days compressed into a 100-day plan w
         ),
         template = "plan90",
         sources = listOf("Michael Watkins — The First 90 Days"),
+        withAi = """
+In the first 90 days, install agent workflows alongside the cadence: weekly dashboard commentary, call and review mining, competitor tracking. They make the machine run on the days you're absent and give the team leverage from week one. Keep human review on anything that reaches customers or the board.
+""".trim(),
         deeper = """
 Days 1–30 in practice. Week one: meet everyone, get access, read everything, and record the baseline (the ten numbers from the Leading the machine track, even if some are rough). Weeks two and three: interviews and analysis if no diagnostic was done; otherwise, validate the diagnostic's findings with the team. Week four: present your read and the proposed bets to the CEO, and agree the first quick win.
 
@@ -413,6 +431,9 @@ Elsewhere — Northline (DTC): "brand awareness grew" became "new-customer contr
             listOf("Commercially honest", "Evidence-based", "Revenue language", "Keeps the relationship constructive"),
         ),
         sources = listOf("Richard Rumelt — Good Strategy Bad Strategy", "Annie Duke — Thinking in Bets"),
+        withAi = """
+As AI makes options and analysis abundant, the scarce part of the CMO job is deciding — with incomplete information and real stakes — and owning the result. Use agents to widen the options you consider and to stress-test your reasoning before you commit. Then decide, put your name on it, and report the outcome honestly.
+""".trim(),
         deeper = """
 Ownership in practice: the three behaviours that separate CMOs from senior marketers.
 

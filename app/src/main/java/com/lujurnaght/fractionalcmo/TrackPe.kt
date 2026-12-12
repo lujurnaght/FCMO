@@ -43,6 +43,10 @@ Rachel, the operating partner, asks for your first-100-days plan "and how it sho
             listOf("Initiatives tied to EBITDA or revenue in dollars", "Realistic timing and ownership", "Commercial, not marketing-jargon", "Credible to an operating partner"),
         ),
         sources = listOf("Bain & Company — Global Private Equity Report 2026", "Brian Ayash & others — writing on PE value creation plans", "Robert Kaplan & David Norton — The Strategy-Focused Organization (initiatives tied to value)"),
+        withAi = """
+PE funds are pushing AI across portfolios to raise margins: support, back-office, content and analysis with fewer people. Expect value creation plans to include AI-driven cost lines, and be ready to show how marketing gets more output per dollar with agents while protecting growth.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 Not all PE is the same. Growth-equity investors with minority stakes behave more like venture investors (growth first, efficiency second); large-cap buyouts can be heavily cost-focused. Ask early what the thesis is and what the fund has promised its investors — that tells you what will be valued.
 
@@ -96,6 +100,9 @@ At a 12× exit multiple, +$1.6M EBITDA ≈ +$19M of enterprise value.
         ),
         template = "board",
         sources = listOf("Michael Marn & Robert Rosiello — 'Managing Price, Gaining Profit' (Harvard Business Review, 1992)", "Michael Marn, Eric Roegner & Craig Zawada — The Price Advantage", "Bain & Company — Global Private Equity Report 2026"),
+        withAi = """
+AI-driven efficiency shows up on the EBITDA bridge as lower production and agency costs. Put it there explicitly — 'agent workflows replaced ${"$"}X of agency production' — next to growth and pricing lines, and show that quality and pipeline held.
+""".trim(),
         breaks = """
 The 1%-price-equals-11%-profit figure is an average for large companies with typical cost structures and an assumption of no volume loss. In a fiercely price-competitive market, a price rise can cost volume and wipe out the gain. Test, segment and watch win rates.
 
@@ -158,6 +165,9 @@ Day 60: $760k of spend cut, $410k of it reallocated to partners, paid search and
         ),
         template = "plan90",
         sources = listOf("Michael Watkins — The First 90 Days", "Bain & Company — Global Private Equity Report 2026"),
+        withAi = """
+Agents compress the first 30 days: channel P&Ls, price waterfalls and cohort analyses can be drafted from the data in days. Use the time saved for interviews and quick wins. Verify every number before it reaches the operating partner.
+""".trim(),
         breaks = """
 If the company has no reliable data — common in founder-owned businesses just bought by PE — your first 30 days are about building the baseline, not ranking channels precisely. Say so early, use directional estimates and self-reported attribution, and set up tracking before making irreversible cuts.
 
@@ -215,6 +225,10 @@ Six months later: average discount 14%, free month only on prepaid deals (about 
         ),
         template = "proposal",
         sources = listOf("Michael Marn & Robert Rosiello — 'Managing Price, Gaining Profit' (Harvard Business Review, 1992)", "Michael Marn, Eric Roegner & Craig Zawada — The Price Advantage", "Madhavan Ramanujam & Georg Tacke — Monetizing Innovation"),
+        withAi = """
+Buyers' AI agents increasingly compare prices and negotiate quotes, and AI can analyse discount patterns by rep and segment instantly. Pricing discipline and clear value stories become more important as negotiations get more automated on the buyer's side.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 In a market where the company is genuinely weaker than competitors, discounting may be the only thing keeping deals alive. Tightening discounts without fixing the value story or the product gap will cost volume. Diagnose win/loss before cracking down.
 
@@ -269,6 +283,9 @@ Results at 12 months: CoolBook churn unchanged from pre-deal levels; invoicing a
         ),
         template = "brandaudit",
         sources = listOf("David Aaker & Erich Joachimsthaler — Brand Leadership (brand relationship spectrum)", "Jenni Romaniuk — Building Distinctive Brand Assets", "Bain & Company — writing on buy-and-build strategies"),
+        withAi = """
+AI helps integrations: mapping and merging customer data, testing brand architecture options with buyers, and drafting migration communication. The decisions on brands and customer continuity stay human, because customers judge them on trust.
+""".trim(),
         breaks = """
 When the acquired brand is weak, confusing, or carries a bad reputation, a quick migration is often right — every month you keep it costs money and splits attention. Evidence can point to speed as well as caution.
 
@@ -328,6 +345,9 @@ Crewline, 18 months before the planned sale (year four of the hold):
         ),
         template = "board",
         sources = listOf("Bain & Company — Global Private Equity Report 2026", "Brad Feld & Jason Mendelson — Venture Deals", "David Skok — For Entrepreneurs (SaaS metrics investors use)"),
+        withAi = """
+Buyers now use AI in due diligence to analyse data rooms, cohorts and customer reviews quickly — inconsistencies get found faster. Clean, reconciled data matters even more. Also expect buyers to ask how AI could threaten the business; prepare a credible answer.
+""".trim(),
         breaks = """
 Not every company should optimise for exit metrics. A founder-owned business with no plan to sell gains little from diligence-grade data rooms; spend that effort on growth.
 

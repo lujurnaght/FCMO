@@ -47,6 +47,9 @@ Day 90: all three reps pitch the same story (checked on recorded calls); win rat
             listOf("Prioritises foundations correctly", "Practical rhythms", "Sensible hiring trigger", "Measurable scorecard outcomes"),
         ),
         sources = listOf("April Dunford — Obviously Awesome and Sales Pitch", "Martina Lauchengco — Loved (product marketing)"),
+        withAi = """
+Agents can do much of product marketing's production: competitive monitoring, win/loss synthesis, first drafts of messaging, battlecards and enablement material. The judgment — what the product should stand for, what to tell product about customers, which story sales should tell — remains the product marketer's (or yours).
+""".trim(),
         breaks = """
 In a founder-led company before about $1–2M in revenue, the founder is the product marketer — they know the customers best and sell every deal. Formalising PMM too early produces documents nobody uses. Capture what the founder says on calls instead.
 
@@ -105,6 +108,9 @@ T+8 weeks: pipeline $310k (goal $250k); upgrades 9 (goal 15). Retro: customer up
         ),
         template = "launch",
         sources = listOf("Martina Lauchengco — Loved", "April Dunford — Sales Pitch", "Product Marketing Alliance — launch tiering practice"),
+        withAi = """
+Launch production — pages, emails, ads, enablement decks, FAQs — can be drafted by agents in days instead of weeks, which makes the eight weeks after launch more achievable. The tiering decision, the story and the internal alignment are still human work.
+""".trim(),
         breaks = """
 For a very early company, every launch is effectively Tier 1 because each one is a chance to be noticed — but the budget is tiny. Concentrate on the people most likely to care (existing users, a niche community, partners) rather than mimicking big-company launch theatre.
 
@@ -165,6 +171,10 @@ After two quarters: 60 small clinics a month self-serve at $52 per trial ($650 C
             listOf("Honest fit assessment", "Model choice tied to path to value", "Specific, usable PQL definition", "Correct self-serve economics"),
         ),
         sources = listOf("Wes Bush — Product-Led Growth", "Kyle Poyar / ChartMogul — The Conversion Report (2026)", "OpenView Partners — product benchmarks and PQL research"),
+        withAi = """
+AI assistants increasingly guide self-serve users through setup and answer product questions in the moment, which can lift activation. Buyers' agents may also trial and evaluate products for them. Make onboarding and documentation clear enough for both humans and machines.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 PLG isn't a marketing strategy you can bolt on. If the product needs a consultant to set up, or shows value only after weeks of data, a free trial mostly produces signups who never activate — and a false conclusion that "people don't want it".
 
@@ -226,6 +236,9 @@ Activation 22% → 41%. If the two conversion rates hold, blended trial-to-paid 
         ),
         template = "lifecycle",
         sources = listOf("Wes Bush — Product-Led Growth (onboarding)", "Ramli John — Product-Led Onboarding", "Lincoln Murphy — Customer Success (time to first value)"),
+        withAi = """
+In-product AI assistants can personalise onboarding — doing setup steps for users, answering questions, nudging toward the aha moment. Test them against your activation metric like any onboarding change. Keep the definition of activation grounded in retention data, not in how much users chat with an assistant.
+""".trim(),
         breaks = """
 An activation metric found in data is a correlation, not a law. Users who book 20 appointments may convert because they were already more motivated, not because booking 20 appointments convinced them. Test changes that push people toward the metric and check that conversion actually follows — if it doesn't, the metric was a symptom, not a cause.
 
@@ -283,6 +296,10 @@ After 12 months: repeat rate 36% vs 31% in the holdout. Contribution per custome
         ),
         template = "lifecycle",
         sources = listOf("Lincoln Murphy — Customer Success", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments (holdouts)"),
+        withAi = """
+Agents can write and personalise lifecycle messages at a level that used to need a team, and segment by behaviour automatically. Guard against volume: more messages, even personalised ones, can burn lists. Measure by outcome per recipient with holdouts, and keep a human editor on voice and accuracy.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 For a B2B company with a few hundred accounts and long, relationship-driven deals, automated nurture can feel robotic and damage relationships. Use triggers to prompt a person to act (a task for the account owner) rather than to send an automated email.
 
@@ -349,6 +366,9 @@ Advocacy: 25 champions recruited at go-live milestones; reference pool tracked i
         ),
         template = "plan90",
         sources = listOf("Lincoln Murphy — Customer Success", "Madhavan Ramanujam & Georg Tacke — Monetizing Innovation (value metrics)", "David Skok — For Entrepreneurs (negative churn)"),
+        withAi = """
+Agents can watch usage, support and billing signals and flag expansion and churn-risk moments for customer success. Use them to make triggers timely; keep the conversations — renewal, expansion, rescue — human, because that's where trust is decided.
+""".trim(),
         breaks = """
 NRR can flatter. A few large customers expanding can hide high logo churn among the rest; look at logo churn and NRR by segment, not just the blended number.
 
@@ -412,6 +432,9 @@ Enablement: two role-play sessions, call reviews every Friday, objection library
         ),
         template = "discovery",
         sources = listOf("April Dunford — Sales Pitch", "Matthew Dixon & Brent Adamson — The Challenger Sale", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        withAi = """
+AI call analysis can show which messages and answers win, and agents can keep the objection library and battlecards current from recordings. Reps can practise against AI role-plays (as in this app). The narrative itself and the coaching relationship stay human.
+""".trim(),
         breaks = """
 If the company sells mainly through the founder, enablement is premature; capture the founder's pitch first, then turn it into a narrative when the first salespeople arrive. Formal certification for one rep is theatre.
 

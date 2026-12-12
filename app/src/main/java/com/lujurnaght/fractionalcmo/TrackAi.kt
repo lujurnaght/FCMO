@@ -39,6 +39,7 @@ Elsewhere — Northline (DTC): AI took over creative variant production (dozens 
             listOf("Honest audit", "Clear AI-proof elements", "Sharper offer line", "Still sellable"),
         ),
         sources = listOf("Ajay Agrawal, Joshua Gans & Avi Goldfarb — Prediction Machines"),
+        checked = "2026-12-12",
         deeper = """
 Re-auditing your offer every six months.
 
@@ -107,6 +108,7 @@ Elsewhere — a PE workflow: "channel P&L builder". Inputs: 24 months of spend e
             listOf("Valuable use case", "Clear inputs and outputs", "Real review step", "Realistic time saving"),
         ),
         sources = listOf("BCG — How CMOs are Moving Agentic Marketing from Illusion to Reality (2026)", "Salesforce — State of Marketing, 10th edition", "Supermetrics — 2026 Marketing Data Report"),
+        checked = "2026-12-12",
         breaks = """
 Client data rules can be strict: some contracts forbid any client data in third-party AI tools; regulated industries (health, finance) have specific requirements. Agree in writing what's allowed before building workflows on client data.
 
@@ -152,6 +154,7 @@ Elsewhere — Crewline: the AI plan included a customer-facing assistant for sup
             listOf("Use cases tied to goals", "Real governance rules", "Measurable", "Balanced, not hype"),
         ),
         sources = listOf("BCG — How CMOs are Moving Agentic Marketing from Illusion to Reality (2026)", "BCG & Global Marketing and Media Alliance — CMO survey on agentic AI (2026)", "Salesforce — State of Marketing, 10th edition"),
+        checked = "2026-12-12",
         breaks = """
 Some clients are behind and some are ahead. A company with no data, no documented brand voice and no processes will get little from AI until those foundations exist; a technically sophisticated client may already be ahead of your advice. Calibrate to where they are.
 
@@ -197,6 +200,7 @@ Elsewhere — a PE-focused moat: a named method ("Commercial 100"), benchmarks f
             listOf("Memorable, coherent method", "Useful benchmarks", "Compounding plan", "Niche-specific"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "Blair Enns — The Win Without Pitching Manifesto"),
+        checked = "2026-12-12",
         deeper = """
 Building your moat deliberately, one engagement at a time.
 
@@ -259,6 +263,7 @@ Elsewhere — a judgment journal entry from Northline: "Predict: excluding past 
             listOf("Sharp observations", "Actionable changes", "Clear prediction with confidence", "Taste evident"),
         ),
         sources = listOf("Annie Duke — Thinking in Bets", "Anders Ericsson & Robert Pool — Peak"),
+        checked = "2026-12-12",
         deeper = """
 A weekly practice routine for judgment and taste (about two hours).
 
@@ -335,6 +340,7 @@ Next quarter: 1,800 emails, 3.1% positive replies, 41 meetings (vs 23), cost per
             listOf("Signal-based targeting", "Clear reply line and human review", "Deliverability and volume protected", "Outcome metrics, not activity"),
         ),
         sources = listOf("Outreach — 2026 sales engagement benchmarks", "Digital Applied — AI SDR statistics 2026", "SaaStr — six months of running AI SDRs (2025–26)"),
+        checked = "2026-12-12",
         breaks = """
 Benchmarks in this space move fast and come mostly from vendors with something to sell. Treat every number here as a direction, test in your own market, and measure your own baseline before and after.
 
@@ -397,6 +403,7 @@ ShiftWell (B2B): published starting prices per practitioner, a security and comp
             listOf("Real audit with assistant answers", "Gaps mapped to facts, access, trust, comparability", "Prioritised by commercial impact", "Measurement plan included"),
         ),
         sources = listOf("G2 — B2B buyer behaviour survey (April 2026)", "Forrester — Predictions 2026: digital commerce", "IBM Institute for Business Value — agentic commerce research (2026)", "Digiday — research on agentic commerce readiness (2026)"),
+        checked = "2026-12-12",
         breaks = """
 Agentic buying is uneven. In many B2B categories — complex, high-value, relationship-driven purchases — agents mostly research and shortlist; people still run the buying process. Don't rebuild a client's go-to-market for agents before their buyers actually behave this way; audit, fix the facts, and monitor.
 

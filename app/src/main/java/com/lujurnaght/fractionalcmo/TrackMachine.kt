@@ -39,6 +39,10 @@ Elsewhere — Northline (DTC): after the redesign — you (strategy, weekly grow
             listOf("Right-sized for stage", "Clear ownership", "Smart use of agents", "Cost-conscious"),
         ),
         sources = listOf("Andy Grove — High Output Management"),
+        withAi = """
+This is the lesson where the agent layer is most concrete: design the organisation as strategy (you), owners, specialists and agents, with human review on anything customer-facing. Expect fewer people doing production and more people judging and directing it; hire for judgment accordingly.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Designing the marketing organisation for a client, step by step.
 
@@ -104,6 +108,9 @@ Elsewhere — Crewline (PE): the scorecard was for a Product Marketing Manager, 
             listOf("Outcomes are measurable", "Role fits the plan", "Trial reveals judgment", "Honest seniority"),
         ),
         sources = listOf("Geoff Smart & Randy Street — Who: The A Method for Hiring"),
+        withAi = """
+Hire people who can brief, review and improve AI output and who own outcomes — not people whose main value is production volume. Add an agent-workflow task to the work project: give candidates an AI-generated draft and ask them to improve it and explain what was wrong.
+""".trim(),
         deeper = """
 Hiring well, step by step.
 
@@ -169,6 +176,9 @@ Elsewhere — Northline (DTC): the paid social agency was briefed on new-custome
         ),
         template = "brief",
         sources = listOf("Andy Grove — High Output Management (task-relevant maturity)"),
+        withAi = """
+Agencies are restructuring around AI, and research suggests companies expect agencies to carry less of the creative and media work. Brief agencies on outcomes and ask how they use AI; pay for strategy, judgment and results rather than production hours that agents now do cheaply.
+""".trim(),
         deeper = """
 Managing agencies for results.
 
@@ -233,6 +243,10 @@ Elsewhere — Crewline (PE): honest measurement meant reconciling marketing's nu
             listOf("Clear definitions", "Appropriate stack for size", "Well-designed test", "Honest about limits"),
         ),
         sources = listOf("Les Binet & Peter Field — The Long and the Short of It", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments"),
+        withAi = """
+AI assistants and agents create new invisible touchpoints: buyers research in chatbots before visiting your site. Self-reported attribution ('found you through ChatGPT') and AI-visibility tracking become more important parts of honest measurement. Agents can code self-reported answers and run analyses; incrementality tests still need careful human design.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Building an honest measurement system.
 
@@ -298,6 +312,9 @@ Elsewhere — Northline (DTC): the ten numbers were different — new customers,
             listOf("Right ten numbers", "Targets and owners", "Funnel order", "Smart focus number"),
         ),
         sources = listOf("Andy Grove — High Output Management (indicators)"),
+        withAi = """
+Agents can maintain the dashboard and write the weekly commentary. Make sure numbers are correct at the source, and use the meeting time for decisions. Consider adding an AI-visibility number if AI assistants are now a meaningful research channel in your market.
+""".trim(),
         deeper = """
 Building the dashboard that runs the weekly growth meeting.
 
@@ -366,6 +383,9 @@ Elsewhere — Crewline (PE): cadence included the fund's rhythm — a monthly KP
             listOf("Complete rhythm", "Focused agendas", "Right attendees", "Good decision-log entry"),
         ),
         sources = listOf("Patrick Lencioni — Death by Meeting"),
+        withAi = """
+Written updates, decision logs and sprint retros can be drafted by agents from the week's activity, so the cadence costs less to run. The decisions, the trade-offs and the team's commitment still happen between people — protect that time.
+""".trim(),
         deeper = """
 Installing the operating cadence in a client.
 
@@ -436,6 +456,9 @@ Elsewhere — a services firm (40-person accounting practice): 'sales' was the p
             listOf("Clear definitions", "Balanced SLA", "Practical handoff", "Real feedback loop"),
         ),
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Aaron Ross — Predictable Revenue"),
+        withAi = """
+Agents can route leads, respond instantly to inbound requests and book meetings, which fixes speed to lead cheaply. Sales and marketing still need shared definitions and trust; AI makes the handoff faster, not the alignment automatic.
+""".trim(),
         deeper = """
 Aligning marketing and sales, step by step.
 

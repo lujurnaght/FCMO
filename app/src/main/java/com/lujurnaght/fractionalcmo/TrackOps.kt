@@ -51,6 +51,10 @@ Two-week fix plan: one-page stage definitions signed by the CEO, head of sales a
         ),
         template = "revopsaudit",
         sources = listOf("Jacco van der Kooij — Revenue Architecture (Winning by Design bowtie)", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        withAi = """
+Agent workflows depend on RevOps foundations: clean definitions, one system of record and connected data. In 2026 the main constraint on agentic marketing is data access and governance, not model quality — which makes RevOps one of the highest-leverage things a fractional CMO can fix.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 Very early companies — a founder selling, a handful of customers — don't need RevOps; they need a spreadsheet and discipline. Building elaborate stages and automation before there's a repeatable process freezes the wrong process in software.
 
@@ -108,6 +112,9 @@ Results: opportunities without source 31% → 4%. First honest finding: self-rep
         ),
         template = "revopsaudit",
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Chris Walker / Refine Labs — self-reported attribution writing"),
+        withAi = """
+Agents can keep the CRM clean — deduplicating, enriching, flagging missing fields, logging activities — and draft hygiene reports. The definitions and the pipeline meeting discipline remain human responsibilities.
+""".trim(),
         breaks = """
 A CRM is only as good as the habits around it. If the sales leader doesn't run the pipeline meeting from the CRM, no field design will save it. Fix the meeting before the fields.
 
@@ -166,6 +173,9 @@ Results over 8 weeks: median response 47 minutes (after the sales SLA in Leading
             listOf("Account matching included", "Rules mirror segments and fit", "Instant booking and SLA", "Right metrics (median, 90th percentile, meeting-held rate)"),
         ),
         sources = listOf("James Oldroyd, Kristina McElheran & David Elkington — 'The Short Life of Online Sales Leads' (Harvard Business Review, 2011)", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        withAi = """
+AI assistants can answer and qualify inbound requests in seconds and book meetings directly, which makes very fast response achievable for small teams. Keep the routing rules and handoff to a human clear, and tell buyers when they're talking to an assistant.
+""".trim(),
         breaks = """
 Speed matters most for inbound, high-intent requests. For content downloads or webinar sign-ups, an instant sales call often feels intrusive and can damage trust; nurture and wait for intent instead.
 
@@ -224,6 +234,9 @@ Grid: A1/A2 = 18% of new leads, 71% of closed-won revenue in back-testing. Sales
         ),
         template = "revopsaudit",
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Aaron Ross — Predictable Revenue", "OpenView Partners — PQL research (product usage as intent)"),
+        withAi = """
+AI models can score leads using far more signals than a points system — but they need the same discipline: built from won/lost data, checked against revenue, explainable to sales and reviewed for bias toward the past. Product usage and AI-assistant referrals are new intent signals worth adding.
+""".trim(),
         breaks = """
 With little history — fewer than about 50 won deals — data-built weights are noise. Start with a simple, explicit fit rule from the ICP and one or two intent triggers, and revisit when the data exists.
 
@@ -280,6 +293,10 @@ Result after 10 weeks at the same spend: share of search leads from 5+ practitio
         ),
         template = "revopsaudit",
         sources = listOf("Google Ads Help — consent mode and EU user consent policy", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments", "Les Binet & Peter Field — The Long and the Short of It (on attribution's limits)"),
+        withAi = """
+Agents now read and act on your data, so tracking and consent rules matter more: what data may flow into which AI tools, and on what legal basis. Add AI tools to the tracking plan and data rules, and check vendors' data terms.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 Offline conversion imports need volume. If a company creates five opportunities a month from search, the algorithm can't learn from that alone; optimise for a higher-volume event that correlates with pipeline (a qualified demo) and keep checking the downstream results yourself.
 
@@ -346,6 +363,10 @@ After: 9 tools, $3,800 a month — $37,200 a year saved, two data-ownership risk
         ),
         template = "revopsaudit",
         sources = listOf("Scott Brinker — chiefmartec (marketing technology landscape writing)", "Jacco van der Kooij — Revenue Architecture"),
+        withAi = """
+A large share of martech products now claim agentic features. Audit them by outcome, not by label: does the feature replace work, improve results, and integrate with your system of record? Avoid buying several overlapping AI tools that don't share data.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 Cutting tools mid-campaign or right before a launch can break more than it saves. Time consolidations for quiet periods, and run old and new in parallel for critical flows like lead routing.
 

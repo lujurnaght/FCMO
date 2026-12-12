@@ -41,6 +41,9 @@ Elsewhere — Northline (DTC): CAC payback is measured in orders, not months. Pa
             listOf("Correct arithmetic", "Realistic numbers", "Insight from channel split", "Clear decision"),
         ),
         sources = listOf("David Skok — For Entrepreneurs (SaaS metrics)", "Bessemer Venture Partners — State of the Cloud reports"),
+        withAi = """
+Agents can pull spend, CRM and finance data and calculate CAC, payback and LTV by channel and segment automatically every month. Make sure the definitions are agreed with finance first, then let the agent do the arithmetic and flag changes. Your job moves from calculating to interpreting: why a channel's payback moved and what to do about it.
+""".trim(),
         deeper = """
 Getting CAC right in practice.
 
@@ -110,6 +113,9 @@ Elsewhere — Crewline (PE): target +$5M new ARR next year. Expansion is 40% of 
         ),
         template = "plan90",
         sources = listOf("Aaron Ross — Predictable Revenue", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        withAi = """
+Building and re-running the reverse funnel monthly is ideal agent work: it pulls actual conversion rates, recalculates required volumes and flags the bottleneck. Keep a human check on assumptions — especially that rates hold as volume grows — and on the plan's realism given sales capacity.
+""".trim(),
         deeper = """
 Building a reverse funnel the CEO trusts.
 
@@ -176,6 +182,9 @@ Elsewhere — Northline (DTC): retention is repeat purchase, not churn. Cohort c
             listOf("Sound analysis method", "Plausible findings", "Acquisition fix included", "Concrete expansion actions"),
         ),
         sources = listOf("Lincoln Murphy — Customer Success (Sixteen Ventures)", "David Skok — For Entrepreneurs"),
+        withAi = """
+Cohort tables, NRR bridges and churn-reason coding can be automated, and agents can spot early churn signals in usage and support data. Use that to act sooner. But fixing churn usually needs human work: conversations with customers, product changes and changes to whom you acquire.
+""".trim(),
         deeper = """
 Analysing retention properly.
 
@@ -244,6 +253,9 @@ Elsewhere — Northline (DTC): no pipeline to forecast, so the forecast is built
             listOf("Correct formula and arithmetic", "Realistic inputs", "All four levers compared", "Good judgment on cost of each lever"),
         ),
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        withAi = """
+Agents can assemble the forecast, check pipeline health (age, slippage, coverage) and draft the variance explanation. Forecast credibility still rests on you: honest stage definitions, judgment about which deals are real, and owning the explanation when numbers miss.
+""".trim(),
         deeper = """
 Running the forecast every month.
 
@@ -314,6 +326,9 @@ Elsewhere — Crewline (PE): the board watches EBITDA, not burn multiple. The ef
             listOf("Correct calculations", "Realistic inputs", "Board-ready interpretation", "Honest about context and lag"),
         ),
         sources = listOf("David Sacks — 'The Burn Multiple' (Craft Ventures)", "Bessemer Venture Partners — State of the Cloud"),
+        withAi = """
+AI can calculate efficiency metrics and benchmark them instantly. Boards will increasingly ask for them — and ask harder questions about why they moved. Spend your preparation time on the explanation and the plan, not the arithmetic.
+""".trim(),
         deeper = """
 Using efficiency metrics in board conversations.
 
@@ -381,6 +396,9 @@ Elsewhere — Northline (DTC): the board page had different lines: new customers
         ),
         template = "board",
         sources = listOf("Brad Feld & Mahendra Ramsinghani — Startup Boards"),
+        withAi = """
+Agents can build the bottom-up budget from the funnel, maintain the board slide and draft commentary. Use them to free time for the conversations that decide budgets: with the CFO, the CEO and the board. Also budget explicitly for AI: tools, data work and review time are now real line items.
+""".trim(),
         deeper = """
 Building a marketing plan and budget that survives the CFO.
 
@@ -444,6 +462,9 @@ Elsewhere — Crewline (field-service software): gross margin was 74%, but the i
             listOf("Right numbers chosen", "Clear link to decisions", "Understands margin and runway", "Practical"),
         ),
         sources = listOf("Common Thread Collective — writing on DTC contribution margin"),
+        withAi = """
+AI can read a P&L and model scenarios quickly, which helps you speak the CFO's language from week one. Use it to prepare, then verify with finance — model output on messy small-company accounts can be confidently wrong.
+""".trim(),
         deeper = """
 Reading a P&L as a CMO.
 

@@ -40,6 +40,9 @@ Elsewhere — managing up in a PE-backed company means two principals: the CEO a
             listOf("Concise and prioritised", "Clear recommendation", "Risk with mitigation", "Revenue language"),
         ),
         sources = listOf("Michael Watkins — The First 90 Days (managing up)"),
+        withAi = """
+CEOs increasingly get AI-generated advice on marketing — sometimes contradicting yours. Don't compete with it; use it. Invite the CEO to share what the AI said, and show where it's right, where it's generic, and why your recommendation fits their company.
+""".trim(),
         deeper = """
 Building the CEO relationship over the engagement.
 
@@ -107,6 +110,9 @@ Elsewhere — leading an agency-heavy team at Northline: no direct reports, just
             listOf("Empathetic and direct", "Clear ownership offered", "Builds their visibility", "Professional boundaries"),
         ),
         sources = listOf("Kim Scott — Radical Candor", "Andy Grove — High Output Management"),
+        withAi = """
+Teams fear AI will replace them. Lead openly: explain which work agents will do, what new skills people will build (briefing, reviewing, owning outcomes), and how roles will change. People who learn to direct agents become more valuable.
+""".trim(),
         deeper = """
 Leading a team you didn't hire.
 
@@ -172,6 +178,9 @@ Elsewhere — a PE case study, anonymised: "Field-service software, newly PE-acq
         ),
         template = "case",
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
+        withAi = """
+AI can draft case studies from call transcripts and CRM data. The value is still in the client's real numbers and words — get permission, verify every figure, and keep the quote genuine.
+""".trim(),
         deeper = """
 Turning results into case studies, step by step.
 
@@ -235,6 +244,9 @@ Elsewhere — the PE version (see the Spar 'monthly review you missed' role-play
             listOf("Facts first", "Honest ownership", "Credible plan with dates", "Clear ask"),
         ),
         sources = listOf("Kim Scott — Radical Candor"),
+        withAi = """
+Agents can spot misses earlier (anomaly detection on pipeline and spend). Use the earlier warning to raise issues sooner; the conversation and accountability remain yours.
+""".trim(),
         deeper = """
 Delivering bad news, step by step.
 
@@ -298,6 +310,9 @@ Elsewhere — PE exit: at Crewline, the planned end of the engagement was the sa
             listOf("Fresh, ambitious goal", "Expansion tied to value", "Graceful exit plan", "Commercially sound"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
+        withAi = """
+Clients may wonder whether AI tools can replace you after the plan is installed. Make the handover include the agent workflows and the people who run them — and step down to advisory where judgment is still needed. A clean handover builds the referral.
+""".trim(),
         deeper = """
 Renewing, expanding and ending engagements well.
 
@@ -381,6 +396,9 @@ Decision needed by Friday."
         ),
         template = "board",
         sources = listOf("Barbara Minto — The Pyramid Principle", "Amazon — the narrative memo practice (described in Colin Bryar & Bill Carr, Working Backwards)", "William Zinsser — On Writing Well"),
+        withAi = """
+AI can tighten a memo and check its structure, but it can also produce fluent documents that say nothing. Write the answer and evidence yourself; use AI to cut and check. Executives will increasingly value writing that's clearly the product of a person's judgment.
+""".trim(),
         breaks = """
 Answer-first can feel abrupt when the audience doesn't yet trust you or strongly holds the opposite view. In those cases, a short reminder of shared goals and the evidence before the recommendation can help — but keep it brief, and still state the recommendation on the first page.
 
@@ -466,6 +484,9 @@ Month four: all nine CSMs active; upsell pipeline back on plan.
             listOf("Evidence-based urgency and a real coalition", "Specific, small first steps", "Environment changes that make it stick", "Endings and people handled with care"),
         ),
         sources = listOf("John Kotter — Leading Change", "Chip Heath & Dan Heath — Switch", "William Bridges — Managing Transitions"),
+        withAi = """
+AI is itself one of the biggest changes you'll lead. Apply the same tools: urgency from evidence, a coalition, specific first steps, changes to the environment, and respect for what people lose. Treat fear about jobs seriously and honestly.
+""".trim(),
         breaks = """
 Not every change needs a programme. Small adjustments — a new report, a tweak to a process — need a clear explanation and a good reason, not eight steps. Save the full approach for changes that affect how people work, what they own or what they lose.
 

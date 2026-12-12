@@ -53,6 +53,9 @@ Year one: 22 of 40 groups engaged, 9 pilots, 4 signed ($360k ARR). Core motion k
             listOf("Precise new tier", "Evidence-based readiness", "Concrete enterprise requirements and motion", "Core protected; realistic board expectations"),
         ),
         sources = listOf("Geoffrey Moore — Crossing the Chasm", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Sangram Vajre — Account-Based Marketing for Dummies"),
+        withAi = """
+Enterprise buyers increasingly use AI to evaluate vendors' security documents, contracts and claims. Make enterprise-readiness materials clear and machine-readable, and expect sharper questions earlier in the cycle.
+""".trim(),
         breaks = """
 Sometimes "upmarket" is an escape from a weak core: the founder is bored with small customers, or the core has a retention problem nobody wants to face. Fix the core before adding a harder motion on top.
 
@@ -115,6 +118,10 @@ Mutual action plan: 11 steps over 14 weeks, owners on both sides. Signed in week
         ),
         template = "discovery",
         sources = listOf("Gartner — research on the B2B buying journey and buying groups", "Brent Adamson, Matthew Dixon & others — The Challenger Customer", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization (mutual action plans)"),
+        withAi = """
+Buying committees increasingly use AI to research vendors, summarise proposals and even run parts of procurement. Make the champion kit and proposal easy for an AI to summarise accurately, and keep human relationships with each member — trust still decides enterprise deals.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 Not every deal needs the full committee treatment. In mid-market companies, two or three people often decide; over-engineering the process slows down deals that could close quickly. Match the effort to the actual buying process you discover.
 
@@ -175,6 +182,9 @@ Success criteria: 60 customers, CAC within 20% of the US figure. Result: 71 cust
         ),
         template = "launch",
         sources = listOf("Pankaj Ghemawat — Redefining Global Strategy (CAGE distance framework)", "Gabriel Weinberg & Justin Mares — Traction"),
+        withAi = """
+AI translation and localisation have cut the cost of testing a new market: pages, ads and support content can be localised quickly. Cultural fit, regulation, partners and local trust still need human judgment and local people.
+""".trim(),
         breaks = """
 For some businesses, international is the only path: a home market too small to sustain growth, or customers who are themselves global and expect global coverage. Then the question isn't whether but how fast — the testing logic still applies, but the timeline compresses.
 
@@ -225,6 +235,9 @@ Six months later: demo-to-opportunity rate 24% → 36%; sales cycle 52 → 38 da
         ),
         template = "positioning",
         sources = listOf("Al Ramadan, Dave Peterson, Christopher Lochhead & Kevin Maney — Play Bigger", "April Dunford — Obviously Awesome (big fish, small pond)", "Geoffrey Moore — Crossing the Chasm"),
+        withAi = """
+AI shifts are creating new categories (and killing old ones) faster than usual. That raises the value of a clear point of view on the problem — and of naming it so AI assistants repeat it. Category creation still needs the same patience and funding.
+""".trim(),
         breaks = """
 When a genuine technology or regulatory shift makes the old categories inadequate, sticking to an existing category label can make a company look like a lesser version of incumbents. If buyers already pull for something new — asking for it in their own words — category design can be the right bet.
 

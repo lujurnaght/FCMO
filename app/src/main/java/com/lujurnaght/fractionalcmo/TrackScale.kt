@@ -50,6 +50,9 @@ Revenue: $15k + $36k + $18k + $12k = $81k a month. Margin before overheads: $15k
             listOf("Deliberate choice of model", "Correct arithmetic including associate costs", "Realistic time allocation", "Honest about risks"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "Alan Weiss — Million Dollar Consulting (the 'accelerant curve')", "David Maister — Managing the Professional Service Firm"),
+        withAi = """
+Agents are now a leverage model alongside associates: a practice with a strong agent stack can serve more clients with fewer people. Decide deliberately how much of your leverage comes from people and how much from agents — each has different costs, risks and quality controls.
+""".trim(),
         breaks = """
 Leverage multiplies whatever quality you have. If your method isn't written down and your results depend on your personal judgment in every meeting, associates will deliver a weaker version and your reputation will suffer. Codify before you scale.
 
@@ -107,6 +110,9 @@ Pipeline Diagnostic, version 3:
         ),
         template = "offer",
         sources = listOf("David C. Baker — The Business of Expertise", "Blair Enns — The Win Without Pitching Manifesto (diagnose before prescribing)", "Alan Weiss — Value-Based Fees"),
+        withAi = """
+Agents can do much of the diagnostic's labour, making a productised diagnostic faster and higher-margin. Keep the diagnosis and the presentation yours, and document which steps are agent-run and how they're checked.
+""".trim(),
         breaks = """
 Over-standardisation can make the diagnostic generic. Clients with unusual situations — a PE carve-out, a company in crisis — need the method adapted. Keep the skeleton fixed and allow the analysis to follow the evidence.
 
@@ -162,6 +168,9 @@ After 12 months: four associate-led clients, average health score 8.4/10; one am
             listOf("Clear profile and selection test", "Key contract protections", "Correct economics with oversight time", "Real quality control"),
         ),
         sources = listOf("David Maister — Managing the Professional Service Firm", "Geoff Smart & Randy Street — Who: The A Method for Hiring", "Alan Weiss — Million Dollar Consulting"),
+        withAi = """
+Associates' roles shift from production to judgment and client leadership as agents take more of the work. Hire associates who can direct agents and own client outcomes, and include agent workflows in the playbook they follow.
+""".trim(),
         breaks = """
 Some clients bought you, not your firm. Putting an associate on them — even a good one — can feel like a bait-and-switch. Offer associates only to clients who were sold the model from the start.
 
@@ -218,6 +227,10 @@ Counter-offer: $8,000 a month plus 0.25% vesting over 24 months, with accelerati
             listOf("Correct expected-value reasoning", "Dilution and illiquidity considered", "Performance terms precise and fair", "Counter-offer protects your cash needs"),
         ),
         sources = listOf("Founder Institute — FAST (Founder/Advisor Standard Template), version 3", "Holloway — Guide to Equity Compensation", "Brad Feld & Jason Mendelson — Venture Deals"),
+        withAi = """
+AI may change which companies win, and fast. When evaluating equity, ask how AI could strengthen or undercut the business; prefer companies whose advantage lies in data, distribution, relationships or regulation rather than in work AI can replicate.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Practical guardrails for upside deals.
 
@@ -286,6 +299,9 @@ A test: a second field-service software company approaches you while you work wi
             listOf("Clear, narrow competitor definition", "Explicit rule and disclosure", "Practical data safeguards including AI tools", "Sound application to a real case"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise (specialisation and conflicts)", "David Maister, Charles Green & Robert Galford — The Trusted Advisor"),
+        withAi = """
+AI tools are a new confidentiality risk: client data pasted into the wrong tool can leak or train models. Separate AI workspaces per client, use tools with appropriate data terms, and put your AI data rules in your conflicts and confidentiality policy.
+""".trim(),
         breaks = """
 In very small niches, strict exclusivity can starve your practice — there may be only a dozen possible clients. There, consent-based models with strong information separation, or widening the niche slightly, may be the honest answer.
 

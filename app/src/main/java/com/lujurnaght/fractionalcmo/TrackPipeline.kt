@@ -46,6 +46,9 @@ Elsewhere — a different fractional's niche: "I help commercial trades software
             listOf("Specificity of industry, stage and problem", "Real companies named that truly fit", "Credible competitor awareness", "Commercial viability (they can pay)"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "April Dunford — Obviously Awesome (best-fit customers)", "Blair Enns — The Win Without Pitching Manifesto (specialisation)"),
+        withAi = """
+A sharp niche matters more as AI makes generic marketing advice free. Buyers will pay a premium for someone who knows their specific situation, benchmarks and people — knowledge a general AI doesn't have. Use agents to deepen your niche knowledge; your proof and relationships are the moat.
+""".trim(),
         deeper = """
 Choosing and testing a niche, step by step.
 
@@ -119,6 +122,9 @@ Elsewhere — an offer ladder for PE-backed companies: "100-Day Commercial Plan 
         ),
         template = "offer",
         sources = listOf("Alex Hormozi — \$100M Offers (value equation, offer design)", "Alan Weiss — Million Dollar Consulting", "Blair Enns — Pricing Creativity (offers and options)"),
+        withAi = """
+Build agent leverage into the offer: faster diagnostics, more frequent insight, a team's output. Sell outcomes and ownership, not deliverables an AI could generate. Revisit the offer each quarter as AI changes what clients can do themselves.
+""".trim(),
         deeper = """
 Designing your offer, step by step.
 
@@ -188,6 +194,9 @@ Elsewhere — PE pricing: a PE-backed client's operating partner compared the fr
             listOf("Anchored on value or alternatives, not time", "Three coherent options", "Confident, specific wording", "Realistic for the niche"),
         ),
         sources = listOf("Jonathan Stark — Hourly Billing Is Nuts", "Alan Weiss — Value-Based Fees", "Blair Enns — Pricing Creativity"),
+        withAi = """
+As AI lowers the cost of producing plans and content, price even more firmly on outcomes and accountability. Clients who compare your fee with what an AI tool costs are comparing the wrong things — reframe to the value of the result and the cost of a wrong decision.
+""".trim(),
         deeper = """
 Setting and raising your price, step by step.
 
@@ -257,6 +266,10 @@ Elsewhere — a referral-led practice: after two years, a fractional's funnel wa
             listOf("Correct arithmetic", "Realistic assumptions", "Clear weekly activity number", "A smart choice of rate to improve"),
         ),
         sources = listOf("Alex Hormozi — \$100M Leads (Rule of 100, core four)", "Aaron Ross — Predictable Revenue"),
+        withAi = """
+Agents can handle much of your own prospecting research and drafting, which makes the required activity more achievable. Use them for research and first drafts; keep messages personal and true, because your buyers are flooded with automated outreach.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Running your own pipeline as a system.
 
@@ -329,6 +342,10 @@ Elsewhere — a PE-focused profile: "Fractional CMO for PE-backed software · Co
             listOf("Headline: who + result + how", "About speaks the niche's language", "Outcome-based proof", "Clear next step"),
         ),
         sources = listOf("April Dunford — Sales Pitch (leading with context)", "Alex Hormozi — \$100M Leads (warm audience)"),
+        withAi = """
+Prospects increasingly ask AI assistants about you before a call. Make sure your profile, site and third-party mentions say the same clear thing about who you help and what results you've delivered, so assistants describe you accurately.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Rebuilding your profile, step by step.
 
@@ -399,6 +416,10 @@ Elsewhere — authority for a PE niche looked different: fewer LinkedIn posts, m
         ),
         template = "post",
         sources = listOf("Alex Hormozi — \$100M Leads (content as lead getter)", "Matthew Dixon & Brent Adamson — The Challenger Sale (teaching insight)"),
+        withAi = """
+Feeds are filling with AI-generated posts, and readers are learning to skip them. Specific numbers from real work, honest stories and a recognisable voice now stand out more. Use agents for repurposing and editing; never outsource the substance.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Building authority in a niche, step by step.
 
@@ -463,6 +484,10 @@ Elsewhere — a hook for a PE audience: "One discount policy change was worth $9
             listOf("Variety of hook types", "Specificity", "Speaks the niche's language", "Sound judgment in the pick"),
         ),
         sources = listOf("Alex Hormozi — \$100M Leads (hooks, retain, reward)"),
+        withAi = """
+Generic AI-written posts follow recognisable patterns — and readers skip them. Use AI to tighten your draft, not to write it. The specificity that makes a post credible has to come from your work.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Writing posts that work, step by step.
 
@@ -535,6 +560,10 @@ Elsewhere — targeting PE-backed companies: the list came from PE fund portfoli
             listOf("Real, specific research", "A genuine trigger", "Observation would make the founder reply", "Accuracy and plausibility"),
         ),
         sources = listOf("Aaron Ross — Predictable Revenue (targeting and outbound)"),
+        withAi = """
+Account research and trigger monitoring are now cheap with agents; that means everyone's outreach looks 'personalised'. Differentiate with a hypothesis that shows real understanding of their situation, and verify every fact.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Building a target list that produces conversations.
 
@@ -606,6 +635,10 @@ Elsewhere — a note to a PE operating partner: "Saw [fund] completed its third 
         ),
         template = "outreach",
         sources = listOf("Alex Hormozi — \$100M Leads (warm and cold outreach)", "Aaron Ross — Predictable Revenue"),
+        withAi = """
+Senior buyers increasingly assume polished, perfectly 'relevant' messages are AI-written and ignore them. Short, specific, slightly human notes with a genuine observation do better. Use AI for research; write the note yourself or edit heavily.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Writing outreach that gets replies, step by step.
 
@@ -673,6 +706,9 @@ Elsewhere — a longer cadence for PE operating partners: touch 1 (note with a c
         ),
         template = "outreach",
         sources = listOf("Aaron Ross — Predictable Revenue"),
+        withAi = """
+Agents can manage follow-up timing and draft value-add touches, but automated sequences that sound automated damage reputation in a small niche. Keep follow-ups specific and stop when someone says no.
+""".trim(),
         deeper = """
 Designing follow-up and nurture.
 
@@ -738,6 +774,9 @@ Elsewhere — Northline's COO (from the Spar referral role-play) introduced two 
             listOf("Well-chosen partners", "Blurb is specific and forwardable", "Message offers value first", "Reciprocity built in"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting (referrals)", "David C. Baker — The Business of Expertise"),
+        withAi = """
+Referrals are among the most AI-resistant sources of clients: they rest on trust between people. Invest more in them as automated channels get noisier. Agents can remind you who to thank and when to ask.
+""".trim(),
         deeper = """
 Building a referral engine, step by step.
 

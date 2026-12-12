@@ -41,6 +41,9 @@ Elsewhere — Northline (DTC): channel fit tested by contribution margin, not RO
             listOf("Uses deal-size logic", "Grounded in buyer behaviour", "Clear focus", "Credible stop list"),
         ),
         sources = listOf("Brian Balfour — 'Four Fits' essays (Reforge)", "Gabriel Weinberg & Justin Mares — Traction"),
+        withAi = """
+AI is changing channels themselves: search shifts toward AI answers, outbound inboxes fill with machine-written messages, and buyers' agents start shortlisting vendors. Re-test channel fit more often than before — a channel that worked last year may have been reshaped. Use agents to monitor channel economics weekly and flag saturation early.
+""".trim(),
         deeper = """
 Running a channel review for a client.
 
@@ -100,6 +103,10 @@ Elsewhere — Northline (DTC): paid social prospecting was creation; branded sea
             listOf("Split fits stage and runway", "Clear reasoning", "Good creation metrics", "Board-ready explanation"),
         ),
         sources = listOf("The B2B Institute (LinkedIn) — 95:5 rule research", "Les Binet & Peter Field — The Long and the Short of It"),
+        withAi = """
+As AI floods feeds and inboxes with generic content, demand creation that's distinctive — a real point of view, original data, recognisable people — becomes rarer and more valuable. Use agents to scale distribution and repurposing; keep the ideas and the voice human. Capture is increasingly mediated by AI assistants, so make sure they find accurate facts about you.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Designing a balanced demand programme.
 
@@ -169,6 +176,10 @@ Elsewhere — Northline (DTC): max CAC came from 12-month contribution, not one 
             listOf("Correct economics", "Clear hypothesis", "Angles from real pains", "Firm kill criteria"),
         ),
         sources = listOf("Gabriel Weinberg & Justin Mares — Traction", "Common Thread Collective — paid social and contribution margin writing"),
+        withAi = """
+Ad platforms increasingly automate targeting, bidding and even creative generation. That leaves three levers in your hands: the economics you feed them (the conversion events and values you send back), the creative strategy and brand control, and the measurement that keeps them honest. Use agents to produce and test variants within your brand rules; review what goes live.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Running paid acquisition as a system.
 
@@ -239,6 +250,10 @@ Elsewhere — Crewline: the comparison page "Crewline vs [big platform] for comm
             listOf("Prioritised by intent", "Clear sales job per piece", "Specific to niche", "Right metrics"),
         ),
         sources = listOf("Ross Simmonds — Create Once, Distribute Forever"),
+        withAi = """
+AI answers absorb many informational searches, so pages that merely repeat common knowledge lose value. Content that wins now has original data, real expertise, clear comparisons and answer-shaped structure that both people and assistants can use. Agents can draft and maintain content; your edge is the evidence and judgment in it.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Building content that sells, step by step.
 
@@ -307,6 +322,10 @@ Elsewhere — Crewline (PE): one-to-few ABM for 120 commercial contractors with 
             listOf("Tight, sensible cluster", "Valuable asset", "Relevant outreach angle", "Measurable targets"),
         ),
         sources = listOf("Aaron Ross — Predictable Revenue", "Sangram Vajre — Account-Based Marketing for Dummies"),
+        withAi = """
+See 'AI in outbound and sales': automate signals, research and drafting before the reply; keep conversations human. Expect buyers — especially senior ones — to ignore anything that reads as machine-written, so relevance and credibility matter more than ever. ABM benefits most: deep account research is now cheap.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Running ABM and outbound that work in 2026.
 
@@ -368,6 +387,9 @@ Elsewhere — Northline (DTC): the partner channel was a retailer and a trail-ru
             listOf("Right partner choice", "Real value for partner", "Practical enablement", "Measurable target"),
         ),
         sources = listOf("Jay McBain — partnership ecosystem research", "Gabriel Weinberg & Justin Mares — Traction"),
+        withAi = """
+Partnerships, communities and events are relationship channels — among the most resistant to AI-generated noise, because trust transfers from people buyers already know. Use agents for partner research, enablement materials and follow-up; invest your own time in the relationships.
+""".trim(),
         deeper = """
 Building a partner channel step by step.
 
@@ -431,6 +453,10 @@ Elsewhere — Northline (DTC): asked "most durable rain jacket for long hikes", 
             listOf("Realistic buyer questions", "Covers pages, mentions and consistency", "Measurable", "Practical in 30 days"),
         ),
         sources = listOf("Princeton/Georgia Tech et al. — 'GEO: Generative Engine Optimization' paper (2023)"),
+        withAi = """
+This whole lesson is AI-driven and fast-moving. Re-run your question set monthly, and expect how assistants choose and cite sources to keep changing. Agents can run the monitoring for you; the fixes — consistent facts, third-party presence and original data — need your decisions.
+""".trim(),
+        checked = "2026-12-12",
         deeper = """
 Working on AI search visibility, step by step.
 
@@ -499,6 +525,9 @@ Elsewhere — Northline (DTC): high volume allowed proper A/B tests on product p
             listOf("Hypothesis grounded in research", "Metric near revenue", "Realistic size", "Clear decision rules"),
         ),
         sources = listOf("Sean Ellis & Morgan Brown — Hacking Growth", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments"),
+        withAi = """
+AI makes generating test ideas and variants nearly free, so the constraint becomes traffic, measurement quality and judgment about what's worth testing. Prioritise tests on the riskiest strategic assumptions, use agents to set up and analyse them, and guard against running many trivial tests just because you can.
+""".trim(),
         deeper = """
 Running experiments that teach you something.
 

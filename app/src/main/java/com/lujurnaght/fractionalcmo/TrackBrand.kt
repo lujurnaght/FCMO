@@ -51,6 +51,9 @@ That's the brand case, made in the CEO's numbers: not "we need awareness", but "
             listOf("Commercial language, not awareness talk", "Grounded in the evidence (penetration, mental/physical availability)", "Specific metrics and a measurement plan", "Persuasive to a numbers-first CEO"),
         ),
         sources = listOf("Byron Sharp — How Brands Grow", "Jenni Romaniuk & Byron Sharp — How Brands Grow Part 2", "Les Binet & Peter Field — The 5 Principles of Growth in B2B Marketing (LinkedIn B2B Institute)"),
+        withAi = """
+When AI assistants and agents shortlist vendors, mental and physical availability take new forms: being the brand an assistant names, and being easy for an agent to evaluate and buy. Brand still shapes the human brief ('find me something like X'), so memory in buyers' heads matters as much as ever — and is harder to fake with generated content.
+""".trim(),
         breaks = """
 Sharp's laws describe big categories with many buyers. If your client sells to 400 possible accounts, "reach all category buyers lightly" turns into "reach every person in those 400 accounts repeatedly" — which is account-based marketing, not mass advertising. The principle survives; the media plan changes completely.
 
@@ -118,6 +121,9 @@ Decision: orange becomes the accent colour in every ad, the zip pull opens every
         ),
         template = "brandaudit",
         sources = listOf("Jenni Romaniuk — Building Distinctive Brand Assets", "Byron Sharp — How Brands Grow"),
+        withAi = """
+Generative AI makes it easy to produce on-brand-looking content at scale — and easy for every competitor's content to look the same. Distinctive assets are a defence: write them into the guidelines every agent uses, check outputs for correct use, and protect them from being diluted by off-brand generated material.
+""".trim(),
         breaks = """
 If the company is young and nobody knows any of its assets, there's nothing to protect — fame is near zero everywhere. Don't spend months testing; choose distinctive assets deliberately now and commit to them. The rule "never rebrand" applies to brands with memory structures worth keeping.
 
@@ -179,6 +185,9 @@ Plan: a page, an ad angle and a sales trigger for 1, 2, 4 and 5. Baseline survey
         ),
         template = "brandaudit",
         sources = listOf("Jenni Romaniuk — Better Brand Health", "Jenni Romaniuk & Byron Sharp — How Brands Grow Part 2", "Bob Moesta — Demand-Side Sales 101 (the push behind a switch)"),
+        withAi = """
+Buyers increasingly describe their situation to an AI assistant ('we're opening a second clinic…'). That makes category entry points directly searchable: content and pages anchored on CEPs are what assistants find and cite. Use agents to mine calls, reviews and forums for CEP language at scale.
+""".trim(),
         breaks = """
 In a tiny market — a few hundred accounts — a quantitative CEP survey may be impossible or too expensive. Use the qualitative version: interviews and call notes coded by CEP, plus deal-level questions ("what made you start looking?"). The thinking is the same without the statistics.
 
@@ -234,6 +243,10 @@ Plan: keep total spend flat; move about 35% ($75k) into brand — a recurring vi
         ),
         template = "plan90",
         sources = listOf("Les Binet & Peter Field — The Long and the Short of It (IPA)", "Les Binet & Peter Field — The 5 Principles of Growth in B2B Marketing (LinkedIn B2B Institute)", "Peter Field — Effectiveness in Context (IPA)"),
+        withAi = """
+Share of voice increasingly includes share of AI answers and recommendations, which no media plan buys directly. Brand spend still builds the memory and third-party presence that assistants reflect. Track AI mentions alongside share of search as a leading indicator.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 The splits and the ESOV rule are averages from IPA effectiveness cases — campaigns good enough to be entered for effectiveness awards. They describe what tends to work over years; they don't guarantee a result for one company next quarter.
 
@@ -303,6 +316,9 @@ Second version: a 25-second scene, real office manager, real clinic, a patient t
         ),
         template = "brief",
         sources = listOf("Les Binet & Peter Field — The Long and the Short of It (IPA)", "Orlando Wood — Lemon (IPA)", "Les Binet & Peter Field — The 5 Principles of Growth in B2B Marketing"),
+        withAi = """
+With AI producing creative options in volume, the CMO's judgment of creative matters more: choosing the few pieces that are noticed, unmistakably yours and true. Use the five questions on AI output the same way you would on an agency's. Insist on real people, real proof and distinctive assets; reject the flat, generic look generated work defaults to.
+""".trim(),
         breaks = """
 Your taste is not the buyer's taste. A CMO who overrides tested work because it doesn't feel premium enough is just another senior opinion. When your judgment and buyer evidence disagree, look hard at the evidence.
 
@@ -373,6 +389,10 @@ Two sentences for the board: "More clinic managers now know us and think of us i
         ),
         template = "board",
         sources = listOf("Jenni Romaniuk — Better Brand Health", "Les Binet — writing on share of search (IPA)", "Les Binet & Peter Field — The Long and the Short of It"),
+        withAi = """
+Add AI visibility to brand measurement: how often assistants mention the brand for category questions and how they describe it. Agents can run brand surveys, code open answers and monitor search and mentions cheaply. Keep the commercial layer — known vs unknown prospects' win rates — as the proof.
+""".trim(),
+        checked = "2026-12-12",
         breaks = """
 For a company selling to a few hundred accounts, a statistically clean survey may be impossible: there aren't enough buyers to sample, and the ones there are won't answer. Lean on the commercial layer — deal-level "heard of us", win rates, discounts — and on qualitative interviews.
 
