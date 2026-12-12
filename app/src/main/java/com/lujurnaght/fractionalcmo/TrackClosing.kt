@@ -130,6 +130,8 @@ Some buyers find a formal upfront contract scripted, especially senior people wh
 The 70/30 talk ratio is a guide. Some buyers want to hear your view early to judge whether you're worth their time; give a sharp insight, then return to questions.
 
 And 'don't give away the diagnosis' can make you look evasive. Share enough insight to prove competence — one reframe, one benchmark — then explain what the diagnostic adds.
+
+An alternative structure some fractionals use well: a short first call (about 20 minutes) purely to decide whether you want to work together — no pitch, no price — followed by a longer second call where you ask deep questions and then hand over to the prospect to ask theirs, letting them raise price and start date themselves. It signals that you're selective rather than needy, and it works best when you have strong inbound demand and proof. With cold or early-stage pipelines, it can come across as passive; a clear upfront contract and a direct next step usually convert better.
 """.trim(),
     ),
 
@@ -405,6 +407,8 @@ Walking through it live: share your screen; go section by section; pause after o
 After the walkthrough: send the final version with any changes and the agreement for signature the same day. If they need to share it internally, offer a short summary or a call with the other decision-makers.
 
 Common mistakes: sending proposals without a call; long documents with boilerplate; options that differ only by price; and no clear next step or deadline.
+
+Terms to put in every proposal so you're protected: your planned time off and how it's covered; travel and reasonable daily expenses paid by the client when they ask you to travel; paid tools, software and media budgets billed to the client, not included in your fee; your working hours and communication boundaries (and what counts as an emergency); how extra work beyond scope is priced; and payment monthly in advance, with a fair refund of unused time if either side ends early. Clarity here prevents the slow resentment that ends good engagements.
 """.trim(),
         breaks = """
 Three options can confuse a buyer who has already decided what they want. If they've clearly asked for one specific scope, present that with one alternative, not a menu.

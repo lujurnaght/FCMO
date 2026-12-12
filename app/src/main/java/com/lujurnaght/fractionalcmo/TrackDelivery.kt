@@ -28,6 +28,7 @@ A CEO who trusts your judgment renews and refers. One who has to check your work
             QA("Your CEO learns about a bad week from the dashboard before hearing it from you. Which rules for the CEO relationship broke?", "No surprises and the weekly 1:1 — the rules: weekly 1:1, no surprises, disagree privately/commit publicly, options with a recommendation, revenue language."),
             QA("The founder built the business on trade shows; you want to cut them. How do you change a past decision?", "With evidence, and respect for why it worked before."),
             QA("The CEO publicly overrules your recommendation in front of the team. What do you do?", "Commit in public, disagree in private: support the decision in the room, then raise your concerns one-to-one with evidence and a checkpoint to revisit."),
+            QA("Your new CEO is a former CFO who skims your narrative updates. What do you change?", "Lead with the numbers — cost per opportunity, payback, variance to plan — and cut the narrative. Match reporting to the CEO's background, and ask what they want to see."),
         ),
         example = """
 Weekly 1:1 agenda (sent the day before): (1) Pipeline vs plan: +9%. (2) Decision needed: partner revenue share 15% or 20%? I recommend 20% — reasons attached. (3) Risk: homepage launch slips a week (designer ill); no effect on Q3 target.
@@ -57,6 +58,8 @@ Adapting to the CEO's style: some want data first, others the story; some want w
 When the relationship strains: name it directly in a one-to-one ('I sense you're not confident in the direction — what's driving that?'), listen, and agree what would rebuild confidence. Avoiding the conversation is how engagements end quietly.
 
 Common mistakes: status updates instead of decisions; surprising the CEO in meetings; agreeing to everything; and becoming the CEO's marketing assistant instead of their peer.
+
+Read the CEO's background before you design your reporting. A CEO who came up through finance or accounting usually wants precise numbers — cost per opportunity, payback, variance to plan — and little narrative; activity reports will irritate them. A CEO who came up through sales usually wants momentum and visible action; a month of analysis before anything ships will make them anxious, even if the analysis is right. A founder-engineer may want the system and the logic. Match the format and emphasis to the person — and confirm by simply asking what they want to see each week.
 """.trim(),
         breaks = """
 Some CEOs don't want a weekly one-to-one; they want a two-line message and a monthly review. Adapt the format to their style; keep the substance (no surprises, recommendations, revenue language).

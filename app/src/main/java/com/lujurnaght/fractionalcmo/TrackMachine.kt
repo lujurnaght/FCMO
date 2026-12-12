@@ -88,6 +88,7 @@ As a fractional, your best long-term value can be hiring and developing the pers
             QA("The last two marketing hires left within a year. Most likely cause?", "Nobody decided what they should own."),
             QA("Three good candidates, great interviews. How do you choose?", "A real work project based on the company's situation."),
             QA("A founder wants to hire a 'Head of Marketing' at a junior salary. What do you advise?", "Be honest about the level: hire a strong generalist with an accurate title and a growth path, or budget for real seniority. A junior with a senior title creates problems for both."),
+            QA("A client has no marketer and a tight budget. What first hire gives most leverage?", "A hands-on marketing generalist (technician) employed by the client and directed by you — otherwise you end up doing the execution yourself."),
         ),
         example = """
 Scorecard — Demand Generation Marketer, ShiftWell.
@@ -118,6 +119,8 @@ Onboarding for success. The first 30 days: context (customers, positioning, numb
 Hiring your replacement. As a fractional, hiring the full-time leader who takes over is one of the most valuable things you do. Be honest with the CEO about the level needed, run the process, and give the new leader a handover that sets them up to succeed.
 
 Common mistakes: titles that don't match the level; hiring specialists before an owner; interviews that test charisma rather than skill; no work project; and no onboarding plan.
+
+When a client has no marketer at all, consider making the first hire a hands-on marketing generalist — a technician who can set up the CRM and email tools, build pages, launch campaigns, pull reports and liaise with sales and support — working under your direction. It's often the single highest-value hire for a small team, because without it you become the technician. Hire them as the client's employee, not as your subcontractor: they should build knowledge inside the company and stay when you leave. An existing employee can sometimes move into the role, but someone new often brings fresher eyes and less attachment to the old way of working.
 """.trim(),
         breaks = """
 Trial projects can exclude strong candidates who are employed and short of time, and unpaid trials are unfair. Keep them short, pay for longer ones, and make them representative of the real job.
@@ -350,6 +353,7 @@ Good cadence turns a part-time leader into a full-time influence. Without it, yo
             QA("The team re-argues the same channel decision every month. Fix?", "A decision log: what, why, who, and when to revisit."),
             QA("You're in the client two days a week. Why does cadence matter even more for you?", "It keeps execution moving on the days you're absent."),
             QA("Decisions keep getting re-argued every month. What's missing?", "A decision log: what was decided, why, by whom, and when to revisit — read back at the end of each meeting."),
+            QA("The team's quarterly goals keep slipping until the last two weeks. What rhythm helps?", "Two-week sprints with a retrospective and planning session every other Friday: commit to outcomes, celebrate wins, collect problems, vote on fixes."),
         ),
         example = """
 Monday growth meeting (40 min): dashboard (10) · bets: partners, search, homepage (15) · blockers (10) · decisions read back (5).
@@ -380,6 +384,12 @@ The decision log: date, decision, reasoning, owner, revisit date. Keep it in a s
 Making cadence survive your absence: owners run the weekly meeting on days you're not there; templates and the dashboard are standard; the CEO knows where to find status without asking you.
 
 Common mistakes: too many meetings; meetings without decisions; status updates read aloud instead of written; and cadence that collapses when the fractional is away.
+
+Two-week sprints inside the quarter. A quarter is long enough for a team to drift. Break the quarter's goals into two-week sprints: each person commits to specific outcomes for the next two weeks, and nothing new is added mid-sprint unless something truly urgent happens. Every other Friday, run a short retrospective and planning session: each person shares a few wins (celebrate them), then what didn't go well (collect, don't solve yet), then the team proposes and votes on the few actions that would most improve the next sprint, and finally everyone sets their outcomes for the next two weeks. It builds momentum, surfaces problems early and trains people to predict their own progress.
+
+Build the quarterly plan to about 80% yourself, then finish it with the team. Arriving with a mostly-built plan means it rests on your judgment; leaving room for the team to challenge and add means they own it. The test that it worked: wake anyone on the team at 3am and they can say exactly what they're responsible for delivering this quarter.
+
+Work in public. Remote, part-time leaders miss the hallway. Set up the team's chat so work happens in visible channels rather than private messages: an announcements channel, a team channel, channels per project or channel (paid, SEO), channels for individual specialists so anyone can see what's been asked of them, and a live feed of new leads with their source and offer — which doubles as an early warning when tracking breaks ('no leads since 9am?'). You'll pick up context, spot problems and find campaign ideas without being in the building.
 """.trim(),
         breaks = """
 Cadence can turn into meeting overload, especially for a part-time leader. If a meeting doesn't produce decisions, cut it or shorten it; written updates often replace status meetings.

@@ -237,6 +237,7 @@ Every channel should then use the same hierarchy. Consistency is what turns mess
             QA("Write the skeleton you'd use to force a crisp positioning statement for a new client.", "Moore's: For [target] who [need], [product] is a [category] that [benefit]. Unlike [alternative], we [differentiator]."),
             QA("You've rewritten the homepage. What's the cheapest test before launch?", "Show it to five customers and ask them to say what the company does — if answers vary, the message isn't landing."),
             QA("Five customers read the new homepage and describe the company five different ways. What next?", "The message isn't landing: simplify to one value proposition in customer language, put proof right under it, and test again before scaling."),
+            QA("A 'book a demo, 20% off' campaign aimed at a cold audience flops. What's the likely awareness mismatch?", "The offer speaks to the most-aware buyer, but a cold audience is mostly unaware or problem-aware. Lead with the problem and its cost; save the offer for people who already know you."),
         ),
         example = """
 Value proposition: "No more double bookings for clinics with shared rooms."
@@ -272,6 +273,8 @@ Rolling it out. Messaging fails when it lives in a document. Rebuild the homepag
 Measuring it. Watch homepage-to-demo conversion, ad performance by angle, and — most telling — whether prospects repeat your language back on calls. Sales call recordings are the best test: if reps and buyers use the words, it's working.
 
 Common mistakes: messaging written by committee (every stakeholder's favourite feature included); pillars that are features rather than reasons to buy; and no proof, which turns messaging into claims.
+
+Match the message to how aware the buyer is. Eugene Schwartz's Breakthrough Advertising describes five levels of awareness: unaware (doesn't know they have the problem), problem-aware (feels the pain, doesn't know solutions exist), solution-aware (knows solutions exist, doesn't know you), product-aware (knows you, isn't convinced), and most aware (ready, waiting for the right offer or moment). Each needs a different message. A discount or 'book a demo' speaks only to the most aware; a comparison page speaks to the product-aware; a story about the cost of double bookings speaks to the problem-aware. Most of any market sits in the first two levels, which is where messages have to work hardest and cost most — and where the biggest pool of future buyers is. When a campaign underperforms, check whether the message assumes more awareness than the audience has.
 """.trim(),
         breaks = """
 Messaging hierarchies can produce copy that's technically correct and emotionally dead. The hierarchy is the internal skeleton; the words on the page still need a writer who can make a tired office manager feel understood.

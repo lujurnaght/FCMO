@@ -171,7 +171,7 @@ And associates aren't the only way to scale. If you dislike managing people, a p
 """.trim(),
     ),
 
-    Lesson("sc4", "Equity, performance fees and deal structures", 7, """
+    Lesson("sc4", "Equity, performance fees and deal structures", 9, """
 Founders often offer equity instead of cash, or propose paying "on results". Both can be smart. Both can also mean working for a fraction of your value for years. Evaluate them like an investor, not a fan.
 
 Equity basics:
@@ -203,6 +203,7 @@ Other useful structures: prepayment discounts, a reduced fee with a case-study a
             QA("Why should equity vest over the engagement?", "You earn it as you deliver; it protects both sides if the engagement ends early."),
             QA("Five rules for a performance fee?", "Precise metric, written baseline, factors you control, a cap and timing, and a base fee that covers your cost."),
             QA("Roughly what size are typical advisor equity grants?", "Small — fractions of a percent, larger at earlier stages and deeper involvement (FAST and Carta guidance)."),
+            QA("A founder offers a performance bonus on profit. Why push for revenue instead?", "Profit depends on costs and decisions you don't control; revenue (or pipeline) above the current baseline is what your work actually moves."),
         ),
         example = """
 Offer: $6,000 a month plus 0.5% in options vesting over 24 months, instead of $9,000 cash. Post-money valuation $12M.
@@ -217,6 +218,19 @@ Counter-offer: $8,000 a month plus 0.25% vesting over 24 months, with accelerati
             listOf("Correct expected-value reasoning", "Dilution and illiquidity considered", "Performance terms precise and fair", "Counter-offer protects your cash needs"),
         ),
         sources = listOf("Founder Institute — FAST (Founder/Advisor Standard Template), version 3", "Holloway — Guide to Equity Compensation", "Brad Feld & Jason Mendelson — Venture Deals"),
+        deeper = """
+Practical guardrails for upside deals.
+
+Get the base first. Before accepting any reduced-cash deal — equity or performance pay — have a stable base of recurring income that covers your life and business (many fractionals use a rough threshold around $20k a month, adjusted to their own costs) plus about six months of savings, and a pipeline that could replace a client. Upside deals taken out of necessity are usually bad deals.
+
+Prefer revenue share over profit share. If you take a performance component, tie it to revenue (or qualified pipeline) above the current run rate, not to profit. Profit depends on costs and decisions you don't control — supply chains, salaries, how owners pay themselves. Example: '$5,000 a month plus 5% of monthly revenue above the current $180k baseline, with the bonus capped at $8,000 a month, reviewed quarterly.'
+
+Structure it at the start. Upside terms are far easier to agree with a new client than to add later for the same work.
+
+Treat private-company equity as a lottery ticket with a long draw: it can only be realised at a sale or listing, which may never happen and isn't in your control. Value it accordingly, and never let it replace the cash you need.
+
+Keep a portfolio view. A few small, well-chosen upside bets on top of a solid cash base can build real wealth over a decade; a practice built mostly on upside usually ends with a lot of work and little money.
+""".trim(),
         breaks = """
 Sometimes equity is the right bet: a company in your exact niche with exceptional traction, founders you'd back with your own money, and a cash fee you can live on. Concentrated, well-chosen bets are how some fractionals build real wealth. The rule is "deliberately and on top of cash", not "never".
 

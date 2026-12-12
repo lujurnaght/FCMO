@@ -274,6 +274,7 @@ Present it live, to the CEO first, then to the team. The test of a good diagnost
             QA("Your diagnostic draft is 14 slides. What should the one-page diagnosis contain instead?", "What's happening, why (with evidence), what it costs, and three bets."),
             QA("You've presented a diagnosis. What reaction tells you it landed?", "The CEO says 'that's exactly it' and asks what it takes for you to run it."),
             QA("Week two of the diagnostic: the CEO pushes you to 'just tell us the answer'. What do you say?", "Share the emerging hypotheses with their evidence, say what week three will confirm, and keep the plan for the readout — a premature plan built on half the evidence is the deck that failed them last time."),
+            QA("Your plan needs a weekly video series, but the client has one marketer and no video budget. What did you miss?", "The constraints: capacity, capability and cash. Redesign the bet to fit them, or make removing the biggest constraint (a hire or budget) part of the plan."),
         ),
         example = """
 ShiftWell — one-page diagnosis.
@@ -304,6 +305,12 @@ The diagnosis: one page, in plain language. Lead with the single most important 
 The readout: present to the CEO first, privately, then to the leadership team if the CEO wants. Expect pushback on the uncomfortable findings and stay with the evidence. Close with the 90-day plan and the retainer offer.
 
 Common mistakes: boiling the ocean (thirty findings, no priority); confusing symptoms with causes ('not enough leads' when the problem is conversion); recommending what you like to do rather than what the evidence says; and skipping customer interviews because the CRM data seems sufficient.
+
+Two more lenses for the analysis.
+
+Audit what the client already owns before planning anything new: email lists and their engagement, recorded webinars and talks, reports and guides, case studies, customer reviews, partner relationships, and projects that were started and shelved. Companies routinely sit on assets that could be relaunched in weeks for a fraction of the cost of new work. Alongside it, map what's working in the client's market right now — the offers, formats and channels that competitors and adjacent companies are getting traction with — so the plan builds on evidence, not just on what the team has done before.
+
+Then test every bet against the three constraints that usually decide whether a marketing plan gets executed: capacity (does anyone have the hours to do this work?), capability (do they have the skill?), and cash (can the company fund the tools, people and media?). A brilliant plan that needs a video team and a $50k budget is worthless to a company with one marketer and $8k a month. Name the constraint for each bet, and make removing the biggest one — often the first hire — part of the plan.
 """.trim(),
         breaks = """
 Some companies can't give you the data the method assumes: no CRM history, broken analytics, a founder who won't share the P&L. Run the diagnostic anyway, but say what the evidence can and can't support, lean harder on interviews and self-reported attribution, and make 'fix the data' one of the bets.

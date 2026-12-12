@@ -274,6 +274,8 @@ Pipeline coverage for yourself: like any company, you need more opportunities th
 Use the app's Field tab to log actions and see the gap to your targets each week.
 
 Common mistakes: waiting for referrals; activity without targeting (100 generic messages); stopping when one client signs; and not tracking conversion rates, so you can't see what to improve.
+
+Spend about a tenth of your prospecting time on bigger fish: companies one or two sizes above your usual client, with bigger problems and bigger budgets. The hit rate is lower, but one win can change your income and your skills, and the conversations teach you what larger buyers expect. Do it only once your core pipeline is reliably producing — this is the stretch, not the base.
 """.trim(),
         breaks = """
 Hormozi's Rule of 100 assumes a market large enough for high volume. In a narrow niche with 300 target companies, a hundred touches a day would exhaust the list in weeks and burn your reputation. Use depth over volume: fewer, better-researched touches.
@@ -724,6 +726,7 @@ Close the loop: always tell the referrer what happened and thank them, whether i
             QA("A happy client says 'I'll keep you in mind'. Why, and what should you have asked?", "The ask was vague; specific asks ('who do you know running a [niche] company facing [problem]?') produce names."),
             QA("You want a VC firm to refer portfolio companies. How do you start?", "Offer value first: workshops, office hours or teardowns for their founders."),
             QA("A happy client says, 'I'll keep you in mind if anyone needs help.' What went wrong and how do you fix it?", "The ask was vague. Ask specifically: 'Who else do you know running a [niche] company facing [problem]?' — and offer a forwardable blurb."),
+            QA("Clients stay about a year and you have four. How many referrals do you need to stay full?", "Roughly one a quarter — referrals arriving faster than clients leave."),
         ),
         example = """
 To a fractional CFO in your circle: "When you see a SaaS company where the board keeps asking why pipeline is flat and the founder is still the main closer — that's exactly my sweet spot. Here's a two-line blurb you can forward. And if I meet a company whose numbers are a mess before a raise, you're my first call."
@@ -749,6 +752,8 @@ Track referrals: who referred whom, what happened, and when you last thanked or 
 Protect the relationship: be selective about referred clients you take (a bad engagement damages the referrer's trust), and tell referrers if a fit isn't right so they don't feel ignored.
 
 Common mistakes: vague asks; only asking at the end of engagements; never giving referrals yourself; and neglecting referrers between introductions.
+
+The referral ratio to aim for: new referrals arriving faster than clients leave. If your clients stay about a year and you serve three or four, roughly one good referral a quarter keeps the practice full without any cold outreach — and lets you replace weaker clients with better ones. Track it: referrals received per quarter versus clients ended per quarter. If referrals fall behind, that's an early signal about client results or about how (and how often) you ask.
 """.trim(),
         breaks = """
 Referral partners with financial incentives (agencies, tool vendors paying commissions) can create conflicts. Disclose any fees to clients and refer on merit (Scaling track).
