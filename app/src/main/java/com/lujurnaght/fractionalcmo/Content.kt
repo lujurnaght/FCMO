@@ -11,7 +11,7 @@ data class Lesson(
 data class Track(val id: String, val title: String, val blurb: String, val lessons: List<Lesson>)
 
 object Curriculum {
-    val tracks = listOf(ROLE, POSITION, NUMBERS, CHANNELS, BRAND, GTM, MACHINE, PIPELINE, CLOSING, DELIVERY, AI_TRACK)
+    val tracks = listOf(ROLE, POSITION, NUMBERS, CHANNELS, BRAND, GTM, MACHINE, OPS, PIPELINE, CLOSING, DELIVERY, AI_TRACK)
 
     val allLessons: List<Lesson> = tracks.flatMap { it.lessons }
     fun lesson(id: String) = allLessons.first { it.id == id }

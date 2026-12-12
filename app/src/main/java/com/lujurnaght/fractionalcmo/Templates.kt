@@ -131,6 +131,15 @@ object Toolkit {
             Slot("At-risk and win-back", "Warning signals and what happens when they fire.", 3),
             Slot("Measurement", "Outcome per recipient, holdout design, deliverability checks.", 3),
         )),
+        Template("revopsaudit", "RevOps and stack audit", "The plumbing check for week one: definitions, CRM, routing, scoring, tracking, tools.", listOf(
+            Slot("Stage definitions", "Lead to churned, with entry and exit criteria, and who signed them off.", 4),
+            Slot("CRM state", "Duplicates, missing sources, stage dates, closed-lost reasons, hygiene.", 4),
+            Slot("Routing and speed", "Rules, account matching, instant booking, SLA; median and 90th-percentile response.", 3),
+            Slot("Scoring", "Fit × intent grid, what each cell triggers, validation against closed-won.", 3),
+            Slot("Tracking and consent", "Tracking plan, UTMs, downstream conversions to ad platforms, consent setup.", 3),
+            Slot("Stack", "Tool by tool: purpose, cost, owner, usage, overlap, integration, account ownership — keep, consolidate, cut, fix.", 5),
+            Slot("Fix plan", "What, owner, date — and the cost before and after.", 3),
+        )),
         Template("case", "Case study", "Proof that sells the next client. Under 200 words.", listOf(
             Slot("Situation", "The company (anonymised if needed) and the problem, in numbers.", 3),
             Slot("Diagnosis", "What was really going on.", 3),
