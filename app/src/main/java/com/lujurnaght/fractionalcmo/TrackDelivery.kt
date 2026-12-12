@@ -3,7 +3,7 @@ package com.lujurnaght.fractionalcmo
 /** Track: Delivery & retention. Keeping clients, proving it, growing them. */
 val DELIVERY = Track("delivery", "Delivery & retention", "The CEO, the team, proof, reporting, bad news, renewal and exit.", listOf(
 
-    Lesson("del1", "Managing the CEO", 5, """
+    Lesson("del1", "Managing the CEO", 7, """
 Your real client is usually the CEO. The relationship decides renewals more than results do.
 
 Rules that work:
@@ -39,6 +39,25 @@ Elsewhere — managing up in a PE-backed company means two principals: the CEO a
             listOf("Concise and prioritised", "Clear recommendation", "Risk with mitigation", "Revenue language"),
         ),
         sources = listOf("Michael Watkins — The First 90 Days (managing up)"),
+        deeper = """
+Building the CEO relationship over the engagement.
+
+The weekly one-to-one (30 minutes): the numbers against target (two minutes), progress on bets, the one or two decisions you need from them, risks you see, and anything they want to raise. Send a short written agenda the day before. Keep it about decisions, not activity.
+
+No surprises: bad news reaches the CEO from you, early, with your analysis and plan. Good news too — CEOs like hearing wins before the board does.
+
+Disagreeing well: in private, with evidence, framed as a recommendation with trade-offs ('I'd keep the trade show budget in search for two more months because…'). If the CEO decides otherwise, commit publicly and track the result honestly. Revisit with data later if needed.
+
+Options with a recommendation: for every decision you bring, present two or three options with consequences, and say which you recommend and why. It respects the CEO's role while showing you own the thinking.
+
+Revenue language: frame everything in pipeline, revenue, margin, cash and risk. Translate marketing metrics before they reach the CEO.
+
+Adapting to the CEO's style: some want data first, others the story; some want written updates, others conversations; some want to be involved in details, others only in decisions. Ask early how they like to work, and watch how they react.
+
+When the relationship strains: name it directly in a one-to-one ('I sense you're not confident in the direction — what's driving that?'), listen, and agree what would rebuild confidence. Avoiding the conversation is how engagements end quietly.
+
+Common mistakes: status updates instead of decisions; surprising the CEO in meetings; agreeing to everything; and becoming the CEO's marketing assistant instead of their peer.
+""".trim(),
         breaks = """
 Some CEOs don't want a weekly one-to-one; they want a two-line message and a monthly review. Adapt the format to their style; keep the substance (no surprises, recommendations, revenue language).
 
@@ -48,7 +67,7 @@ And a CEO who checks all your work may be signalling a trust gap — or just the
 """.trim(),
     ),
 
-    Lesson("del4", "Leading a team that isn't yours", 5, """
+    Lesson("del4", "Leading a team that isn't yours", 7, """
 You'll lead people who don't report to you full time, who were there before you, and who may feel threatened. Influence comes from clarity, respect and making their work matter.
 
 In the first weeks: meet everyone one-to-one, ask what's working, what's frustrating, and what they'd change. Take their answers seriously — they know things you don't.
@@ -85,6 +104,23 @@ Elsewhere — leading an agency-heavy team at Northline: no direct reports, just
             listOf("Empathetic and direct", "Clear ownership offered", "Builds their visibility", "Professional boundaries"),
         ),
         sources = listOf("Kim Scott — Radical Candor", "Andy Grove — High Output Management"),
+        deeper = """
+Leading a team you didn't hire.
+
+The first two weeks: one-to-ones with everyone (what's working, what's frustrating, what they'd change, what they want for their career). Look at their work and results. Avoid big judgments until you have evidence.
+
+Setting direction: share the diagnosis and strategy with the team early, explain why, and invite challenge. Give each person clear ownership of a number or a bet that fits their strengths. Let them help set targets.
+
+Removing obstacles: ask every week what's blocking them — approvals, tools, data, unclear priorities, other teams. Fixing these is often the fastest performance gain.
+
+Coaching as a part-time leader: regular one-to-ones (fortnightly is often enough), feedback on real work (specific and timely), and teaching your thinking ('here's how I'd decide this') so they can make decisions without you.
+
+Handling performance problems: be clear about expectations, give specific feedback with examples, agree a plan with support and a timeline, and document it. If it doesn't improve, discuss with the CEO and act fairly. Avoiding the issue hurts the person and the team.
+
+Developing the next leader: identify who could lead marketing after you; give them stretch responsibilities, visibility with the CEO, and coaching. Making yourself unnecessary is part of the job.
+
+Common mistakes: changing everything in the first month; managing through the CEO instead of directly; giving vague feedback; taking credit for the team's work; and leaving the team dependent on you.
+""".trim(),
         breaks = """
 Making people look good doesn't mean hiding poor performance. If someone isn't capable of the role after clear goals and support, tell the CEO honestly — protecting a weak performer hurts the team and your credibility.
 
@@ -94,7 +130,7 @@ And as a fractional, you may not have formal authority over anyone. If influence
 """.trim(),
     ),
 
-    Lesson("del2", "Proof and case studies", 5, """
+    Lesson("del2", "Proof and case studies", 7, """
 Proof is the currency of your practice. Without it, every sale starts from zero.
 
 Record the baseline on day one: the key numbers before you started. Without a baseline, you can't prove anything later.
@@ -133,6 +169,24 @@ Elsewhere — a PE case study, anonymised: "Field-service software, newly PE-acq
         ),
         template = "case",
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
+        deeper = """
+Turning results into case studies, step by step.
+
+1. Record the baseline at kickoff — the starting numbers you'll compare against.
+2. Track decisions and results during the engagement in your notes: what you decided, why, and what happened.
+3. At a milestone or the end, draft the case study: situation (company type, stage, problem in a sentence or two), key decisions (three, with your reasoning), results (numbers with time frame), and a quote.
+4. Ask for permission: named or anonymised, which numbers can be shared. Make it easy by sending the draft.
+5. Draft the client's quote for them to edit: specific to the change they saw, in their voice.
+6. Use it everywhere: proposals, your site, content, outreach, referral blurbs.
+
+Writing case studies that persuade: lead with the problem buyers recognise; show decisions, not just activities (buyers want to see your judgment); give results with context (from what to what, over how long); credit the team; keep it to one page.
+
+Testimonials: ask at moments of success, offer a draft, and ask for specifics ('What changed for you?'). LinkedIn recommendations, video clips and references by phone all help.
+
+When clients can't share: anonymise by industry and size, use ranges, or offer references by phone. Even an anonymised story with real numbers beats generic claims.
+
+Common mistakes: no baseline; waiting until the end and losing details; vague results; claiming all the credit; and case studies about activities rather than outcomes.
+""".trim(),
         breaks = """
 Clients in competitive or regulated industries often won't allow named case studies, and some won't allow numbers at all. Anonymised stories with ranges still persuade; so do references by phone.
 
@@ -142,7 +196,7 @@ And results can reverse after you leave. Date your case studies and don't overst
 """.trim(),
     ),
 
-    Lesson("del5", "When things go wrong", 5, """
+    Lesson("del5", "When things go wrong", 7, """
 Every engagement hits a bad month: a missed target, a failed launch, a channel collapsing, a key person leaving. How you handle it decides whether you're renewed.
 
 Tell first. The CEO should hear bad news from you, early, before they see it in a dashboard or hear it from sales.
@@ -178,6 +232,26 @@ Elsewhere — the PE version (see the Spar 'monthly review you missed' role-play
             listOf("Facts first", "Honest ownership", "Credible plan with dates", "Clear ask"),
         ),
         sources = listOf("Kim Scott — Radical Candor"),
+        deeper = """
+Delivering bad news, step by step.
+
+1. Act early: as soon as you see a target slipping, start preparing. The earlier the warning, the more options remain.
+2. Get the facts straight: what happened, the numbers, the trend.
+3. Diagnose honestly: why it happened — including your part — separating causes you control from those you don't.
+4. Build the plan: what you'll change, by when, what the revised forecast is, and how you'll know it's working.
+5. Know what you need: decisions, budget, help from sales or product.
+6. Deliver it in person or on a call, not first by email; follow up in writing.
+
+The structure in a few sentences: 'Pipeline is 25% behind target this quarter. The main cause is X; I underestimated Y. Here's what I'm changing and the revised forecast. I need Z from you.'
+
+Variance vs pattern: one bad month may be noise (seasonality, timing of big deals); look at the trend and leading indicators. Three months in a row is a pattern that requires a change of plan.
+
+Revising targets: when the original target was based on wrong assumptions, revise early with clear reasoning. Boards accept revised targets with good reasons; they don't accept silent misses.
+
+After the conversation: report progress against the recovery plan weekly until it's back on track.
+
+Common mistakes: hoping it will fix itself; blaming others; vague plans; burying bad news in long reports; and over-promising a recovery.
+""".trim(),
         breaks = """
 Owning your part shouldn't become taking the blame for everything. If a miss was caused by decisions outside your control, say so factually, without defensiveness — boards need an accurate diagnosis, not a sacrifice.
 
@@ -187,7 +261,7 @@ And some crises are bigger than marketing — a product failure, a security brea
 """.trim(),
     ),
 
-    Lesson("del3", "Renewal, expansion and a graceful exit", 5, """
+    Lesson("del3", "Renewal, expansion and a graceful exit", 7, """
 Retainers end for three reasons: the goals were reached and nothing new was set, the relationship weakened, or the value stopped being visible. You can prevent all three.
 
 Renew the plan every quarter with fresh goals. A retainer without new goals drifts toward cancellation.
@@ -221,6 +295,26 @@ Elsewhere — PE exit: at Crewline, the planned end of the engagement was the sa
             listOf("Fresh, ambitious goal", "Expansion tied to value", "Graceful exit plan", "Commercially sound"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
+        deeper = """
+Renewing, expanding and ending engagements well.
+
+Preventing the three reasons retainers end:
+- Goals reached with nothing new: agree the next goals before the current ones are met; the quarterly review is where this happens.
+- Weakened relationship: maintain regular, honest contact with the CEO; address tensions early.
+- Invisible value: report results in revenue terms monthly; remind the CEO of the baseline.
+
+The quarterly review: baseline vs now, what worked, what didn't, what you'd change, the next quarter's goals and bets, and the right engagement shape for the next phase. This is where renewals and expansions are decided.
+
+Expanding with integrity: propose more scope only where you see value the client wants (a launch, a new segment, a pricing project). Show the expected return. Don't push expansion when the core work isn't fully delivering.
+
+Planning the exit from the start: the best engagements end with a strong internal team or a full-time leader in place. Discuss with the CEO when the company will be ready for a full-time leader, and plan the hire.
+
+The handover: a document covering strategy, plans, numbers, decisions and reasoning, team and agency notes, and open risks; a final review against baseline; introductions to the new leader; and a period of overlap or advisory support.
+
+After you leave: ask for a case study and referrals; stay in touch (quarterly check-ins); many former clients return or refer when circumstances change.
+
+Common mistakes: avoiding the renewal conversation; expansion pitches without results; abrupt endings; poor handovers; and losing touch with former clients.
+""".trim(),
         breaks = """
 Some clients will leave regardless of results — budget cuts, an acquisition, a new CEO with their own people. Don't treat every departure as a retention failure; make sure the handover is excellent.
 
