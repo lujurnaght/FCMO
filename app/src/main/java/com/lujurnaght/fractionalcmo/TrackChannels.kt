@@ -25,6 +25,7 @@ Your job is often to stop the company doing too many things badly.
             QA("Balfour's four fits?", "Product–market, product–channel, channel–model, model–market."),
             QA("What decides viable channels most?", "Deal size and how the buyer buys."),
             QA("The Bullseye method?", "Brainstorm all channels, test the top three cheaply, focus on the winner."),
+            QA("A \$3,000-a-year product wants to add field sales and trade-show booths. Your view?", "Channel–model mismatch: the deal size can't pay for field sales. Look at self-serve, search, partners and marketplaces instead."),
         ),
         example = """
 ShiftWell ($7,560 ACV, clinics with an office manager):
@@ -32,12 +33,21 @@ Field sales — too expensive. Paid social — clinic managers aren't browsing f
 Search — yes, but only high-intent terms ("room scheduling for clinics").
 Partners — practice-management vendors already sell to the ICP and lack scheduling: strongest fit.
 Decision: partners as the core channel, high-intent search as support, everything else stopped.
+
+Elsewhere — Northline (DTC): channel fit tested by contribution margin, not ROAS. Paid social: fit for prospecting, but 70% dependence was a risk. Search: strong for branded and specific product terms. Retail partners: a two-store test with an outdoor retailer reached a new segment at a lower blended CAC. Decision: paid social as core, retail partnership as the second channel, affiliate coupon sites cut.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, evaluate five channels against deal size and buyer behaviour, pick the core channel and one support channel, and say what you'd stop.",
             listOf("Uses deal-size logic", "Grounded in buyer behaviour", "Clear focus", "Credible stop list"),
         ),
         sources = listOf("Brian Balfour — 'Four Fits' essays (Reforge)", "Gabriel Weinberg & Justin Mares — Traction"),
+        breaks = """
+The 'one or two core channels' rule is for companies finding traction. Larger companies with proven economics often run many channels well, because each segment buys differently. Concentration is a stage, not a permanent law.
+
+Bullseye testing assumes tests are cheap and fast. Some channels — SEO, community, partnerships — take months to show signal; a 'cheap test' will wrongly kill them. Match the test length to how the channel works.
+
+And channel–market fit can change suddenly: a platform algorithm, a privacy change, a competitor flooding the auction. Keep monitoring the economics of the core channel, not just its volume.
+""".trim(),
     ),
 
     Lesson("ch2", "Creating demand vs capturing it", 5, """
@@ -60,16 +70,26 @@ The common mistake is cutting creation because "it doesn't show in attribution" 
             QA("The 95:5 rule?", "Only ~5% of B2B buyers are in-market at a time; 95% are future buyers."),
             QA("How to measure demand creation?", "Self-reported attribution, branded search, direct traffic, share of voice, prospect mentions."),
             QA("Risk of only capturing?", "Growth flattens once available intent is harvested and capture costs rise."),
+            QA("The CFO wants to cut all spend that doesn't show in last-click attribution. What happens six months later?", "Capture costs rise and volume flattens as fewer future buyers know the brand — the demand creation that fed search is gone."),
         ),
         example = """
 A client's dashboard says LinkedIn content "generates 2% of leads". The demo form's "how did you hear about us?" field says 31% mention the founder's posts. Branded search is up 60% since the posts started.
 Decision: keep the content, add self-reported attribution to every form, and report both views to the board.
+
+Elsewhere — Northline (DTC): paid social prospecting was creation; branded search and retargeting were capture. When prospecting was cut for a quarter to 'improve ROAS', branded search volume fell 22% two months later and blended CAC rose. The split was restored, with a geo holdout to measure prospecting's real effect.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, propose a creation/capture split with reasons, and three ways you'd measure the creation side.",
             listOf("Split fits stage and runway", "Clear reasoning", "Good creation metrics", "Board-ready explanation"),
         ),
         sources = listOf("The B2B Institute (LinkedIn) — 95:5 rule research", "Les Binet & Peter Field — The Long and the Short of It"),
+        breaks = """
+For a company with less than a year of runway, demand creation that pays back in 12–18 months may be a luxury. Capture and direct outreach come first; creation can be a small, consistent presence until cash allows more.
+
+The 95:5 rule is a useful average for considered B2B purchases. In categories with frequent or urgent purchases, a much larger share of buyers can be in market at any time, and capture gets a larger role.
+
+And 'creation' isn't automatically valuable. Content nobody in the ICP reads, or brand campaigns to the wrong audience, don't create demand — they create invoices. Measure creation with the signals in this lesson and cut what doesn't move them.
+""".trim(),
     ),
 
     Lesson("ch4", "Paid acquisition without burning cash", 6, """
@@ -97,6 +117,7 @@ Scale gradually; most platforms punish sudden big jumps in budget. And keep paid
             QA("Why is creative 'the targeting' now?", "Algorithms find audiences; distinct creative angles tell them whom to find."),
             QA("Why can a ROAS of 3 lose money?", "Thin margins or mostly existing customers re-acquired."),
             QA("Max CAC is $6,000; 5% of demos become customers. An angle costs $350 per demo. Keep it?", "No: $350 ÷ 0.05 = $7,000 implied CAC, above the $6,000 limit. Max cost per demo is $6,000 × 0.05 = $300."),
+            QA("Platform-reported ROAS is 4.0; a geo holdout shows almost no drop in revenue when ads pause. What's going on?", "The platform is claiming sales that would have happened anyway — mostly existing customers or brand searchers. Incrementality, not attribution, is the truth."),
         ),
         example = """
 ShiftWell max CAC for 12-month payback: $504 × 12 = $6,048.
@@ -104,12 +125,21 @@ Carry it down the funnel: qualified demo → opportunity 30%, opportunity → wo
 Test: high-intent search, $4,000 budget, 3 angles (double bookings / room utilisation / insurance rejections).
 Kill criteria: cost per qualified demo > $400 after $3,000.
 Result: "double bookings" angle at $340 per qualified demo (implied CAC ≈ $5,150, inside the limit); the other two above $900 — killed. Scale the winner by ~20% a week, and re-check the implied CAC as volume grows, because the next demos usually cost more.
+
+Elsewhere — Northline (DTC): max CAC came from 12-month contribution, not one order. First order $55.70 plus a 31% chance of a second ($17.27) ≈ $73 of contribution before ad cost — the break-even ceiling. With a safety margin for returns and fees, the working max CAC was set at $60. Past buyers were excluded from prospecting audiences, and creative angles came straight from switch interviews (broken zips, wet trails, five-winter jackets).
 """.trim(),
         exercise = Exercise(
             "Design a paid test for a company in your niche: max CAC and the max cost per lead or demo it implies (show the math), hypothesis, three creative angles from customer pains, budget and kill criteria.",
             listOf("Correct economics", "Clear hypothesis", "Angles from real pains", "Firm kill criteria"),
         ),
         sources = listOf("Gabriel Weinberg & Justin Mares — Traction", "Common Thread Collective — paid social and contribution margin writing"),
+        breaks = """
+Kill criteria based on cost per lead or demo assume the funnel rates downstream stay constant. A new channel or audience can produce cheaper leads that convert worse. Check the implied CAC from real downstream conversions after a few weeks, not just the front-end cost.
+
+Scaling gradually is good practice on auction platforms, but in seasonal businesses (DTC before holidays, B2B before budget deadlines) waiting can miss the window. Plan scaling into the calendar.
+
+And paid acquisition can be the wrong tool entirely when the category isn't searched and buyers don't respond to ads — common in niche B2B. Then partners, outbound and community usually beat any amount of bid optimisation.
+""".trim(),
     ),
 
     Lesson("ch5", "Content and SEO that compounds", 6, """
@@ -140,17 +170,27 @@ Measure what matters: conversions and pipeline from organic, rankings for high-i
             QA("Content priority order?", "Comparison/alternatives → use-case/problem → pricing/integration → broad education."),
             QA("Why bottom-funnel first?", "Small volumes, high conversion, fastest payback."),
             QA("Right content metrics?", "Organic pipeline, rankings on high-intent terms, AI citations."),
+            QA("Organic traffic is down 25% year on year, but demos from organic are up. Problem?", "Probably not: AI answers and summaries absorb low-intent clicks while high-intent pages still convert. Report pipeline from organic, not traffic."),
         ),
         example = """
 ShiftWell content plan, first 90 days:
 "ShiftWell vs BigScheduler", "BigScheduler alternatives for multi-practitioner clinics", "How to stop double-booking treatment rooms", "Scheduling with insurance-aware booking", a pricing explainer.
 Each page ends with a demo CTA and is linked in sales follow-up emails. Result tracked as demos and pipeline from organic.
+
+Elsewhere — Crewline: the comparison page "Crewline vs [big platform] for commercial HVAC" became the single highest-converting page on the site. It admitted where the platform was stronger (residential jobs), which buyers said made the rest believable. Self-reported source showed 18% of deals mentioned it.
 """.trim(),
         exercise = Exercise(
             "Write a first-90-days content plan for a company in your niche: five pages by intent, the job each does in sales, and how you'll measure them.",
             listOf("Prioritised by intent", "Clear sales job per piece", "Specific to niche", "Right metrics"),
         ),
         sources = listOf("Ross Simmonds — Create Once, Distribute Forever"),
+        breaks = """
+Bottom-funnel first works when buyers already search for the category and alternatives. In a new category or an unaware market, there may be almost no bottom-funnel searches; education content and distribution come first.
+
+Comparison pages can attract legal threats or misrepresent competitors. Keep claims factual, dated and fair, and update them when the competitor changes.
+
+And SEO is changing fast as AI assistants answer more questions directly. Treat this lesson's priority order as durable logic (intent first, usefulness, sales jobs) and the tactics as hypotheses to re-test each year.
+""".trim(),
     ),
 
     Lesson("ch6", "Outbound and account-based for clients", 6, """
@@ -178,18 +218,28 @@ Protect deliverability and reputation: authenticated domains, sensible daily vol
             QA("Three ABM tiers?", "One-to-one, one-to-few, one-to-many."),
             QA("What AI changes in outbound?", "Personalisation is cheap, so relevance is the only edge."),
             QA("How to measure ABM?", "Account coverage, engagement, meetings, pipeline and win rate on target accounts."),
+            QA("An SDR team sends 2,000 AI-personalised emails a week with a 0.3% reply rate. Fix?", "Shrink the list to the ICP with real triggers, raise relevance (a true observation and hypothesis), and protect deliverability — volume without relevance is now worthless."),
         ),
         example = """
 One-to-few cluster: 40 physiotherapy groups with 3+ locations.
 Marketing: a benchmark report on room utilisation across multi-site physio groups, LinkedIn ads to their operations leads.
 Sales: personalised outreach referencing the report and each group's growth (new locations).
 Target: meetings with 12 of 40 accounts this quarter.
+
+Elsewhere — Crewline (PE): one-to-few ABM for 120 commercial contractors with 50+ technicians. Asset: an annual benchmark of missed maintenance visits by trade. Plays: LinkedIn to operations directors, a roundtable for 12 operations leaders at an industry event, and SDR outreach referencing each contractor's recent contract wins. Pipeline from the cluster: $1.4M in two quarters.
 """.trim(),
         exercise = Exercise(
             "Design a one-to-few ABM play for a company in your niche: the account cluster, the marketing asset, the outreach angle, and the targets.",
             listOf("Tight, sensible cluster", "Valuable asset", "Relevant outreach angle", "Measurable targets"),
         ),
         sources = listOf("Aaron Ross — Predictable Revenue", "Sangram Vajre — Account-Based Marketing for Dummies"),
+        breaks = """
+ABM needs a defined list of accounts worth the effort. For low-ACV products with thousands of possible buyers, ABM economics rarely work; programmatic demand generation does better.
+
+Outbound regulation varies: in parts of Europe, cold email to individuals needs care with consent and legitimate interest; some countries restrict cold calling. Check the rules for each market before scaling sequences.
+
+And outbound can damage the brand. Aggressive multi-channel sequences to the same few hundred accounts burn the market you'll need for years. Measure unsubscribe and complaint rates, not just meetings.
+""".trim(),
     ),
 
     Lesson("ch7", "Partners, communities and events", 5, """
@@ -212,15 +262,25 @@ All three create relationships that attribution struggles to see. Track sourced 
             QA("Three partner types?", "Referral, integration, reseller."),
             QA("What makes a partnership work?", "Clear value for the partner, simple enablement, one owner on each side."),
             QA("Better than a trade-show booth for high-value deals?", "Small curated dinners or roundtables for target buyers."),
+            QA("A partnership was signed six months ago and has produced nothing. What's usually missing?", "Clear value for the partner, simple enablement, and one owner on each side with targets — signatures without operating cadence produce nothing."),
         ),
         example = """
 ShiftWell partner deal with a practice-management software vendor: an integration (appointments sync), a 20% referral fee on first-year revenue, co-written guide for multi-practitioner clinics, and joint webinar for the vendor's customers. One partner manager owns it on each side. Target: 25% of new pipeline from the partner within two quarters.
+
+Elsewhere — Northline (DTC): the partner channel was a retailer and a trail-running community. The community partnership worked because Northline gave first: gear for volunteer trail crews and a repair clinic at races. Members became the most loyal customer segment, with a 52% repeat rate.
 """.trim(),
         exercise = Exercise(
             "Name the best partner type for a company in your niche, design the deal (value for them, enablement, owners), and set a target.",
             listOf("Right partner choice", "Real value for partner", "Practical enablement", "Measurable target"),
         ),
         sources = listOf("Jay McBain — partnership ecosystem research", "Gabriel Weinberg & Justin Mares — Traction"),
+        breaks = """
+Partner channels give you less control: the partner decides how hard to push, and your pipeline depends on their priorities. Don't let a partner become more than a third of pipeline without a contingency.
+
+Communities are slow and fragile. Building your own only works with a strong reason to gather and long-term ownership; for most companies, contributing to existing communities is the better bet.
+
+And events vary hugely by industry. In some trades and regulated professions, one annual conference is where most relationships and deals start; there, a strong booth presence can be right. Decide from where your buyers actually gather.
+""".trim(),
     ),
 
     Lesson("ch3", "Search after AI", 6, """
@@ -247,16 +307,26 @@ This changes fast. Treat specifics as hypotheses to test, not rules — and keep
             QA("What drives visibility in AI answers?", "Answer-shaped pages, third-party mentions, consistent facts, citable original data."),
             QA("How to measure AI-search visibility?", "Track mentions in AI answers to category questions, plus self-reported attribution."),
             QA("What happens to traffic?", "Some falls, but visitors who arrive are better informed — report pipeline, not traffic."),
+            QA("Three AI assistants describe your client as 'a general scheduling tool'. What's the fix?", "Consistent descriptions of category, audience and differentiators across your site, partners, reviews and profiles; answer-shaped pages; and citable original data — then re-check monthly."),
         ),
         example = """
 Week-one check for ShiftWell: three assistants asked "best scheduling software for physiotherapy clinics with shared rooms". Mentioned by one of three, described as "general scheduling tool".
 Actions: comparison and use-case pages; push for reviews on two software review sites; consistent "scheduling for multi-practitioner clinics" description on partner pages and profiles; publish a room-utilisation benchmark others can cite.
+
+Elsewhere — Northline (DTC): asked "most durable rain jacket for long hikes", assistants mentioned two big brands and not Northline. Fixes: independent reviews on outdoor review sites, a published zip-durability test others could cite, and consistent product descriptions across retailers. Four months later, Northline appeared in two of three assistants' answers for that question.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, write the five questions buyers would ask an AI assistant, and a 30-day plan to be recommended in the answers.",
             listOf("Realistic buyer questions", "Covers pages, mentions and consistency", "Measurable", "Practical in 30 days"),
         ),
         sources = listOf("Princeton/Georgia Tech et al. — 'GEO: Generative Engine Optimization' paper (2023)"),
+        breaks = """
+This field changes month to month — how assistants choose sources, how they cite, how much traffic they send. Treat every tactic here as a hypothesis, keep testing, and don't sell clients certainty.
+
+Some categories barely appear in AI answers because buyers don't ask assistants about them (heavily relationship-driven or regulated purchases). Check how your buyers actually research before investing.
+
+And chasing AI visibility can pull effort from fundamentals. Assistants mostly reflect what the rest of the web says about a company; strong positioning, reviews, partners and genuinely useful content remain the base.
+""".trim(),
     ),
 
     Lesson("ch8", "Experiments that teach", 5, """
@@ -286,15 +356,25 @@ Beware vanity wins: a higher click-through rate that brings worse leads is a los
             QA("Hypothesis format?", "If we [change], then [metric] will [move], because [reason]."),
             QA("What's ICE?", "Impact, confidence, ease — a prioritisation score."),
             QA("Low B2B volume means?", "Test bigger changes, and fewer at once."),
+            QA("A landing-page test shows +40% conversion after three days and 60 conversions. Ship it?", "Not yet: the sample is too small and the window too short — novelty and noise. Run to the pre-set size or duration, and check lead quality downstream."),
         ),
         example = """
 Hypothesis: if the demo form asks for number of practitioners and routes 5+ to sales within 10 minutes, qualified demo-to-opportunity rate will rise from 30% to 40%, because interviews show speed matters to office managers.
 Metric: demo → opportunity rate. Duration: 6 weeks (~300 demos). Kill: below 33% at week 6. Owner: Sara. Review: 15 March.
+
+Elsewhere — Northline (DTC): high volume allowed proper A/B tests on product pages — the 5-year zip guarantee badge lifted add-to-cart 7% across 40,000 sessions. But the most valuable experiment was a geo holdout on paid social prospecting, which showed only about half of platform-reported conversions were incremental.
 """.trim(),
         exercise = Exercise(
             "Write a complete experiment for a company in your niche: hypothesis, metric, size/duration, kill and scale criteria, owner, review date.",
             listOf("Hypothesis grounded in research", "Metric near revenue", "Realistic size", "Clear decision rules"),
         ),
         sources = listOf("Sean Ellis & Morgan Brown — Hacking Growth", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments"),
+        breaks = """
+Many B2B companies don't have the volume for statistically clean A/B tests. Run bigger, bolder changes; use before/after comparisons with care; and accept decisions on directional evidence when waiting for significance would take a year.
+
+Testing can become a way to avoid decisions. Some choices — positioning, pricing for enterprise, which segment to serve — can't be A/B tested well and need judgment informed by research.
+
+And a testing culture needs psychological safety. If failed tests get people blamed, teams test only safe things. Celebrate well-designed failures in the log.
+""".trim(),
     ),
 ))
