@@ -432,7 +432,7 @@ Fix it with agreements, not speeches:
 
 Speed to lead is often the cheapest win in a company. Prospects who request a demo cool quickly; a reply within minutes rather than days changes conversion dramatically.
 
-Sit in on sales calls regularly. It's the fastest way to learn what customers actually say, and it builds trust with the sales team.
+Sit in on sales calls regularly — live on video or through the recordings, which works just as well remotely. It's the fastest way to learn what customers actually say, and it builds trust with the sales team.
 """.trim(),
         listOf(
             "Write shared stage definitions and an SLA with sales.",

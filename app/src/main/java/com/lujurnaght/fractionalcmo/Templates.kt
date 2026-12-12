@@ -194,6 +194,15 @@ object Toolkit {
             Slot("Systems and agents", "Accounts and ownership, agent workflows with their specs and owners.", 3),
             Slot("Risks and next steps", "What to watch, and the first three things for your successor.", 3),
         )),
+        Template("remote", "Remote working agreement", "Agree it at kickoff with every client when you work remotely.", listOf(
+            Slot("Time zones and overlap", "Your time zone, theirs, and the hours you'll both be live.", 2),
+            Slot("Channels and response times", "Where each kind of request goes, how fast you reply, and what counts as urgent.", 3),
+            Slot("Rhythm", "CEO one-to-one, written weekly update, team meeting, one-to-ones — days and times.", 3),
+            Slot("Signals", "How you'll hear what you can't overhear: skip-level chats, call recordings, channels.", 3),
+            Slot("In-person moments", "Which meetings justify travel, how often, and who pays.", 2),
+            Slot("Access and security", "Accounts, sign-in, recording and transcription consent, AI tools allowed.", 3),
+            Slot("Cross-border", "Contract law and currency, tax handling, data transfer safeguards.", 2),
+        )),
         Template("case", "Case study", "Proof that sells the next client. Under 200 words.", listOf(
             Slot("Situation", "The company (anonymised if needed) and the problem, in numbers.", 3),
             Slot("Diagnosis", "What was really going on.", 3),

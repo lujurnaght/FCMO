@@ -523,4 +523,74 @@ Change in a PE context: changes often come fast after an acquisition, and people
 Common mistakes: announcing instead of leading; ignoring the people who lose something; vague direction; no early wins; and assuming the change has stuck because the first month went well.
 """.trim(),
     ),
+
+    Lesson("del8", "The fully remote fractional CMO", 9, """
+Most of this course works the same over video, but being fully remote changes how you win trust, read a company and lead people. Done well, remote is an advantage: you can serve the best clients for your niche wherever they are, protect deep-work time, and run a leaner practice. Done badly, you become the consultant who sends documents nobody acts on.
+
+What you lose, and how to replace it:
+- Hallway signals. You won't overhear the sales team's frustration or notice who the CEO really listens to. Replace them deliberately: one-to-ones with people two levels down, listening to recorded sales calls every week, reading the team's public channels, and asking every new contact "who else should I talk to?"
+- Ambient trust. In an office, trust builds from being seen. Remotely, it builds from reliability you can see: a written update every Friday, answers within the response time you promised, being first with bad news, and doing what you said by when you said.
+- Presence in the moments that matter. Kickoff, the strategy session, a board meeting, a tense quarter. Decide which of these warrant travel (billed to the client, agreed in the contract) and be excellent on video for the rest.
+
+Winning clients remotely. Buyers who'll never meet you lean harder on proof: case studies with numbers, references they can call, and how clearly you think on a video call. Run discovery like a working session — camera on, their funnel or dashboard shared on screen, notes in a shared document — so they experience your thinking, not just your talk.
+
+Managing the CEO remotely: shorter, more frequent contact beats a long monthly meeting. A weekly 30-minute one-to-one on video, the Friday written update (progress, risks, decisions needed), and a rule that nothing important reaches them first through a dashboard or a third party.
+
+Leading a team you rarely meet:
+- Work in public: decisions, briefs and feedback in shared channels and documents, not private messages.
+- A shared rhythm: a Monday plan and a Friday wins-and-blockers post; one live team meeting a week inside everyone's working hours.
+- Brief richly: a short recorded video walking through a brief carries tone and reasoning that text loses.
+- Fortnightly one-to-ones on camera with each person you lead, and praise in public channels.
+
+Time zones. Agree an overlap window of at least two or three hours with each client and put it, with your response times, in the agreement. Use the rest of your day for deep work — the remote fractional's biggest advantage.
+
+Working across borders. Many remote fractionals serve clients in other countries. Check, with an accountant and once with a lawyer:
+- Tax on your services: for business clients, VAT or GST on cross-border services is often handled by the client under a reverse charge (in the EU and UK, for example), but rules differ by country; some countries withhold tax on payments to foreign providers.
+- Contracts: governing law, the currency you invoice in and who bears exchange-rate risk, and payment terms.
+- Contractor status under the client's local rules, not just yours.
+- Data: if you access personal data from a client in the EU or UK while based elsewhere, that's an international data transfer, which needs proper safeguards (often standard contractual clauses).
+
+Security: use client-provided accounts with multi-factor sign-in where possible, keep each client in a separate browser profile or workspace, and never move client data into personal tools.
+""".trim(),
+        listOf(
+            "Replace hallway signals deliberately: skip-level one-to-ones, recorded calls, public channels.",
+            "Build trust through visible reliability: Friday written update, response times kept, bad news first.",
+            "Agree overlap hours, travel and cross-border terms in the contract.",
+        ),
+        listOf(
+            QA("Three months into a remote engagement, the CEO says the sales team 'doesn't trust marketing' — news to you. What did you miss, and what do you change?", "You lost the hallway: nobody told you because you weren't there to overhear. Start fortnightly one-to-ones with two sales reps, listen to recorded sales calls weekly, join the sales channel, and ask the sales leader directly what would make marketing's leads worth trusting."),
+            QA("A PE-backed prospect asks if you'll be on site for the first 100 days. You're fully remote. What do you offer?", "Be specific about presence instead of apologising for distance: an in-person kickoff and strategy session (travel billed), in-person or video attendance at board meetings, a weekly video one-to-one with the CEO, and the written cadence. Show a reference from a remote engagement with a PE-backed company."),
+            QA("Your client is eight hours behind you. Urgent questions arrive in your evening and wait until your morning. What do you set up?", "An agreed overlap window (two or three hours) for live work, a clear rule for what counts as urgent and how to reach you, and a named internal owner with authority to decide routine questions — all written into the working agreement. The rest of your day is protected deep work."),
+            QA("You lead a marketer and an agency you've never met. Briefs keep coming back wrong. What do you change?", "Brief richer and earlier: a short recorded walkthrough of each brief with the reasoning and an example of good, a written version in the shared channel, and a quick check-in after day one of the work. Most remote misfires are briefs that lost their context in text."),
+            QA("A German client offers you work through your company in another country. What do you check before invoicing?", "Who accounts for VAT (usually the client, under the EU reverse charge for business services — check with an accountant), the governing law and currency of the contract, contractor status under the client's rules, and how you'll access their customer data lawfully from outside the EU (an international transfer needing safeguards)."),
+        ),
+        example = """
+Sam, a fully remote fractional CMO, serves two US clients (Eastern time) and one UK client from a time zone that overlaps with both by a few hours.
+
+Working agreement in every contract: overlap window 14:00–17:00 Sam's time for live work; replies within the same business day; urgent issues by phone only for named situations; two in-person visits a year per client (kickoff and annual planning), travel billed at cost.
+
+Rhythm per client: weekly 30-minute CEO one-to-one on video; Friday written update (progress, risks, decisions needed, three lines each); a 45-minute team meeting inside everyone's hours; fortnightly one-to-ones with each person she leads; recorded walkthroughs for every brief; all decisions in a public channel and the decision log.
+
+Signals she builds on purpose: two sales calls listened to each week per client, a monthly 20-minute chat with a sales rep and a customer success lead, and an anonymous two-question pulse to the marketing team each quarter.
+
+Result: renewals on all three retainers; the UK client's CEO said the Friday update was "the most reliable thing in my week". The one miss: she found out about a reorganisation in the US client's sales team from LinkedIn. She now asks the CEO at every one-to-one, "What's changing in the company that I wouldn't see from here?"
+""".trim(),
+        exercise = Exercise(
+            "Write your remote working agreement for a new client: overlap hours and response times, the meeting and written rhythm with the CEO and team, how you'll replace hallway signals, which moments justify travel, and the cross-border points you'll check (tax, contract, data, status).",
+            listOf("Clear hours and response times", "Trust-building rhythm with the CEO", "Deliberate replacement for hallway signals", "Cross-border risks covered"),
+        ),
+        template = "remote",
+        sources = listOf("Matt Mullenweg & Automattic — writing on distributed work", "GitLab — The Remote Playbook (handbook-first, asynchronous work)", "European Commission — VAT rules for business-to-business services (reverse charge)", "European Data Protection Board — guidance on international data transfers"),
+        withAi = """
+Remote work produces a written record of almost everything — meetings, channels, documents — which makes it ideal for agents. Have one summarise each client's week from meeting transcripts and channels, flag decisions that weren't logged, and list questions waiting on you, so you start each client day fully briefed. Get each client's consent for recording and transcription, and keep every client's agent workspace separate.
+""".trim(),
+        checked = "2026-12-12",
+        breaks = """
+Some engagements genuinely need presence: a turnaround where the team is demoralised, a founder who decides only in person, a culture that distrusts outsiders on video. Spot them in qualification and either agree regular travel or pass.
+
+Over-documenting is the remote failure mode. If your updates are long, nobody reads them; three lines per heading is enough. Writing should replace meetings, not add to them.
+
+And cross-border rules change and vary widely. Treat the tax, data and contract points here as a checklist for advice, not the advice itself.
+""".trim(),
+    ),
 ))

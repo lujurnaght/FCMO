@@ -193,6 +193,7 @@ Criteria, in this order: Diagnosis; Prioritisation; Use of the numbers; Actionab
             append("The learner is training to become a top-1% fractional CMO.")
             if (st.niche.isNotBlank()) append(" Their niche: ${st.niche}.")
             if (st.offer.isNotBlank()) append(" Their offer: ${st.offer}.")
+            append(" They work fully remote: clients are served over video and written, asynchronous updates, often across time zones and borders, with travel only for key moments. Judge their answers and play your roles with that in mind.")
         }
     }
 

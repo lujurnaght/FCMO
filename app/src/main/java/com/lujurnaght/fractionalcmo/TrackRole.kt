@@ -203,7 +203,7 @@ You're running a small business, not just doing marketing. The best fractionals 
 
 Capacity: most fractional CMOs can serve three or four retainer clients well at once, at roughly one day a week each (four or five days a month) plus meetings. More than that and quality drops — and quality is your only marketing. Price so that three clients reach your income target.
 
-Calendar: give each client fixed days or half-days. Protect one block a week for your own pipeline and one for thinking. Batch meetings so you have deep-work time.
+Calendar: give each client fixed days or half-days. If you work remotely, these are focus days rather than on-site days — and agree an overlap window with each client's time zone (see the remote lesson in the Delivery track). Protect one block a week for your own pipeline and one for thinking. Batch meetings so you have deep-work time.
 
 Boundaries: agree response times ("same business day"), channels (Slack, not WhatsApp at midnight), and what counts as urgent. Clients respect clear boundaries; they resent inconsistency.
 
