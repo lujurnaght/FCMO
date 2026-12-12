@@ -26,16 +26,26 @@ Audit your own offer: list everything you do, mark what AI could do well tomorro
         listOf(
             QA("Six things AI doesn't own in a CMO's job?", "Accountability, judgment under ambiguity, taste, trust, organisational influence, access."),
             QA("Where does a CMO's value move?", "From producing to deciding, directing and being accountable."),
+            QA("A prospect says, 'Why pay a fractional CMO when AI can write our plan?' Your answer?", "AI can draft a plan; it can't own the number, make trade-offs with real stakes, earn the CEO's trust, or get the team to change how they work. You deliver a team's output with accountable judgment."),
         ),
         example = """
 Your old offer line: "Strategy, content, campaigns and reporting."
 New line: "I own your pipeline number. I make the calls on positioning, channels and budget, lead your team and agents to execute, and answer for the results to you and your board."
+
+Elsewhere — Northline (DTC): AI took over creative variant production (dozens of ad variations a week from customer quotes), product description drafts, and review mining. What stayed human: deciding which customer segment to build for, which creative was on-brand, and telling the founder that doubling spend would lose money.
 """.trim(),
         exercise = Exercise(
             "List everything in your offer. Mark what AI could do well within a year, and rewrite your offer line around what it can't.",
             listOf("Honest audit", "Clear AI-proof elements", "Sharper offer line", "Still sellable"),
         ),
         sources = listOf("Ajay Agrawal, Joshua Gans & Avi Goldfarb — Prediction Machines"),
+        breaks = """
+The line between what AI can and can't do moves fast. Parts of 'judgment under ambiguity' — synthesising research, generating options, stress-testing plans — are increasingly AI-assisted. Re-audit your offer every six months, not once.
+
+Positioning yourself as 'AI-proof' can sound defensive. Clients care about outcomes; show how you use AI to deliver more, faster, rather than arguing about what it can't do.
+
+And some clients will reasonably choose cheaper AI-heavy options for execution-heavy needs. That's not a threat to a CMO who sells decisions — but it is to one who sells production.
+""".trim(),
     ),
 
     Lesson("ai2", "Run an agent stack", 6, """
@@ -66,15 +76,25 @@ Measure the gain: hours saved and quality maintained. That's what lets you serve
             QA("Your role in an agent stack?", "Own the inputs (strategy, voice, data, brief) and review the outputs."),
             QA("Why document workflows?", "Repeatable, teachable to the client, and part of your moat."),
             QA("Confidentiality rule?", "Agree with each client what data can go into which tools."),
+            QA("An agent drafts a competitor brief with a confident claim about the competitor's pricing. What do you do before using it?", "Verify against a primary source. Agents invent plausible facts; one wrong claim in front of a CEO costs more credibility than the time saved."),
         ),
         example = """
 Workflow: "Call → insights". Input: sales call transcript + the messaging hierarchy. Output: pains (with exact quotes), objections, competitors mentioned, messaging gaps. Review checklist: quotes verbatim? anything misattributed? Weekly: 15 calls processed in 20 minutes instead of 5 hours — and the quotes feed the homepage and ads.
+
+Elsewhere — a PE workflow: "channel P&L builder". Inputs: 24 months of spend exports, CRM opportunities with source, finance revenue. Steps: clean, map spend to channels, join pipeline and won revenue, compute payback. Output: a first-draft channel P&L in a day instead of a week. Review: reconcile won revenue with finance to within 2% before anyone sees it.
 """.trim(),
         exercise = Exercise(
             "Design one agent workflow you'd use with clients in your niche: inputs, steps, output, review checklist, and the time it saves.",
             listOf("Valuable use case", "Clear inputs and outputs", "Real review step", "Realistic time saving"),
         ),
         sources = listOf("Ethan Mollick — Co-Intelligence"),
+        breaks = """
+Client data rules can be strict: some contracts forbid any client data in third-party AI tools; regulated industries (health, finance) have specific requirements. Agree in writing what's allowed before building workflows on client data.
+
+Agent stacks need maintenance: models change, tools change, prompts drift. Budget time to re-test workflows, or they'll quietly degrade.
+
+And automation can remove the learning. If you never read the call transcripts yourself, you lose the feel for the customer that makes your judgment valuable. Keep some raw exposure.
+""".trim(),
     ),
 
     Lesson("ai4", "AI in the client's marketing", 5, """
@@ -103,15 +123,25 @@ Your approach: pick two or three use cases tied to the plan's bets, set quality 
         listOf(
             QA("Where AI creates marketing value now?", "Research, content ops, personalisation, analysis, controlled assistants."),
             QA("Four AI risks in marketing?", "Generic content, published errors, data/privacy issues, over-automation."),
+            QA("A client wants to publish 200 AI-written blog posts next month. Your advice?", "Don't: generic, unedited content erodes the brand and rarely ranks or gets cited. Pick a few high-intent topics, add original data and expertise, and set review rules."),
         ),
         example = """
 ShiftWell AI plan: (1) call-transcript insights feeding messaging; (2) comparison and use-case page drafts, edited by Sara and checked against facts; (3) personalised first lines for partner-sourced accounts. Rules: no customer data in public tools; every published fact verified; the brand voice guide attached to every prompt.
+
+Elsewhere — Crewline: the AI plan included a customer-facing assistant for support questions about scheduling and compliance certificates, limited to answers from the help centre with a human handoff. Deflection rose to 31% of tickets; the rule that made it safe was 'no answer without a cited help article'.
 """.trim(),
         exercise = Exercise(
             "Write a one-page AI plan for a client in your niche: three use cases tied to their goals, the rules, and how you'll measure value.",
             listOf("Use cases tied to goals", "Real governance rules", "Measurable", "Balanced, not hype"),
         ),
         sources = listOf("Ethan Mollick — Co-Intelligence", "Ajay Agrawal, Joshua Gans & Avi Goldfarb — Power and Prediction"),
+        breaks = """
+Some clients are behind and some are ahead. A company with no data, no documented brand voice and no processes will get little from AI until those foundations exist; a technically sophisticated client may already be ahead of your advice. Calibrate to where they are.
+
+Regulation of AI use (disclosure, data protection, sector rules) varies and is changing. Flag legal review for customer-facing uses.
+
+And don't let AI become the strategy. 'Use AI' is a capability, not a plan; it should serve the bets, not replace them.
+""".trim(),
     ),
 
     Lesson("ai5", "Building your moat", 5, """
@@ -136,17 +166,27 @@ Review your moat every quarter: what did each client add? If the answer is "only
         listOf(
             QA("Five sources of a fractional's moat?", "Named method, proprietary data, proof, relationships, reputation."),
             QA("Why benchmarks matter?", "After many clients you know what 'normal' looks like better than anyone."),
+            QA("After a year, every client has added revenue but nothing else to your practice. What's the risk?", "You're renting time, not building a moat: no refined method, benchmarks, case studies, relationships or reputation compounding. Make each engagement add at least two."),
         ),
         example = """
 Method: "The Pipeline Reset — Diagnose (3 weeks) · Focus (30 days) · Install (60 days)".
 Benchmarks after 8 SaaS clients: median demo → opportunity 31%; partner-sourced deals close 1.7× faster; speed-to-lead under 1 hour lifts demo → opp by a median 9 points.
 That benchmark sheet becomes posts, a talk, and a slide in every proposal.
+
+Elsewhere — a PE-focused moat: a named method ("Commercial 100"), benchmarks from 14 PE-backed companies (median price realisation 74% of list; median share of marketing spend with no measurable pipeline 19%), and relationships with five operating partners who refer portfolio companies.
 """.trim(),
         exercise = Exercise(
             "Name your method with its phases, list five benchmarks you'll collect from every client, and describe how each engagement will add to your moat.",
             listOf("Memorable, coherent method", "Useful benchmarks", "Compounding plan", "Niche-specific"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "Blair Enns — The Win Without Pitching Manifesto"),
+        breaks = """
+Benchmarks from a handful of clients can mislead — small samples, different definitions. Publish them only when you have enough companies and state the sample size and definitions.
+
+A named method can become rigid branding that clients see through. The name helps memory; the substance must keep improving.
+
+And moats protect a business, but they aren't the goal for everyone. A fractional who wants a calm three-client practice may need relationships and proof more than proprietary data — build the parts of the moat that serve the business you want.
+""".trim(),
     ),
 
     Lesson("ai3", "Taste and judgment as practice", 5, """
@@ -169,15 +209,25 @@ Keep a judgment journal: the decision, your reasoning, your prediction and confi
             QA("How is taste trained?", "Exposure and critique: teardowns and a swipe file."),
             QA("How is judgment trained?", "Predictions with confidence, scored later (decisions as bets)."),
             QA("What separates decision quality from outcome?", "Luck — judge the decision by the information and reasoning at the time."),
+            QA("You were 80% confident in a prediction that turned out wrong. Was it a bad decision?", "Not necessarily — judge the decision by the information and reasoning at the time. Check whether 80% calibrated well across many predictions, and what you'd change in the reasoning."),
         ),
         example = """
 Journal entry: "12 Feb — Predict: moving 40% of search budget to partners raises pipeline within 60 days. Confidence 70%. Reasoning: partner-sourced deals close 1.7× faster in my benchmarks."
 Review 12 April: pipeline +14%, partner share 33%. Correct direction, slower than expected — partner onboarding took longer. Lesson: add 3–4 weeks for partner ramp in future forecasts.
+
+Elsewhere — a judgment journal entry from Northline: "Predict: excluding past buyers from prospecting will cut platform-reported ROAS by about 20% but raise new-customer count at similar spend. Confidence 75%." Review at 60 days: platform ROAS −24%; new customers +18%; blended contribution up. Lesson: platform ROAS is the wrong scoreboard for prospecting.
 """.trim(),
         exercise = Exercise(
             "Write a teardown of one company's homepage in your niche (what works, what doesn't, what you'd change) and one judgment-journal prediction about it.",
             listOf("Sharp observations", "Actionable changes", "Clear prediction with confidence", "Taste evident"),
         ),
         sources = listOf("Annie Duke — Thinking in Bets", "Anders Ericsson & Robert Pool — Peak"),
+        breaks = """
+Prediction journals work only with honest recording before outcomes are known. Writing predictions after the fact, or vaguely ('this might help'), teaches nothing. Be specific and dated.
+
+Taste trained on award-winning work can drift away from what your buyers respond to. Balance the swipe file with evidence of what actually worked in your niche.
+
+And deliberate practice in an app is a simulation. The AI panel's 'elite answer' is a good model, not the truth; compare it with real outcomes and real mentors' feedback when you can.
+""".trim(),
     ),
 ))

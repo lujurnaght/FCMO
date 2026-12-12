@@ -27,15 +27,25 @@ A CEO who trusts your judgment renews and refers. One who has to check your work
         listOf(
             QA("The core rules for the CEO relationship?", "Weekly 1:1, no surprises, disagree privately/commit publicly, options with a recommendation, revenue language."),
             QA("How to change a founder's past decision?", "With evidence and respect for why it worked before."),
+            QA("The CEO publicly overrules your recommendation in front of the team. What do you do?", "Commit in public, disagree in private: support the decision in the room, then raise your concerns one-to-one with evidence and a checkpoint to revisit."),
         ),
         example = """
 Weekly 1:1 agenda (sent the day before): (1) Pipeline vs plan: +9%. (2) Decision needed: partner revenue share 15% or 20%? I recommend 20% — reasons attached. (3) Risk: homepage launch slips a week (designer ill); no effect on Q3 target.
+
+Elsewhere — managing up in a PE-backed company means two principals: the CEO and the operating partner. Rule that kept trust: never tell the operating partner anything the CEO hasn't heard first, and never let the CEO be surprised by what the fund asks you.
 """.trim(),
         exercise = Exercise(
             "Write next week's one-to-one agenda for a CEO client in your niche, including one decision with your recommendation and one risk.",
             listOf("Concise and prioritised", "Clear recommendation", "Risk with mitigation", "Revenue language"),
         ),
         sources = listOf("Michael Watkins — The First 90 Days (managing up)"),
+        breaks = """
+Some CEOs don't want a weekly one-to-one; they want a two-line message and a monthly review. Adapt the format to their style; keep the substance (no surprises, recommendations, revenue language).
+
+'Disagree in private, commit in public' has limits. If a decision is unethical, illegal, or will clearly harm customers, committing publicly isn't loyalty — escalate or step away.
+
+And a CEO who checks all your work may be signalling a trust gap — or just their personality. Ask directly what would make them comfortable delegating more.
+""".trim(),
     ),
 
     Lesson("del4", "Leading a team that isn't yours", 5, """
@@ -62,16 +72,26 @@ Handle resistance directly and kindly: ask what's behind it. Usually it's fear o
             QA("First move with an inherited team?", "One-to-ones: what's working, what's frustrating, what they'd change."),
             QA("Why let people help set targets?", "People commit to goals they shaped."),
             QA("Fastest performance gain often?", "Removing obstacles."),
+            QA("A team member quietly ignores the plan and runs their own projects. First move?", "A direct, private conversation: ask what's behind it (disagreement, fear, overload), listen, then agree ownership and a target they help set."),
         ),
         example = """
 Sara, the marketer, is guarded — she'd hoped to become Head of Marketing.
 You: "My job is partly to make the case for exactly that. Let's make the demand-gen bet yours, with a target you set with me, and you present the results to the CEO each month." Three months later she's presenting to the board.
+
+Elsewhere — leading an agency-heavy team at Northline: no direct reports, just a retention marketer and three agencies. Influence came from clear briefs, a single weekly review, and crediting the agencies' work in front of the COO — the paid social studio's best creative lead asked to stay on the account when the studio rotated staff.
 """.trim(),
         exercise = Exercise(
             "A client's marketer resents your arrival. Write what you'd say in your first one-to-one and how you'd structure their ownership.",
             listOf("Empathetic and direct", "Clear ownership offered", "Builds their visibility", "Professional boundaries"),
         ),
         sources = listOf("Kim Scott — Radical Candor", "Andy Grove — High Output Management"),
+        breaks = """
+Making people look good doesn't mean hiding poor performance. If someone isn't capable of the role after clear goals and support, tell the CEO honestly — protecting a weak performer hurts the team and your credibility.
+
+In PE-backed companies, team changes may be part of the plan from day one. Be honest with people where you can, and don't promise roles you don't control.
+
+And as a fractional, you may not have formal authority over anyone. If influence isn't working on something critical, ask the CEO to make ownership explicit.
+""".trim(),
     ),
 
     Lesson("del2", "Proof and case studies", 5, """
@@ -100,9 +120,12 @@ Turn each case into several assets: a one-page PDF, a LinkedIn post, a talk sect
             QA("Structure of a case study?", "Situation, what you did (key decisions), results with time frame, a quote."),
             QA("When to ask for a testimonial?", "At the moment of a win."),
             QA("How to make testimonials easy?", "Offer to draft the quote for their approval."),
+            QA("Your best result has no baseline recorded. Can you still use it as a case study?", "Only carefully — reconstruct the baseline from data the client can verify, or describe it qualitatively. Then record baselines on day one for every future client."),
         ),
         example = """
 "B2B SaaS for clinics, $3.2M ARR, flat for three quarters. Diagnosis: half of demand came from clinics too small to buy. Decisions: narrowed ICP, rebuilt message around double bookings, launched a partner channel. In two quarters: qualified demos 12 → 27/month, win rate 14% → 22%, CAC payback 15 → 12 months. 'For the first time, I'm not the only person bringing in deals.' — Maya O., CEO."
+
+Elsewhere — a PE case study, anonymised: "Field-service software, newly PE-acquired, $22M revenue. Decisions: cut three trade shows, installed-base upsell programme, discount governance. Year one: EBITDA +$1.6M from marketing-led lines; price realisation 70% → 82% of list. 'The first commercial plan our board could check line by line.' — Operating partner."
 """.trim(),
         exercise = Exercise(
             "Write a case study (real or realistic) for your niche in under 150 words: situation, key decisions, results, quote.",
@@ -110,6 +133,13 @@ Turn each case into several assets: a one-page PDF, a LinkedIn post, a talk sect
         ),
         template = "case",
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
+        breaks = """
+Clients in competitive or regulated industries often won't allow named case studies, and some won't allow numbers at all. Anonymised stories with ranges still persuade; so do references by phone.
+
+Attributing a result fully to yourself is tempting and usually wrong — the team, the product and the market contributed. Buyers trust case studies that credit others and explain your specific decisions.
+
+And results can reverse after you leave. Date your case studies and don't overstate durability.
+""".trim(),
     ),
 
     Lesson("del5", "When things go wrong", 5, """
@@ -136,15 +166,25 @@ Handled well, a crisis builds more trust than a smooth quarter.
             QA("Structure for delivering bad news?", "What happened, why (including your part), the plan, what you need."),
             QA("One bad month vs three?", "One may be variance; three is a pattern."),
             QA("Better than missing a target silently?", "Revising it early with a clear reason."),
+            QA("You realise mid-month you'll miss the quarter's pipeline target by 25%. When do you tell the CEO?", "Now — before the dashboard or sales tells them — with facts, your honest diagnosis including your part, the recovery plan with dates, and what you need from them."),
         ),
         example = """
 "Maya — before you see the dashboard: pipeline was $210k below plan in October. Why: the partner launch slipped three weeks, and I didn't build that risk into the forecast — my miss. Plan: two co-webinars with the partner in November, plus $8k moved from brand to high-intent search for six weeks. I expect to recover about two-thirds of the gap by mid-December. I need you to call their CEO this week to lock the webinar dates."
+
+Elsewhere — the PE version (see the Spar 'monthly review you missed' role-play): the upsell line was 35% behind. The message to the operating partner separated causes (CS talk track late — my miss; engineering freeze — outside my control), showed early accounts converting above plan, and revised the forecast with dates, rather than defending the original number.
 """.trim(),
         exercise = Exercise(
             "You missed the quarterly pipeline target by 25% for a client in your niche. Write the message to the CEO using the four-part structure.",
             listOf("Facts first", "Honest ownership", "Credible plan with dates", "Clear ask"),
         ),
         sources = listOf("Kim Scott — Radical Candor"),
+        breaks = """
+Owning your part shouldn't become taking the blame for everything. If a miss was caused by decisions outside your control, say so factually, without defensiveness — boards need an accurate diagnosis, not a sacrifice.
+
+Revising targets early is right when the plan was wrong. Revising them every quarter is a pattern that destroys credibility; if forecasts keep missing, fix the forecasting method.
+
+And some crises are bigger than marketing — a product failure, a security breach. Your job then is to support the company's response, not to manage the narrative around marketing's numbers.
+""".trim(),
     ),
 
     Lesson("del3", "Renewal, expansion and a graceful exit", 5, """
@@ -169,14 +209,24 @@ When you leave: a handover document (strategy, decisions, dashboards, access, op
             QA("Three reasons retainers end?", "Goals reached with nothing new, weakened relationship, invisible value."),
             QA("The best way to end an engagement?", "Hire and onboard your full-time replacement."),
             QA("What to leave behind at exit?", "Handover document, final review vs baseline, case study and referral requests."),
+            QA("Goals were hit and the client is considering ending the retainer. Is that a failure?", "Not necessarily — plan the exit well (hire your replacement, hand over, step down to advisory). A great ending produces referrals and often a return later."),
         ),
         example = """
 Month 9 at ShiftWell: pipeline goal reached. Quarterly review proposes: (1) next goal — 30% of new ARR from partners; (2) expansion — lead the hiring of a Head of Marketing (+1 day/month for 3 months); (3) then step down to advisory at $3k/month. Maya accepts all three.
+
+Elsewhere — PE exit: at Crewline, the planned end of the engagement was the sale process. In year four, the fractional built the commercial evidence pack, handed the growth engine to a newly hired VP Marketing, and stayed on as an advisor through diligence — the buyer's commercial due diligence interviewed both.
 """.trim(),
         exercise = Exercise(
             "Your client hit the goals you set. Write the quarterly review proposal: the next goal, an expansion offer, and the exit path.",
             listOf("Fresh, ambitious goal", "Expansion tied to value", "Graceful exit plan", "Commercially sound"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
+        breaks = """
+Some clients will leave regardless of results — budget cuts, an acquisition, a new CEO with their own people. Don't treat every departure as a retention failure; make sure the handover is excellent.
+
+Expansion offers can feel opportunistic if they come before value is visible. Propose expansion only where the client already sees results and the next goal is clear.
+
+And hiring your replacement isn't always possible — a company may not be ready to afford a full-time leader. Then a step-down to advisory, with clear owners for each bet, is the responsible exit.
+""".trim(),
     ),
 ))

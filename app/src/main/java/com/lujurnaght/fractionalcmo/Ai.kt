@@ -157,6 +157,9 @@ Push back realistically. Reveal hidden facts only when the CMO asks good, specif
         "outbound that stopped working", "brand vs performance spend", "visibility in AI assistants", "an underperforming agency",
         "the first marketing hire", "a board asking for efficiency", "entering a new country", "a B2B company moving upmarket",
         "a DTC brand dependent on paid social", "a services firm with no pipeline", "a marketplace with a supply-demand imbalance",
+        "the first 100 days in a newly PE-acquired company", "discount leakage and price realisation", "integrating an acquired company's brand",
+        "a self-serve tier for small customers", "a CFO who wants to cut brand spend", "a launch that produced no pipeline", "a CRM nobody trusts",
+        "net revenue retention below 100%", "an enterprise deal stuck in procurement", "a buy-and-build platform with five brands",
     )
 
     suspend fun newCase(): DailyCase {
