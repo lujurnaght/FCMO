@@ -25,17 +25,27 @@ The best description of the job: you make the company's growth predictable. Ever
             QA("The three things a fractional CMO is bought for?", "A strategy that holds, an engine that executes it, accountability for a number."),
             QA("The buyer's four alternatives?", "A full-time CMO, an agency, promoting a junior, the founder keeping marketing."),
             QA("The job in one line?", "Making the company's growth predictable."),
+            QA("A founder says: 'We just need someone to run our LinkedIn and ads.' Do you take it?", "Only if you can reframe it: they're describing execution. Ask what outcome they need and who owns the number — if they truly only want execution, refer a freelancer or agency."),
         ),
         example = """
 Founder: "So you'd run our social and ads?"
 Weak: "Yes, and content, SEO, email…"
 Strong: "Your marketer and agency can run those. I'd decide which of them deserve your money, make sure every channel is aimed at the customers who actually close, and own the pipeline number with you every week. Think of it as a CMO's judgment at a fraction of the cost and with none of the hiring risk."
+
+Elsewhere — Northline (DTC apparel): the COO asks, "Can you get our ROAS back above 3?" The strong answer refuses the narrow frame: "ROAS is one input. I'd own contribution margin per new customer and the repeat rate — that's what decides whether doubling spend makes you money." Same job, different number: in DTC, the number you own is profit per customer, not leads.
 """.trim(),
         exercise = Exercise(
             "A founder asks: \"What's the difference between you and an agency?\" Write your answer in under 80 words, for your niche.",
             listOf("Sells decisions and accountability, not activity", "Names the alternative fairly", "Specific to the niche", "Concise and confident"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "Alan Weiss — Million Dollar Consulting"),
+        breaks = """
+Some clients genuinely need hands as well as a head: a company with no marketer at all and no budget for one. Refusing all execution there can leave a plan nobody runs. The fix is to scope it explicitly (a fixed share of your time on execution, with a plan to hand it off) rather than pretend you only make decisions.
+
+"Owning a number" only works if you have the authority and resources to move it. If the CEO controls budget, hiring and pricing and won't delegate any of it, agree to a shared number and say plainly which levers you don't control.
+
+And in some markets the buyer's real alternative isn't a CMO, agency or junior — it's a fractional CRO, a growth consultancy, or an AI-heavy agency. Find out what they're actually comparing you with before you frame the conversation.
+""".trim(),
     ),
 
     Lesson("role4", "Who buys, and when", 6, """
@@ -68,17 +78,27 @@ Your niche should sit where one buyer type meets one or two triggers. That combi
             QA("Four main fractional CMO buyer types?", "Founder-led post-PMF, VC-backed between rounds, PE-backed, profitable bootstrapped."),
             QA("Six buying triggers?", "Stall after founder-led sales, funding with growth target, marketing leader leaves, struggling first hire, launch or price change, board questions."),
             QA("Who buys a fractional CMO poorly?", "Pre-revenue startups, execution-only buyers, companies that won't give data or authority."),
+            QA("A pre-revenue founder with a fresh seed round asks for a CMO retainer. Good fit?", "Usually not: they need customer discovery and founder-led sales first. Offer a short, fixed go-to-market project if there's a hard launch date — or advise them to come back after their first ten customers."),
         ),
         example = """
 Focus: VC-backed B2B SaaS between Seed+ and Series A, with two triggers — "first marketing hire struggling" and "board asking about CAC".
 Where to find them: VC portfolio pages, job boards (a junior marketing role open for 3+ months), founders posting about growth plateaus.
 Opening line that fits the moment: "Teams at your stage often hire their first marketer before deciding what that person should own."
+
+Elsewhere — PE-backed: Crewline's trigger was the acquisition itself. The buyer was the CEO plus Rachel, the operating partner, and they bought for speed and a dollar-denominated plan. The opening line that fit the moment: "In the first 100 days after a deal, the fund wants to know which commercial levers move EBITDA. I'd have a dollar estimate on each by day 30."
 """.trim(),
         exercise = Exercise(
             "Choose the buyer type and two triggers you'll focus on. For each trigger, say where you'd spot it publicly and the first line you'd send.",
             listOf("Coherent buyer focus", "Triggers are observable", "Smart places to spot them", "Opening lines fit the moment"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise"),
+        breaks = """
+The buyer types are a starting map, not a law. Some of the best fractional clients are odd ones: a family-owned manufacturer, a professional-services partnership, a non-profit with earned revenue. If they have a real growth problem, budget and authority to act, they qualify.
+
+Triggers can mislead. A job post for a marketer might mean the company has already decided to hire full-time and has no interest in a fractional. Use triggers to open conversations, not to assume the need.
+
+Pre-revenue companies are usually poor fits — but a well-funded pre-launch company with an experienced founder and a hard launch date can buy a short, sharp go-to-market plan. Sell a project, not a retainer.
+""".trim(),
     ),
 
     Lesson("role2", "The shapes of an engagement", 5, """
@@ -106,16 +126,26 @@ Mix shapes deliberately. A healthy fractional business often looks like two or t
             QA("The four engagement shapes?", "Diagnostic, retainer, interim, advisory."),
             QA("Why lead with the diagnostic?", "Easy to buy, proves your thinking, produces the roadmap the retainer executes."),
             QA("How to handle scope creep?", "Say yes to the outcome and name the trade-off: time, priority or fee."),
+            QA("A client asks you to drop from two days a week to one 'to save money', with the same goals. What do you do?", "Treat it as a scope change: keep the fee per day, cut responsibilities or extend timelines explicitly — never the same goals for half the time."),
         ),
         example = """
 Retainer scope, written well:
 "I own the marketing plan and budget; lead Sara (marketer) and the paid agency; run a weekly 45-minute growth meeting; deliver the monthly board metrics page; and join quarterly planning. Target: marketing-sourced pipeline from $300k to $900k a quarter by Q4. Two days a week, $9,000/month, 30 days' notice after the first three months."
+
+Elsewhere — Northline (DTC): an interim shape fit better than a retainer. The head of marketing left two weeks before peak season, so the engagement was three days a week for four months, with a defined end: run the season, rebuild the retention flows, hire and onboard the replacement. Then a step down to advisory at $3k a month.
 """.trim(),
         exercise = Exercise(
             "Write a retainer scope for a client in your niche: responsibilities, cadence, the people you lead, the target, rhythm, fee and notice.",
             listOf("Responsibilities, not hours", "Measurable target", "Clear cadence", "Realistic terms"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting", "Blair Enns — Pricing Creativity"),
+        breaks = """
+Leading with a diagnostic can lose deals when the buyer is in a hurry and already trusts you — a warm referral, a returning client, a PE operating partner who's seen your work. Offering a diagnostic there can feel like a delay. Fold it into the first month of the retainer instead.
+
+Scoping by responsibilities rather than hours works when trust is high. Some clients, especially larger companies with procurement departments, insist on day rates or hours. Accept the format if you must, but keep the conversation on outcomes, and price days well.
+
+And the 'healthy mix' depends on your life and market. Some top fractionals run only interim roles, one at a time. Others run only advisory. Choose the shape that fits your strengths, not a template.
+""".trim(),
     ),
 
     Lesson("role5", "Operating a fractional practice", 5, """
@@ -142,15 +172,25 @@ Keep a weekly CEO review of your own business: pipeline, cash, client health (gr
             QA("How many retainers can a fractional serve well?", "Usually three or four at once."),
             QA("What to agree as boundaries?", "Response times, channels, and what counts as urgent."),
             QA("Your weekly business review covers?", "Pipeline, cash, client health, one method improvement."),
+            QA("You have four retainers and quality is slipping. What's the right move?", "Raise prices for new clients, stop selling until one ends, or add an associate with oversight — not a fifth client or longer weeks."),
         ),
         example = """
 A week at three clients: Monday — Client A (full day). Tuesday — Client B (morning), own pipeline (afternoon). Wednesday — Client C (full day). Thursday — Client A (morning), Client B (afternoon). Friday — thinking, writing posts, diagnostic work, weekly review.
+
+Elsewhere — a services-firm client: a 40-person accounting firm wanted the fractional CMO on WhatsApp at all hours because "that's how the partners work". The boundary that held: one shared channel, replies within the same business day, phone only for genuine emergencies (a press issue, a client crisis). The partners respected it within two weeks — because it was consistent.
 """.trim(),
         exercise = Exercise(
             "Design your ideal week with three clients, your boundaries (response time, channels, urgent), and your monthly income target with the price per client it requires.",
             listOf("Realistic capacity", "Protected prospecting and thinking time", "Clear boundaries", "Arithmetic consistent"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting", "David C. Baker — The Business of Expertise"),
+        breaks = """
+Three or four retainers is a guide for full-scope CMO work at two days a week. Lighter advisory clients can number many more; an interim role may be your only client. Count load in days and attention, not logos.
+
+Rigid fixed days don't suit every client. A PE-backed company in its first 100 days may need you most days for a month; a quiet client may need you only at month-end. Agree a rhythm, then flex deliberately and openly.
+
+And the admin list (entity, contract, insurance) varies by country. What's standard in one place — professional liability insurance, a limited company — may be optional or structured differently elsewhere. Get local advice once and set it up properly.
+""".trim(),
     ),
 
     Lesson("role6", "Running the diagnostic", 7, """
@@ -178,6 +218,7 @@ Present it live, to the CEO first, then to the team. The test of a good diagnost
             QA("Who to interview in a diagnostic?", "CEO, sales individually, customer success, the marketer, 5–8 customers including losses and churned."),
             QA("The one-page diagnosis contains?", "What's happening, why (evidence), what it costs, three bets."),
             QA("The test of a good diagnostic?", "The CEO says 'that's exactly it' and asks what it takes for you to run it."),
+            QA("Week two of the diagnostic: the CEO pushes you to 'just tell us the answer'. What do you say?", "Share the emerging hypotheses with their evidence, say what week three will confirm, and keep the plan for the readout — a premature plan built on half the evidence is the deck that failed them last time."),
         ),
         example = """
 ShiftWell — one-page diagnosis.
@@ -185,6 +226,8 @@ What: flat ARR for three quarters; 48% of demos from clinics under 5 practitione
 Why: homepage and ads target "all clinics"; no qualification on the form; sales spends half its time on deals that can't afford the product.
 Cost: ~$1M of planned growth missed; sales capacity wasted.
 Bets: (1) ICP = 5–30 practitioner clinics; qualify on the form. (2) Rewrite homepage around multi-practitioner scheduling pain. (3) Move 40% of Google Ads budget to partner channel with practice-management software vendors.
+
+Elsewhere — Northline (DTC) diagnosis: What: revenue +4% while paid social spend +38%. Why: 45% of Meta-attributed purchases were returning customers; prospecting creative fatigued; no post-purchase flows. Cost: about $410k a year of ad spend re-buying existing customers. Bets: (1) exclude past buyers from prospecting and rebuild creative from customer interviews; (2) post-purchase and win-back flows; (3) bundles to lift AOV above the CAC break-even.
 """.trim(),
         exercise = Exercise(
             "For a typical company in your niche, write a one-page diagnosis: what's happening (with numbers), why (with evidence), the cost, and three bets.",
@@ -192,6 +235,13 @@ Bets: (1) ICP = 5–30 practitioner clinics; qualify on the form. (2) Rewrite ho
         ),
         template = "diagnosis",
         sources = listOf("Richard Rumelt — Good Strategy Bad Strategy (diagnosis)", "Rob Fitzpatrick — The Mom Test (customer interviews)"),
+        breaks = """
+Some companies can't give you the data the method assumes: no CRM history, broken analytics, a founder who won't share the P&L. Run the diagnostic anyway, but say what the evidence can and can't support, lean harder on interviews and self-reported attribution, and make 'fix the data' one of the bets.
+
+In a crisis — cash running out, a key channel collapsing — three weeks is too long. Do a five-day version: two days of interviews and data, one of analysis, a short readout with the two moves that stop the bleeding.
+
+And the CEO won't always say 'that's exactly it'. Sometimes the honest diagnosis is that the problem isn't marketing — it's product, price or the founder's own behaviour. A diagnostic that tells that truth is still a good diagnostic, even if it doesn't lead to a retainer.
+""".trim(),
     ),
 
     Lesson("role3", "The first 90 days", 6, """
@@ -216,9 +266,12 @@ At day 90, present a short review: baseline vs now, what worked, what didn't, an
             QA("The three phases of the first 90 days?", "Listen and diagnose; decide and win early; install the machine."),
             QA("What makes a good quick win?", "It saves money or fixes a leak, rather than adding work."),
             QA("What renews retainers at day 90?", "A review of baseline vs now, what worked, and next quarter's bets."),
+            QA("Day 20: the CEO wants a new campaign launched next week. Your diagnosis isn't done. What do you do?", "Offer a quick win that saves money or fixes a leak this week, and protect the diagnosis — launching campaigns before understanding why customers buy is the classic failure."),
         ),
         example = """
 Day-90 review for ShiftWell: qualified demos/month 12 → 27; demos from under-5-practitioner clinics 48% → 11%; win rate 14% → 22%; Google Ads spend −35% with more pipeline. What didn't work: the webinar series (2 deals, high effort) — stopped. Next quarter: partner channel scale-up and pricing page test.
+
+Elsewhere — Crewline (PE-backed): the 90 days compressed into a 100-day plan with dollar milestones. Baseline on day one included the channel P&L and price realisation, not just funnel metrics. The quick win wasn't a fixed headline — it was cutting three trade shows that produced almost no pipeline: $350k of EBITDA, visible to the operating partner in month two.
 """.trim(),
         exercise = Exercise(
             "Write a 90-day plan for a client in your niche: baseline metrics, three bets with owners, two quick wins, the cadence, and what the day-90 review will measure.",
@@ -226,6 +279,13 @@ Day-90 review for ShiftWell: qualified demos/month 12 → 27; demos from under-5
         ),
         template = "plan90",
         sources = listOf("Michael Watkins — The First 90 Days"),
+        breaks = """
+If you ran a thorough diagnostic before the retainer, days 1–30 shouldn't repeat it. Move straight to deciding and winning early; use the first month to install cadence and ship the first bet.
+
+Quick wins can be traps: a cut that looked wasteful may have been feeding something attribution couldn't see (a sponsorship that keeps a key segment warm). Prefer reversible quick wins, or test with a holdout.
+
+And the 'install the machine by day 90' goal assumes a team exists. If there's nobody to own the bets, the first 90 days must include hiring or contracting the owners — otherwise the plan runs only on the days you're in the room.
+""".trim(),
     ),
 
     Lesson("role7", "Thinking like an owner of the number", 5, """
@@ -250,15 +310,25 @@ Executive presence comes from preparation: knowing the numbers better than anyon
             QA("Director vs CMO?", "A director delivers campaigns; a CMO owns a commercial outcome and its trade-offs."),
             QA("How to decide without perfect data?", "State assumptions, decide, set a checkpoint, adjust."),
             QA("Where does executive presence come from?", "Preparation: knowing the numbers, having a view, staying calm."),
+            QA("The CEO asks for your opinion on a decision outside marketing — a sales hire. Do you give it?", "Yes, as an owner of the number would — with evidence and clearly labelled as outside your remit. Silence on things that affect pipeline isn't neutrality."),
         ),
         example = """
 CEO: "Our competitor just launched a podcast. Should we?"
 Owner answer: "Our plan is betting on partner channels because that's where 60% of our best customers came from. A podcast would take about a day a week of Sara's time for probably a year before it moves pipeline. I'd say not now — let's revisit at the Q3 review if partner pipeline is on track."
+
+Elsewhere — Northline (DTC): "brand awareness grew" became "new-customer contribution margin went from −$6 to +$4 per first order, because AOV rose with bundles and we stopped paying to re-acquire existing customers". Same ownership principle; the revenue language in DTC is contribution per customer and repeat rate.
 """.trim(),
         exercise = Exercise(
             "Your client's CEO says marketing is the problem, but your data shows sales takes two days to follow up on demo requests. Write what you'd say to the CEO.",
             listOf("Commercially honest", "Evidence-based", "Revenue language", "Keeps the relationship constructive"),
         ),
         sources = listOf("Richard Rumelt — Good Strategy Bad Strategy", "Annie Duke — Thinking in Bets"),
+        breaks = """
+"Decide with incomplete data" can become an excuse for not getting data you could easily have. If a decision is expensive and hard to reverse, spending two weeks on a test or a few customer interviews is ownership, not indecision.
+
+Telling the CEO uncomfortable truths requires standing. In week two you haven't earned it yet; bring evidence, frame it as a question ('what would explain the two-day follow-up?'), and let the data do the work. Blunt verdicts before trust exists usually end engagements.
+
+And holding the line on focus doesn't mean saying no to everything new. Some CEO ideas are good. Evaluate them against the plan honestly — if the idea beats a current bet, swap it in and say what stops.
+""".trim(),
     ),
 ))
