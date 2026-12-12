@@ -2,7 +2,7 @@
 
 A training ground for becoming a top-1% fractional CMO: study, spar, and do the real work.
 
-- **Learn** — 74 lessons in 10 tracks, each with a graded exercise, plus 13 toolkit documents and spaced-repetition review.
+- **Learn** — 81 lessons in 11 tracks, each with a graded exercise, plus 15 toolkit documents and spaced-repetition review.
 - **Spar** — 17 AI role-plays (discovery, objections, board, negotiation, PE, CFO…) and a daily case, graded by an AI panel that shows you the elite answer. Uses your free Groq key.
 - **Field** — log real outreach, posts, calls and proposals; run your pipeline; claim quests with proof.
 - **Rank** — XP gets you far, but the upper ranks only unlock with real clients.

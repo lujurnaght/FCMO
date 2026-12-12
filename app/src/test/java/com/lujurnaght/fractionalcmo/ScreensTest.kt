@@ -75,6 +75,8 @@ class ScreensTest {
     @Test fun templateScreen() = shot("10_template", 1, Route.TemplateR("proposal"))
     @Test fun sparChat() = shot("11_spar_chat", 2, Route.SparR("salesvp"))
     @Test fun reviewScreen() = shot("7_review", 1, Route.ReviewR)
+    @Config(qualifiers = "w384dp-h7000dp-xhdpi")
+    @Test fun gtmLessonScreen() = shot("13_gtm_lesson", 1, Route.LessonR("gtm3"))
     @Config(qualifiers = "w384dp-h7000dp-xhdpi")   // long lesson: tall enough to show the "When this is wrong" panel
     @Test fun brandLessonScreen() = shot("12_brand_lesson", 1, Route.LessonR("br4"))
 
