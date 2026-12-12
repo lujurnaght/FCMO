@@ -3,7 +3,7 @@ package com.lujurnaght.fractionalcmo
 /** Track: Positioning & strategy. Where the company wins, and what it stops doing. */
 val POSITION = Track("position", "Positioning & strategy", "Customer truth, positioning, messaging, pricing, and real choices.", listOf(
 
-    Lesson("pos4", "Customer research that finds the truth", 7, """
+    Lesson("pos4", "Customer research that finds the truth", 9, """
 Every positioning and strategy decision rests on one thing: why customers actually buy. Companies usually don't know — they know why they think customers buy.
 
 Rob Fitzpatrick's The Mom Test sets the rules for interviews: talk about their life, not your product; ask about specific past events, not opinions about the future; and talk less. "Would you use a feature that…?" produces polite lies. "Tell me about the last time you had to schedule a new practitioner — what happened?" produces truth.
@@ -43,6 +43,21 @@ Elsewhere — Northline (DTC): switch interviews with ten recent first-time buye
             listOf("Past-event questions, no hypotheticals", "Covers all four forces", "Natural and open", "Would surface usable language"),
         ),
         sources = listOf("Rob Fitzpatrick — The Mom Test", "Bob Moesta — Demand-Side Sales 101", "Clayton Christensen — Competing Against Luck"),
+        deeper = """
+Running a switch interview, step by step.
+
+1. Recruit: recent buyers (last 90 days) while the decision is fresh, plus recent losses and churned customers. Offer a gift card or donation; keep it to 30–45 minutes. Have someone other than the salesperson run it.
+2. Start at the first thought: 'When did you first realise something had to change? What was happening that day?' Then walk forward through the timeline: first thought → passive looking → active looking → deciding → first use.
+3. Dig for specifics at every step: who was involved, what they compared, what almost stopped them, what they did instead in the meantime. 'Tell me about the last time…' beats 'Do you usually…?'
+4. Listen for the four forces: the push (what was broken), the pull (what attracted them), the anxieties (what they feared about switching), and the habits (what kept them with the old way).
+5. Close by asking what they'd tell a peer considering the same move, in their own words — that line often becomes copy.
+
+Analysing interviews. After each one, write a one-page summary: trigger, timeline, forces, alternatives considered, the words they used. After six to ten, look for repeated triggers and anxieties. Patterns that appear in at least a third of interviews are strong enough to act on; single dramatic stories are not.
+
+Turning research into action. Pushes become messaging and targeting (lead with the pain buyers actually felt). Pulls become proof (show the outcome they hoped for). Anxieties become objection handling and risk reversal (migration help, guarantees, references). Habits become the 'do nothing' battlecard (the cost of staying put). Triggers become outreach timing.
+
+Common mistakes: interviewing only happy customers; leading questions ('Was it the AI features that convinced you?'); letting the interview drift into a product feedback session; and summarising in your words instead of theirs.
+""".trim(),
         breaks = """
 In B2B with a handful of very large customers, six to ten interviews may be your whole customer base — and each relationship is precious. Coordinate with the account owners, keep it short, and don't let research feel like a sales call.
 
@@ -52,7 +67,7 @@ And some buyers can't reconstruct their decision honestly — a committee decisi
 """.trim(),
     ),
 
-    Lesson("pos1", "Positioning is context", 7, """
+    Lesson("pos1", "Positioning is context", 9, """
 April Dunford defines positioning as the context that makes a product's value obvious to the right customers. Her five components:
 
 1. Competitive alternatives — what customers would do if you didn't exist (often a spreadsheet, an agency, or nothing).
@@ -100,6 +115,25 @@ Elsewhere — Crewline (field-service software): alternatives buyers named were 
         ),
         template = "positioning",
         sources = listOf("April Dunford — Obviously Awesome", "April Dunford — Sales Pitch"),
+        deeper = """
+Running the positioning process with a leadership team.
+
+Before the session: gather evidence — win/loss notes, switch-interview summaries, the CRM's top and bottom customers, sales call recordings, and how competitors describe themselves. Without evidence, the session becomes a debate about opinions.
+
+In the session (half a day, CEO plus sales, product, marketing and success leaders), work through Dunford's components in order:
+1. Competitive alternatives: what would customers do if you didn't exist? Include spreadsheets, hiring, doing nothing.
+2. Unique attributes: capabilities the alternatives lack — features, expertise, business model, delivery. Be strict: 'great support' isn't unique unless proven.
+3. Value: for each attribute, the benefit it enables, then the evidence (numbers, customer quotes). Group into two or three value themes.
+4. Best-fit customers: who cares most about that value? Describe them by characteristics that make them care, not just size and industry.
+5. Market category: the frame that makes the value obvious to those customers. Test several options; choose the one where you can win.
+Then add relevant trends only if they make the value more urgent.
+
+After the session: write the positioning canvas (one page), test it with five to ten best-fit customers and the sales team, then translate it into messaging, the sales pitch, the website and targeting. Positioning is the input to everything else, not a tagline.
+
+When to revisit: a new product line, a shift in the market (a new competitor, a technology change), a move up- or down-market, or win rates falling against a specific alternative. Otherwise, hold steady — repositioning every year confuses the market and the team.
+
+Common mistakes: starting with the category instead of alternatives; listing features as 'value'; choosing a best-fit segment because it's big rather than because it cares; and writing the result as an internal document nobody uses in sales.
+""".trim(),
         breaks = """
 If the company already leads a category buyers understand, head-to-head positioning is often right — narrowing to a subsegment would give away ground it already owns. Big fish, small pond is the default for challengers, not leaders.
 
@@ -109,7 +143,7 @@ And positioning can't fix a product with no unique attributes. If the honest ans
 """.trim(),
     ),
 
-    Lesson("pos2", "An ICP that actually filters", 5, """
+    Lesson("pos2", "An ICP that actually filters", 7, """
 An ideal customer profile is a filter that makes the company say no to revenue. If it doesn't exclude anyone, it's a persona, not an ICP.
 
 Combine three layers:
@@ -147,6 +181,26 @@ Elsewhere — Northline (DTC): the 'ICP' was a customer segment, not a firmograp
         ),
         template = "positioning",
         sources = listOf("April Dunford — Obviously Awesome (best-fit customers)", "Geoffrey Moore — Crossing the Chasm (beachhead segment)"),
+        deeper = """
+Building an ICP from data, step by step.
+
+1. Export customers with: revenue, retention status, expansion, time to close, sales cycle, gross margin (if service-heavy), support load, and firmographics (size, industry, region, tech stack). Add the trigger and source where known.
+2. Rank customers by value — a simple score combining retention, expansion and margin works. Split into top 20%, middle and bottom 20%.
+3. Compare top and bottom on every attribute. Look for what the top group shares that the bottom lacks: a size range, a type of operation, a tool they use, a situation they were in when they bought.
+4. Add interviews with a few top customers to understand why those traits matter — the mechanism behind the pattern.
+5. Write the ICP in three layers: firmographics (who), situation and trigger (when), pain (why). Add the anti-ICP: traits that predict churn, discounts or long cycles.
+
+Making it operational. An ICP only matters if it changes behaviour:
+- Targeting: ad audiences, outbound lists and ABM tiers built from it.
+- Qualification: discovery questions and scoring rules (RevOps track) that check fit.
+- Routing: poor-fit leads to self-serve or nurture, not sales.
+- Messaging: speak to the situation and pain, not generic benefits.
+- Reporting: track the share of pipeline and wins that fit the ICP; it should rise.
+
+The ICP for buying committees. In B2B, also define the people: economic buyer, champion, users and blockers, with their concerns. A perfect-fit company with the wrong contact still stalls.
+
+Common mistakes: an ICP so broad it excludes nobody; an ICP based on who the founder likes to sell to rather than who succeeds; ignoring the anti-ICP because sales fears lost revenue; and never updating it as the product and market change (review twice a year).
+""".trim(),
         breaks = """
 An ICP built only from current customers inherits the company's past strategy. If the business is deliberately moving upmarket or into a new segment, the best future customers may look nothing like today's top 20%. Use data for the core, and a reasoned hypothesis for the new segment.
 
@@ -156,7 +210,7 @@ And an anti-ICP is a targeting decision, not a rule against ever selling to them
 """.trim(),
     ),
 
-    Lesson("pos5", "From positioning to messaging", 6, """
+    Lesson("pos5", "From positioning to messaging", 8, """
 Positioning is the strategy; messaging is how it's said. Most companies skip straight to clever copy and wonder why nothing lands.
 
 Build a messaging hierarchy:
@@ -197,6 +251,28 @@ Elsewhere — Crewline: value proposition "Never miss a maintenance visit on a c
             listOf("Value proposition is specific and outcome-led", "Pillars tied to real differentiators", "Credible proof", "Headline in customer language"),
         ),
         sources = listOf("April Dunford — Sales Pitch", "Geoffrey Moore — Crossing the Chasm", "Donald Miller — Building a StoryBrand"),
+        deeper = """
+Building a messaging hierarchy that the whole company uses.
+
+The value proposition: one sentence that says who it's for, the outcome, and how it's different. Write ten versions; test the best three with customers. It should sound like something a customer would say, not a slogan.
+
+The three pillars: the main reasons best-fit customers choose you, each tied to a unique attribute and value from the positioning. Each pillar needs a short headline, two or three lines of explanation, and proof (a number, a customer quote, a third-party validation).
+
+Objection handling: the five most common objections from sales calls, with the best answers, proof and the question to ask back. These belong in the hierarchy because they shape the website, the pitch and the FAQ.
+
+Writing rules that make messaging work:
+- Use the customers' words from interviews; they convert better than internal language.
+- Specific beats clever: 'no more double-booked rooms' beats 'scheduling, reimagined'.
+- Lead with the outcome, then explain the mechanism.
+- Every claim has proof nearby.
+- Cut anything a competitor could say equally truthfully.
+
+Rolling it out. Messaging fails when it lives in a document. Rebuild the homepage, the sales deck and the main ad angles from it in the same month; train sales on it (Product marketing & GTM track); create a one-page cheat sheet for everyone who talks to customers, including support and the founder.
+
+Measuring it. Watch homepage-to-demo conversion, ad performance by angle, and — most telling — whether prospects repeat your language back on calls. Sales call recordings are the best test: if reps and buyers use the words, it's working.
+
+Common mistakes: messaging written by committee (every stakeholder's favourite feature included); pillars that are features rather than reasons to buy; and no proof, which turns messaging into claims.
+""".trim(),
         breaks = """
 Messaging hierarchies can produce copy that's technically correct and emotionally dead. The hierarchy is the internal skeleton; the words on the page still need a writer who can make a tired office manager feel understood.
 
@@ -206,7 +282,7 @@ And in some categories, the buyer and the user hear different messages: the CFO 
 """.trim(),
     ),
 
-    Lesson("pos6", "Pricing and packaging are marketing", 6, """
+    Lesson("pos6", "Pricing and packaging are marketing", 8, """
 Pricing is the most powerful growth lever most companies barely touch. A small price improvement drops straight to profit, and packaging shapes who buys and how they grow.
 
 Principles worth knowing:
@@ -244,6 +320,23 @@ Elsewhere — Northline (DTC): instead of discounting, good-better-best within a
             listOf("Value metric grows with customer value", "Tiers map to segments", "Sensible fences", "Careful test plan"),
         ),
         sources = listOf("Madhavan Ramanujam & Georg Tacke — Monetizing Innovation", "Patrick Campbell / ProfitWell — pricing research"),
+        deeper = """
+Running a pricing project, step by step.
+
+1. Understand value: from interviews and data, what outcomes do customers get and how do they measure them? Which segments get the most value?
+2. Choose the value metric: the unit that grows with value (practitioners, locations, transactions, seats, usage). Test it against three criteria — customers understand it, it grows as they get more value, and it's hard to game.
+3. Design packaging: tiers by segment and need, not by random feature lists. Typical pattern: an entry tier for smaller customers, a core tier most should buy, and a premium tier with features that only advanced customers need (plus services like premium support or implementation).
+4. Research willingness to pay: Van Westendorp questions in interviews or a short survey; analyse past win/loss by price; look at discounting data. For bigger decisions, conjoint analysis with a research partner.
+5. Set prices: anchor on value and alternatives; check margins and CAC economics; make the middle tier the obvious choice.
+6. Roll out: new customers first; existing customers with notice, a clear reason and often a grace period; enable sales to explain it.
+7. Measure: win rate, average deal size, discount rate, tier mix, churn and expansion by cohort.
+
+Price increases for existing customers. Communicate early (60–90 days), tie the increase to value delivered (new features, results), offer an annual prepay option at the old price, and protect at-risk accounts individually. Watch churn by cohort for two quarters.
+
+Discounting policy is part of pricing. List price matters less than what customers actually pay. Set approval bands and require a trade for every concession (PE track's pricing lesson goes deeper).
+
+Common mistakes: copying competitors' prices; too many tiers; a value metric that punishes usage customers want; raising prices without improving the value story; and letting sales discount freely, which makes the price list fiction.
+""".trim(),
         breaks = """
 Value-based pricing assumes buyers can perceive the value. In immature categories, or where the outcome is hard to measure, buyers anchor on competitors' prices or on cost. Do the education and proof work first, or price close to the visible alternatives.
 
@@ -253,7 +346,7 @@ And changing prices for existing customers is a retention decision as much as a 
 """.trim(),
     ),
 
-    Lesson("pos7", "Competing without a feature war", 5, """
+    Lesson("pos7", "Competing without a feature war", 7, """
 Competitors aren't the enemy you think. Most deals are lost to indecision or the status quo, and feature wars just make everyone look the same.
 
 Know the competitive landscape in three layers: direct competitors (same category), indirect alternatives (other ways to solve the job), and the status quo (doing nothing or doing it manually).
@@ -291,6 +384,30 @@ Elsewhere — Northline (DTC): the real competitor wasn't another brand, it was 
             listOf("Honest win/lose conditions", "Sharp answer to their claim", "Effective landmine", "Fair, not trash talk"),
         ),
         sources = listOf("April Dunford — Obviously Awesome", "Matthew Dixon & Ted McKenna — The JOLT Effect (status quo)"),
+        deeper = """
+Building a competitive intelligence system, not a one-off slide.
+
+Sources, in order of value:
+1. Win/loss interviews (monthly, five or so), run by someone other than the seller.
+2. Sales call recordings — search for competitor names and listen to how buyers describe them.
+3. Closed-lost reasons in the CRM, with the competitor named.
+4. Customer and churned-customer interviews.
+5. Public signals: competitors' websites, pricing pages, job posts, reviews, release notes and their customers' reviews.
+
+From intelligence to tools:
+- Battlecards for the top two or three competitors and for the status quo: when we win, when we lose, their claims and our answers, landmine questions, proof, and how to position against them in one line.
+- A comparison page per major competitor — honest, factual, dated.
+- Objection answers in the messaging hierarchy.
+- Positioning updates when patterns shift.
+
+Landmine questions are the most useful sales tool. They're questions that lead the buyer to discover a weakness in the alternative themselves: 'How does your current tool handle two practitioners sharing a room when one runs late?' They work because the buyer reaches the conclusion, not the seller.
+
+Competing with 'no decision'. For many B2B companies, the status quo wins more deals than any competitor. Tools: quantify the cost of inaction in the buyer's numbers, offer a smaller first step (pilot, phased rollout), remove risk (guarantees, migration support), and make a clear recommendation (JOLT, Selling & closing track).
+
+Keeping it current: a monthly 30-minute competitive review with sales and product; battlecards dated and updated quarterly; one owner (usually product marketing, often you).
+
+Common mistakes: battlecards that are feature checklists; trashing competitors in front of buyers; ignoring indirect alternatives; and intelligence that never reaches sales in a usable form.
+""".trim(),
         breaks = """
 Sometimes a feature gap really is losing deals — a missing integration that's a hard requirement. Telling sales to 'reframe' won't help; the honest move is to bring the evidence to product and, meanwhile, disqualify those deals early.
 
@@ -300,7 +417,7 @@ And 'never trash competitors' doesn't mean never compare. In categories where bu
 """.trim(),
     ),
 
-    Lesson("pos3", "Strategy is choosing", 6, """
+    Lesson("pos3", "Strategy is choosing", 8, """
 Richard Rumelt's kernel of good strategy has three parts:
 1. A diagnosis that defines the challenge and simplifies the complexity.
 2. A guiding policy — the overall approach for dealing with it.
@@ -344,6 +461,26 @@ Elsewhere — Crewline (PE): Diagnosis: growth is capped because spend is spread
         ),
         template = "strategy",
         sources = listOf("Richard Rumelt — Good Strategy Bad Strategy", "A.G. Lafley & Roger Martin — Playing to Win"),
+        deeper = """
+Writing the one-page strategy with a client.
+
+Start with the diagnosis, and spend most of the time there. Rumelt's point is that a good diagnosis simplifies an overwhelming situation by identifying the critical challenge. Ask: what's the one thing that, if solved, would make many other problems easier? Test candidate diagnoses against the evidence from the diagnostic. A strong diagnosis is specific enough that someone could disagree with it.
+
+The guiding policy is the overall approach to the challenge — a direction that rules out options. 'Win multi-practitioner clinics by owning the double-booking problem, funded by stopping small-clinic acquisition' is a guiding policy. 'Grow faster through marketing excellence' is not.
+
+Coherent actions: three to five bets that reinforce each other and follow from the policy. Each needs an owner, a timeline, a budget, a leading indicator and a checkpoint. Then the stop list: what the company will no longer do, with the money and time it frees.
+
+Testing the strategy before committing:
+- Does it face the real challenge, or avoid it?
+- Would a smart competitor find it obvious? (If so, it may not create advantage.)
+- Do the actions reinforce each other, or compete for the same resources?
+- What would have to be true for it to work, and how will we know early if it isn't?
+- Can the CEO explain it in two minutes?
+
+Using the strategy. Put it at the top of every monthly review; check each new request against it ('does this serve the guiding policy?'); revisit the diagnosis quarterly. A strategy that isn't used to say no is decoration.
+
+Common mistakes: confusing ambition with strategy ('be the leader in…'); too many bets; a diagnosis that's really a list of symptoms; and writing the strategy alone instead of with the leadership team, which leaves you owning a plan nobody else believes in.
+""".trim(),
         breaks = """
 In genuinely uncertain situations — a new market, a new category — a confident one-page strategy can be false precision. Use the kernel, but frame the bets as experiments with explicit learning goals and decision dates.
 
