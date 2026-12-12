@@ -3,7 +3,7 @@ package com.lujurnaght.fractionalcmo
 /** Track: Growth economics. The math every plan has to survive. */
 val NUMBERS = Track("numbers", "Growth economics", "Unit economics, funnels, retention, forecasting, efficiency and the board.", listOf(
 
-    Lesson("num1", "Unit economics that matter", 6, """
+    Lesson("num1", "Unit economics that matter", 8, """
 CAC (customer acquisition cost) = total sales and marketing cost in a period, fully loaded with salaries, tools and agencies, ÷ new customers won in that period.
 
 LTV (lifetime value) = average revenue per account × gross margin ÷ churn rate. With 2% monthly churn, the average customer lifetime is about 50 months.
@@ -41,6 +41,23 @@ Elsewhere — Northline (DTC): CAC payback is measured in orders, not months. Pa
             listOf("Correct arithmetic", "Realistic numbers", "Insight from channel split", "Clear decision"),
         ),
         sources = listOf("David Skok — For Entrepreneurs (SaaS metrics)", "Bessemer Venture Partners — State of the Cloud reports"),
+        deeper = """
+Getting CAC right in practice.
+
+Define it explicitly with finance: which costs (paid media, marketing salaries, agencies, tools, sales salaries and commissions), which period, which customers (new logos only — exclude expansion). Calculate two versions: paid CAC (media only, by channel) for channel decisions, and fully loaded CAC (all sales and marketing costs) for company economics and the board.
+
+Use cohorts when cycles are long. If the sales cycle is 90 days, this quarter's customers came from last quarter's spend. Compare spend in a period with customers eventually won from leads created in that period — it's more accurate than dividing this quarter's spend by this quarter's wins.
+
+Payback by segment and channel. A blended 15-month payback can hide a 9-month referral channel and a 29-month paid channel, or small customers paying back in 30 months while mid-market pays back in 10. Always break it down before recommending budget moves.
+
+LTV with care. The simple formula (ARPA × margin ÷ churn) overstates value when churn is low, because a 1% monthly churn implies a 100-month lifetime nobody has observed. Cap lifetime at a sensible horizon (often three to five years), use observed cohort retention where possible, and include expansion for subscription businesses. Present LTV as a range, not a single number.
+
+Gross margin matters more than people think. A services-heavy SaaS company at 60% margin can afford far less CAC than a pure software company at 85%. For DTC, use contribution margin after shipping, fulfilment, payment fees and returns, not product gross margin.
+
+What good looks like varies by stage and capital. Venture-funded SaaS often tolerates 12–24 months payback; bootstrapped businesses usually want well under 12; DTC often targets first-order or second-order break-even. Ask what the company's cash position and goals allow.
+
+Common mistakes: including expansion revenue in new-customer CAC; using blended numbers for channel decisions; ignoring sales costs in 'marketing CAC'; and treating LTV as cash in the bank.
+""".trim(),
         breaks = """
 LTV:CAC of 3:1 is a rule of thumb from venture-backed SaaS. A bootstrapped company with tight cash may need a faster payback even at a higher ratio; a well-funded company in a winner-takes-most market may rationally accept lower ratios for a while.
 
@@ -50,7 +67,7 @@ And in businesses with long sales cycles, CAC in a quarter mixes this quarter's 
 """.trim(),
     ),
 
-    Lesson("num2", "Reverse-planning the funnel", 6, """
+    Lesson("num2", "Reverse-planning the funnel", 8, """
 Work backwards from the revenue goal:
 - New revenue ÷ average deal size = deals needed.
 - Deals ÷ win rate = opportunities needed.
@@ -93,6 +110,24 @@ Elsewhere — Crewline (PE): target +$5M new ARR next year. Expansion is 40% of 
         ),
         template = "plan90",
         sources = listOf("Aaron Ross — Predictable Revenue", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        deeper = """
+Building a reverse funnel the CEO trusts.
+
+1. Start from the revenue goal and split it: new logos, expansion, and price changes. Each has its own funnel and owner.
+2. Use your own conversion rates from the last two or three quarters, by segment and source if possible. Benchmarks are a sanity check, not inputs.
+3. Convert to deals (target ÷ average deal size), then back through each stage. Show the volume needed at each step per month.
+4. Shift by the sales cycle: leads needed in month 1 produce revenue in month 4 if the cycle is 90 days. Lay it out as a monthly timeline.
+5. Compare required volumes with current volumes at each stage. The biggest gap relative to what's achievable is your bottleneck.
+6. Build scenarios: what if win rate rises 3 points? What if lead→opportunity improves from 30% to 38%? Show how each changes the required top-of-funnel volume and cost.
+
+Costing the plan. For each source, use cost per qualified lead or opportunity to estimate the budget needed. If it exceeds the budget, either improve conversion, change the mix toward cheaper sources, or lower the target — and say which.
+
+Keep capacity in view. More opportunities require more sales time. If reps can handle 30 active opportunities each, the plan may need hiring. Check sales capacity before promising pipeline.
+
+Update monthly. Actual conversion rates will differ from the plan. Re-run the funnel each month with real rates, and show the board how the gap is closing (or not).
+
+Common mistakes: using benchmark rates instead of your own; assuming rates hold as volume doubles; ignoring the sales cycle lag; forgetting expansion; and presenting a single-point plan without scenarios.
+""".trim(),
         breaks = """
 The reverse funnel assumes conversion rates hold as volume grows. They usually don't: the next 1,000 leads are often lower quality than the first 1,000, so rates fall as you scale a channel. Model a decline, not a straight line.
 
@@ -102,7 +137,7 @@ And don't forget the right side of the bowtie. In subscription businesses, reten
 """.trim(),
     ),
 
-    Lesson("num4", "Retention is marketing's business too", 6, """
+    Lesson("num4", "Retention is marketing's business too", 8, """
 Growth leaks out of the bottom faster than marketing can pour it in at the top. A CMO who ignores retention is filling a bucket with a hole.
 
 Key measures:
@@ -141,6 +176,29 @@ Elsewhere — Northline (DTC): retention is repeat purchase, not churn. Cohort c
             listOf("Sound analysis method", "Plausible findings", "Acquisition fix included", "Concrete expansion actions"),
         ),
         sources = listOf("Lincoln Murphy — Customer Success (Sixteen Ventures)", "David Skok — For Entrepreneurs"),
+        deeper = """
+Analysing retention properly.
+
+Build cohort tables: rows are customers grouped by start month or quarter; columns are months since start; cells show the percentage still active (logo retention) and the percentage of starting revenue retained (revenue retention). Read them three ways:
+- Down a column: are newer cohorts retaining better than older ones? That shows whether your changes are working.
+- Along a row: where does the curve flatten? That's your loyal core.
+- Across segments: build separate tables for segments, sources and products. The differences tell you whom to acquire.
+
+The NRR bridge (see the Product marketing & GTM track): start with 100% of a cohort's revenue, subtract churn and contraction, add expansion. Each line has different causes and owners.
+
+Finding the causes of churn:
+- Exit interviews and cancellation reasons (short fixed list plus a free-text field).
+- Usage data before churn: which behaviours drop first?
+- Onboarding data: did churned customers ever activate?
+- Source and segment: which acquisition channels and segments churn most?
+Most churn traces back to fit (wrong customers), onboarding (never reached value) or value erosion (product gaps, service issues).
+
+Marketing's levers on retention: targeting (acquire customers who stay), expectations (promise what the product delivers), onboarding and lifecycle communication, customer marketing (education, community, advocacy), and pricing and packaging that fit how customers grow.
+
+Leading indicators of churn: declining usage, fewer active users, support tickets rising, a champion leaving, missed business reviews. Agree a health score with customer success and act on it before renewal.
+
+Common mistakes: reporting only blended churn; treating all churn as a retention-team problem; looking at retention too early (cohorts need time); and ignoring the economics — reducing churn among low-value customers with heavy discounts can destroy margin.
+""".trim(),
         breaks = """
 In some businesses churn is mostly outside marketing's reach: product reliability, service quality, customer success staffing. Marketing can help with targeting and onboarding, but claiming ownership of churn you can't move sets you up to fail. Share the number with the owners who control the levers.
 
@@ -150,7 +208,7 @@ And some churn is healthy: customers who were never a fit, leaving early. Loweri
 """.trim(),
     ),
 
-    Lesson("num5", "Forecasting pipeline", 6, """
+    Lesson("num5", "Forecasting pipeline", 8, """
 Boards and CEOs want to know what's coming, not just what happened. Forecasting is how a CMO earns trust.
 
 Sales velocity is the simplest model: (opportunities × win rate × average deal size) ÷ sales cycle length (days) = revenue per day. It shows the four levers — more opportunities, higher win rate, bigger deals, shorter cycles — and lets you test which change matters most.
@@ -186,6 +244,29 @@ Elsewhere — Northline (DTC): no pipeline to forecast, so the forecast is built
             listOf("Correct formula and arithmetic", "Realistic inputs", "All four levers compared", "Good judgment on cost of each lever"),
         ),
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        deeper = """
+Running the forecast every month.
+
+Build it bottom-up and top-down, then reconcile:
+- Bottom-up: open opportunities by stage × historical stage conversion rates, plus expected new opportunities from the funnel × time to close.
+- Top-down: run rate of past quarters, adjusted for seasonality and known changes (a new channel, a price change).
+If the two differ widely, find out why before presenting either.
+
+Use ranges. Present commit (deals with buyer-confirmed next steps and timing), likely (stage-weighted) and best case. Boards trust a range with clear assumptions more than a single number.
+
+Explain variances the same way every month: what we expected, what happened, why (volume, conversion, deal size, timing), and what we're changing. Over a few months, this builds credibility even when numbers miss.
+
+Pipeline health checks beyond coverage:
+- Age: how many opportunities are older than 1.5× the average cycle?
+- Stage distribution: is pipeline stuck in early stages?
+- Source mix: is coverage dependent on one channel or one big deal?
+- Slippage: how many deals moved their close date this month?
+These tell you whether 4× coverage is real or inflated.
+
+Using sales velocity to choose levers. Calculate the effect of a realistic improvement in each lever: +10% opportunities, +3 points of win rate, +10% deal size, −10 days of cycle. Then estimate the cost and time of each improvement. The best lever is the cheapest improvement per dollar of velocity, not the biggest number.
+
+Common mistakes: forecasting from reps' hopes rather than stage criteria; ignoring slippage; presenting coverage without quality; and changing the forecasting method every quarter, which makes trends meaningless.
+""".trim(),
         breaks = """
 Stage-weighted forecasts are only as good as stage definitions. If reps move deals forward on hope, historical close rates by stage are meaningless. Fix exit criteria (RevOps track) before trusting the forecast.
 
@@ -195,7 +276,7 @@ And for young companies with few deals, any forecast is a range. Present it as o
 """.trim(),
     ),
 
-    Lesson("num6", "Efficiency: the numbers investors use", 6, """
+    Lesson("num6", "Efficiency: the numbers investors use", 8, """
 Investors judge growth by its efficiency. Speak their metrics.
 
 - CAC payback (months): the cash view of acquisition.
@@ -233,6 +314,21 @@ Elsewhere — Crewline (PE): the board watches EBITDA, not burn multiple. The ef
             listOf("Correct calculations", "Realistic inputs", "Board-ready interpretation", "Honest about context and lag"),
         ),
         sources = listOf("David Sacks — 'The Burn Multiple' (Craft Ventures)", "Bessemer Venture Partners — State of the Cloud"),
+        deeper = """
+Using efficiency metrics in board conversations.
+
+Know which metrics this board watches. Venture boards: growth rate, net new ARR, burn multiple, magic number, CAC payback, NRR. PE boards: EBITDA, revenue growth, margins, cash conversion, the value creation plan. Bootstrapped owners: profit and cash. Prepare marketing's contribution in the board's language.
+
+Calculate consistently. Agree definitions with the CFO (ARR vs revenue, which costs count as S&M, quarterly vs annualised) and keep them stable. Changing definitions mid-year destroys trust even when the new one is better.
+
+Explain the drivers, not just the value. A magic number of 0.6 means little alone. Break it down: which channels and segments are efficient, which aren't, and what's changing. Show the trend over four to six quarters and your plan to move it.
+
+Timeline effects. New spend lowers efficiency metrics before it raises them: a new channel or new hires cost money now and produce ARR one or two quarters later. Flag this in advance ('we expect the magic number to dip to 0.6 next quarter as the partner programme ramps, recovering to 0.8 by Q3'). Predicted dips are acceptable; surprises aren't.
+
+Rule of 40 trade-offs. A company can reach 40 through growth or profit. Marketing's role differs: in growth mode, efficient acquisition; in profit mode, cutting waste and improving retention and pricing. Know which mode the board wants.
+
+Common mistakes: quoting benchmarks without dates or stage context; mixing gross and net burn; treating these as marketing-only metrics; and optimising one metric (e.g. magic number) by cutting investments that the next year depends on.
+""".trim(),
         breaks = """
 Benchmarks for these metrics move with the capital market. A burn multiple that was acceptable when money was cheap may be unfundable when it's expensive. Always state the benchmark's date and context.
 
@@ -242,7 +338,7 @@ And for profitable or bootstrapped companies, venture metrics like burn multiple
 """.trim(),
     ),
 
-    Lesson("num3", "Budgets and the board", 6, """
+    Lesson("num3", "Budgets and the board", 8, """
 B2B companies commonly spend somewhere around 5–10% of revenue on marketing, with fast-growing and venture-backed companies often spending more. The total matters less than how it's allocated and how fast it can move.
 
 A practical allocation: about 70% to proven channels, 20% to promising ones, 10% to experiments. Review monthly; move money from losers to winners quickly. Remember fixed costs (people, tools) versus flexible spend (media, agencies, events).
@@ -285,6 +381,23 @@ Elsewhere — Northline (DTC): the board page had different lines: new customers
         ),
         template = "board",
         sources = listOf("Brad Feld & Mahendra Ramsinghani — Startup Boards"),
+        deeper = """
+Building a marketing plan and budget that survives the CFO.
+
+Structure: (1) the goal (pipeline and revenue targets from the reverse funnel); (2) the strategy (one paragraph from the one-page strategy); (3) channel plan with budget, expected pipeline and payback for each; (4) team and agencies; (5) tests (the 10%); (6) leading indicators and checkpoints; (7) risks and what you'll do if they happen.
+
+Build the budget bottom-up: for each channel, the pipeline it needs to produce × cost per opportunity (from data or tests) = budget. Add people, agencies, tools and content production. Then compare with top-down expectations (percentage of revenue for the stage and growth target) and explain any gap.
+
+Phasing. Budget by month or quarter, not annually: seasonality, ramp times for new channels and hiring dates matter. Hold back a reserve (often 5–10%) to reallocate mid-year toward what works.
+
+The board slide (one page): pipeline and revenue vs plan by source; efficiency (CAC payback, cost per opportunity) trend; the two or three things that changed; the next bets and what you need. Send it to the CEO a few days before the board pack deadline.
+
+Presenting to the board. Lead with the commercial result and your view, not the activity. Anticipate questions: Why is X behind? What would you do with 20% more budget? With 20% less? What's the biggest risk? Have one-sentence answers ready.
+
+Reallocation discipline. Monthly, move money from what's underperforming to what's working, within agreed limits. Quarterly, review the whole plan. A plan that never changes is either perfect or ignored.
+
+Common mistakes: budgets built from last year plus 10%; no reserve; channel budgets without expected outcomes; and presenting to the board numbers the CEO hasn't seen.
+""".trim(),
         breaks = """
 The 70/20/10 split assumes there's something 'proven'. In a young company or after a channel collapses, nothing is proven — you may need 40% or more in testing until something works.
 
@@ -294,7 +407,7 @@ And some boards don't want a marketing page at all — they want marketing folde
 """.trim(),
     ),
 
-    Lesson("num8", "Reading the business behind the marketing", 5, """
+    Lesson("num8", "Reading the business behind the marketing", 7, """
 A CMO who can read the company's economics makes better marketing decisions than one who only reads marketing dashboards.
 
 Know the basics:
@@ -331,6 +444,27 @@ Elsewhere — Crewline (field-service software): gross margin was 74%, but the i
             listOf("Right numbers chosen", "Clear link to decisions", "Understands margin and runway", "Practical"),
         ),
         sources = listOf("Common Thread Collective — writing on DTC contribution margin"),
+        deeper = """
+Reading a P&L as a CMO.
+
+What to look for in the first week:
+- Revenue by type (new, expansion, services) and its trend.
+- Gross margin and what drives it (hosting, services, support, fulfilment).
+- Sales and marketing as a percentage of revenue, and how it's split (people, media, agencies, tools).
+- Operating margin or EBITDA, and how much room the company has to invest.
+- Cash and runway: months of runway at current burn, and when the next raise or profitability target is.
+Ask the CFO to walk you through it; you'll learn what they worry about.
+
+Contribution margin by product and segment. If the company sells different products or serves different segments, margins may vary widely. Marketing should prioritise high-contribution products and segments; a channel that brings low-margin customers may look efficient on CAC but poor on contribution.
+
+The cash conversation. Some marketing investments return cash quickly (search, partners with fast cycles, pricing work); others are slow (brand, content, community). With limited runway, sequence fast-cash investments first and fund slow ones from the results. Annual prepayment offers, shorter sales cycles and fewer discounts all improve cash — marketing can influence all of them.
+
+Scenario planning with finance: show what happens to cash and growth if marketing spend rises or falls 20%, with payback assumptions. This turns budget debates into shared decisions instead of arguments.
+
+Building the CFO relationship: share your numbers before meetings, use their definitions, admit uncertainty, and show you care about cash as much as growth. CFOs often become a fractional CMO's strongest ally when they see marketing treated as an investment with returns.
+
+Common mistakes: planning without knowing runway; ignoring services and support costs in margin; treating all revenue as equal; and surprising finance with spending commitments.
+""".trim(),
         breaks = """
 Early-stage companies may have messy or misleading P&Ls (founders unpaid, costs capitalised, one-off grants). Read them with the CFO or founder, and adjust before drawing conclusions.
 
