@@ -26,18 +26,28 @@ Careful with LTV for young companies: churn data is thin, so LTV is a guess. Pay
             QA("LTV formula?", "Average revenue per account × gross margin ÷ churn rate."),
             QA("Classic healthy LTV:CAC?", "About 3:1."),
             QA("Why compute CAC per channel?", "Blended CAC hides channels that lose money."),
+            QA("Blended CAC is \$7,500 and payback 15 months — 'fine'. What's your next question?", "CAC and payback by channel and segment. Blended numbers can hide a channel with a 29-month payback behind a cheap referral channel."),
         ),
         example = """
 ShiftWell: S&M cost last quarter $240,000; 32 new clinics → CAC $7,500.
 Average revenue $630/month, gross margin 80% → $504/month contribution.
 Payback = 7,500 ÷ 504 ≈ 15 months.
 By channel: partners CAC $3,100 (payback 6 months); Google Ads CAC $14,800 (payback 29 months). Blended looked "okay"; Google Ads was losing money for two years per customer.
+
+Elsewhere — Northline (DTC): CAC payback is measured in orders, not months. Paid CAC $62; first-order contribution $55.70 before ad cost → the first order doesn't pay back. With a 31% 12-month repeat rate, payback arrives only for repeat buyers. The unit economics question for DTC: how many customers reach their second order, and how fast?
 """.trim(),
         exercise = Exercise(
             "Invent realistic numbers for a company in your niche (spend by two channels, customers from each, revenue per customer, gross margin). Compute blended CAC, CAC per channel and payback for each, and state your decision.",
             listOf("Correct arithmetic", "Realistic numbers", "Insight from channel split", "Clear decision"),
         ),
         sources = listOf("David Skok — For Entrepreneurs (SaaS metrics)", "Bessemer Venture Partners — State of the Cloud reports"),
+        breaks = """
+LTV:CAC of 3:1 is a rule of thumb from venture-backed SaaS. A bootstrapped company with tight cash may need a faster payback even at a higher ratio; a well-funded company in a winner-takes-most market may rationally accept lower ratios for a while.
+
+Fully loaded CAC is hard to allocate fairly between channels — salaries and tools serve several at once. Be consistent and transparent about the allocation method rather than precise, and show paid-media CAC separately.
+
+And in businesses with long sales cycles, CAC in a quarter mixes this quarter's spend with deals sourced months ago. Use cohort-based CAC (spend in a period vs customers eventually won from that period's leads) when the cycle is long.
+""".trim(),
     ),
 
     Lesson("num2", "Reverse-planning the funnel", 6, """
@@ -66,6 +76,7 @@ Build it in a sheet with assumptions in one place so you can change a rate and s
             QA("Reverse-funnel order?", "Revenue → deals → opportunities → qualified leads → leads → traffic/touches."),
             QA("How does the sales cycle change the plan?", "Leads must be created one cycle before the revenue is needed."),
             QA("Where to invest first?", "In the biggest conversion bottleneck."),
+            QA("The reverse funnel says you need 2,400 qualified leads; you get 1,400. The CEO says 'buy more leads'. Your answer?", "First check the weakest conversion step: raising one step (e.g. lead → opportunity from 30% to 40%) can close much of the gap more cheaply than buying volume."),
         ),
         example = """
 Goal: $1.2M new ARR this year at $7,560 ACV → 159 deals.
@@ -73,6 +84,8 @@ Win rate 22% → 723 opportunities. Lead → opp 30% → 2,410 qualified leads, 
 Current: 120 qualified leads a month. Gap: 80/month.
 Option A: +80 leads/month via ads at ~$350 each = $28k/month.
 Option B: raise lead → opp from 30% to 40% by routing demos within 10 minutes → needs only ~150 leads/month. B is far cheaper — do it first.
+
+Elsewhere — Crewline (PE): target +$5M new ARR next year. Expansion is 40% of new revenue → $2M from upsell, $3M from new logos. At $24k ACV, 125 new logos; win rate 25% → 500 opportunities; lead → opp 20% → 2,500 qualified leads. The installed base needs its own funnel: 1,800 customers, 12% upsell rate → about 216 upsells at $9.3k ≈ $2M. Two funnels, two owners.
 """.trim(),
         exercise = Exercise(
             "Build a reverse funnel for a company in your niche from an annual new-revenue goal to monthly leads, then name the bottleneck you'd attack first and how.",
@@ -80,6 +93,13 @@ Option B: raise lead → opp from 30% to 40% by routing demos within 10 minutes 
         ),
         template = "plan90",
         sources = listOf("Aaron Ross — Predictable Revenue", "Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        breaks = """
+The reverse funnel assumes conversion rates hold as volume grows. They usually don't: the next 1,000 leads are often lower quality than the first 1,000, so rates fall as you scale a channel. Model a decline, not a straight line.
+
+In enterprise or very small-volume businesses (20 deals a year), funnel rates are noisy and stages blur. Work account by account: which target accounts, which buying committees, which deals — rather than a lead-volume model.
+
+And don't forget the right side of the bowtie. In subscription businesses, retention and expansion often contribute as much new revenue as new logos; a reverse funnel that only models acquisition plans the wrong work.
+""".trim(),
     ),
 
     Lesson("num4", "Retention is marketing's business too", 6, """
@@ -108,16 +128,26 @@ Look at churn reasons by segment. You'll often find that churned customers match
             QA("What is NRR?", "Revenue now from last year's customers ÷ their revenue last year; above 100% means expansion beats churn."),
             QA("What do flattening retention curves mean?", "A loyal core of customers — good fit."),
             QA("Where does most churn start?", "At acquisition: wrong customers sold the wrong promise."),
+            QA("NRR is 115% but logo churn is 30% a year. Healthy?", "Not necessarily: a few big customers expanding can mask many small ones leaving. Look at logo churn and NRR by segment before celebrating."),
         ),
         example = """
 ShiftWell churn: 2.5%/month overall. Under-5-practitioner clinics: 5.1%/month. 5–30 practitioners: 0.9%/month.
 The fix isn't a retention campaign — it's stopping acquisition of small clinics. Moving the mix shifts blended churn toward ~1.3% within a year, roughly doubling average customer lifetime.
+
+Elsewhere — Northline (DTC): retention is repeat purchase, not churn. Cohort curves by first product showed technical-shell buyers kept buying (46% repeat within a year) while sale-item buyers mostly didn't (19%). The fix was acquisition — whom the ads targeted — more than any retention campaign.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, describe how you'd analyse churn in the diagnostic, two likely findings, and the marketing actions you'd take on acquisition, onboarding and expansion.",
             listOf("Sound analysis method", "Plausible findings", "Acquisition fix included", "Concrete expansion actions"),
         ),
         sources = listOf("Lincoln Murphy — Customer Success (Sixteen Ventures)", "David Skok — For Entrepreneurs"),
+        breaks = """
+In some businesses churn is mostly outside marketing's reach: product reliability, service quality, customer success staffing. Marketing can help with targeting and onboarding, but claiming ownership of churn you can't move sets you up to fail. Share the number with the owners who control the levers.
+
+Cohort curves need time and volume. A company with 80 customers and 18 months of history will show noisy curves; don't over-read a dip.
+
+And some churn is healthy: customers who were never a fit, leaving early. Lowering that churn by retaining poor-fit customers with discounts can make the business worse. Separate fit churn from failure churn.
+""".trim(),
     ),
 
     Lesson("num5", "Forecasting pipeline", 6, """
@@ -142,17 +172,27 @@ Forecasts are always wrong; good ones are explained. Write the assumptions next 
             QA("Sales velocity formula?", "(Opportunities × win rate × deal size) ÷ cycle length."),
             QA("Pipeline coverage needed at a 25% win rate?", "About 4× the target."),
             QA("What makes a forecast trustworthy?", "Stated assumptions, monthly updates, explained variances."),
+            QA("Pipeline coverage for next quarter is 2.1× at a 25% win rate, eight weeks out. What do you say and do?", "Raise it now: coverage implies roughly half the target. Present the gap, the realistic recovery (which deals, which sources), and reset expectations if needed — before the quarter, not after."),
         ),
         example = """
 ShiftWell: 60 opps/month × 22% × $7,560 ÷ 45 days ≈ $2,218/day (~$66k new ARR/month).
 Lever tests: win rate to 28% → +27%. Cycle from 45 to 35 days → +29%. Deal size +10% via per-practitioner pricing → +10%. Opps +20% via ads → +20% at a high cost.
 Cheapest big lever: shorten the cycle (faster demos, a clear trial plan).
+
+Elsewhere — Northline (DTC): no pipeline to forecast, so the forecast is built from cohorts: new customers per month from planned spend at an expected CAC, plus repeat revenue from each past cohort's curve. The variance explanation that kept credibility: "New-customer revenue missed by 12% because CPMs rose 20% in November; repeat revenue beat by 8%, so total is 4% behind."
 """.trim(),
         exercise = Exercise(
             "Compute sales velocity for a company in your niche with invented but realistic numbers, then test a 20% improvement in each lever and pick the one you'd pursue, with why.",
             listOf("Correct formula and arithmetic", "Realistic inputs", "All four levers compared", "Good judgment on cost of each lever"),
         ),
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization"),
+        breaks = """
+Stage-weighted forecasts are only as good as stage definitions. If reps move deals forward on hope, historical close rates by stage are meaningless. Fix exit criteria (RevOps track) before trusting the forecast.
+
+The velocity formula is a lever comparison tool, not a forecasting engine. The four levers aren't independent — pushing deal size up often lengthens cycles and lowers win rates. Use it to find the cheapest lever, then test.
+
+And for young companies with few deals, any forecast is a range. Present it as one — best case, likely, worst case with the assumptions — rather than a single number you'll miss.
+""".trim(),
     ),
 
     Lesson("num6", "Efficiency: the numbers investors use", 6, """
@@ -179,17 +219,27 @@ A CMO fluent in these numbers is treated as an executive. One who reports only l
             QA("Magic number?", "Net new ARR in a quarter ÷ prior quarter's S&M spend; ~0.75+ is efficient."),
             QA("Burn multiple?", "Net burn ÷ net new ARR; under 1 excellent, above 2 worrying."),
             QA("Rule of 40?", "Growth rate + profit margin ≥ 40%."),
+            QA("Magic number is 0.4 and the board is alarmed. What context do you bring?", "Which spend is new (channels that haven't matured yet), seasonality, and the sales cycle lag — then the plan to raise it. A low magic number with a clear explanation is survivable; an unexplained one isn't."),
         ),
         example = """
 ShiftWell Q2: net new ARR $190k; Q1 S&M spend $240k → magic number ≈ 0.79: spend is converting acceptably.
 Net burn $300k; net new ARR $190k → burn multiple 1.6 — "good-ish, not great".
 Plan: cutting losing Google Ads spend (−$45k/q) while partner pipeline grows should bring the burn multiple near 1.2 by Q4.
+
+Elsewhere — Crewline (PE): the board watches EBITDA, not burn multiple. The efficiency metrics that mattered were CAC payback by channel, marketing as a percentage of new ARR, and EBITDA margin — marketing's job was to raise growth and margin at the same time, which made cutting non-productive spend the first move.
 """.trim(),
         exercise = Exercise(
             "For a funded company in your niche, invent realistic quarterly numbers and compute magic number, burn multiple and CAC payback. Then write two sentences you'd say to the board about them.",
             listOf("Correct calculations", "Realistic inputs", "Board-ready interpretation", "Honest about context and lag"),
         ),
         sources = listOf("David Sacks — 'The Burn Multiple' (Craft Ventures)", "Bessemer Venture Partners — State of the Cloud"),
+        breaks = """
+Benchmarks for these metrics move with the capital market. A burn multiple that was acceptable when money was cheap may be unfundable when it's expensive. Always state the benchmark's date and context.
+
+These are company-level metrics, influenced by sales, product and pricing as much as marketing. Use them to show where the company stands and how your bets help, not as a scorecard for marketing alone.
+
+And for profitable or bootstrapped companies, venture metrics like burn multiple are irrelevant. Use payback, contribution margin and cash conversion instead.
+""".trim(),
     ),
 
     Lesson("num3", "Budgets and the board", 6, """
@@ -218,6 +268,7 @@ Prepare the CEO before the meeting. A board meeting should never be the first ti
             QA("The 70/20/10 budget?", "70% proven channels, 20% promising, 10% experiments."),
             QA("What boards want from marketing?", "Pipeline and revenue by source vs plan, efficiency trend, what changed, next bets."),
             QA("Rule before board meetings?", "The CEO hears your numbers first."),
+            QA("A founder asks, 'What percentage of revenue should we spend on marketing?' What's your answer?", "There's no right percentage: build bottom-up from the pipeline the plan needs and the cost per opportunity by channel, then sanity-check against benchmarks for the stage and growth target."),
         ),
         example = """
 Board page — Q3 marketing.
@@ -225,6 +276,8 @@ Pipeline: $1.42M vs plan $1.30M (+9%). Partners 41%, inbound 37%, outbound 22%.
 CAC payback: 15 → 12 months.
 Worked: ICP qualification (win rate 14% → 22%). Didn't: webinars (stopped).
 Q4 bets: partner program scale-up (+$15k), pricing page test. Budget flat; $45k moved from Google Ads.
+
+Elsewhere — Northline (DTC): the board page had different lines: new customers and blended CAC, first-order contribution, repeat rate by cohort, contribution margin after marketing (MER as a check), and inventory risk — because a marketing plan that sells out the wrong products is still a bad plan.
 """.trim(),
         exercise = Exercise(
             "Write a one-page quarterly board update on marketing for a company in your niche, with invented but realistic numbers.",
@@ -232,6 +285,13 @@ Q4 bets: partner program scale-up (+$15k), pricing page test. Budget flat; $45k 
         ),
         template = "board",
         sources = listOf("Brad Feld & Mahendra Ramsinghani — Startup Boards"),
+        breaks = """
+The 70/20/10 split assumes there's something 'proven'. In a young company or after a channel collapses, nothing is proven — you may need 40% or more in testing until something works.
+
+A bottom-up budget built from the funnel can look precise and still be wrong if the conversion rates are guesses. Show the assumptions, the confidence in each, and what you'll learn by when.
+
+And some boards don't want a marketing page at all — they want marketing folded into a single revenue view with sales. Adapt the format to how the board thinks; the content stays the same.
+""".trim(),
     ),
 
     Lesson("num8", "Reading the business behind the marketing", 5, """
@@ -257,16 +317,26 @@ Ask for the P&L in the diagnostic. Founders sometimes hesitate; explain that you
             QA("Why does gross margin matter to a CMO?", "It sets how much you can afford to pay for a customer."),
             QA("What's contribution margin?", "Revenue minus all variable costs, including marketing per order."),
             QA("Plan vs runway rule?", "A plan's payback must fit inside the company's runway."),
+            QA("A founder refuses to share the P&L during the diagnostic. What do you do?", "Explain you can't recommend spend without margin and runway; offer a confidentiality agreement or ranges. If they still refuse, it's a signal about trust and fit — consider walking away."),
         ),
         example = """
 Northline (DTC apparel): AOV $96, gross margin 58% → $55.70. Paid CAC $62 → first order loses $6.30.
 Repeat rate within 12 months: 31%, second order margin $55.70 → expected 12-month contribution per customer ≈ $11.
 ROAS of 2.2 looked fine; the business barely profits per customer. Fix: retention flows and bundles that lift AOV before scaling spend.
+
+Elsewhere — Crewline (field-service software): gross margin was 74%, but the implementation team was overloaded. Selling more large commercial accounts would have broken onboarding and raised churn. The marketing plan was paced with services capacity: two extra implementation hires were in the plan before the partner channel was scaled.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, list the five financial numbers you'd ask for in a diagnostic and explain how each would change a marketing decision.",
             listOf("Right numbers chosen", "Clear link to decisions", "Understands margin and runway", "Practical"),
         ),
         sources = listOf("Common Thread Collective — writing on DTC contribution margin"),
+        breaks = """
+Early-stage companies may have messy or misleading P&Ls (founders unpaid, costs capitalised, one-off grants). Read them with the CFO or founder, and adjust before drawing conclusions.
+
+Contribution margin calculations depend on which costs are counted as variable. Agree the definition with finance; two different 'contribution margins' in one meeting destroy credibility.
+
+And the runway rule (payback inside runway) assumes no new funding. If the company is about to raise and investors want growth, the board may rationally accept longer paybacks. Make the trade-off explicit rather than applying the rule mechanically.
+""".trim(),
     ),
 ))

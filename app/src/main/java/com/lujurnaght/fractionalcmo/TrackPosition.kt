@@ -28,18 +28,28 @@ Record the exact words. "We were drowning in double bookings" is a homepage head
             QA("The Mom Test's three rules?", "Talk about their life not your idea, ask about specific past events, talk less."),
             QA("The four forces of progress (JTBD)?", "Push of the situation, pull of the new, anxiety of the new, habit of the present."),
             QA("Who to interview?", "Recent wins, losses, and churned customers."),
+            QA("A customer says, 'I'd definitely pay more for better reporting.' How much weight do you give it?", "Almost none — it's an opinion about the future. Ask about the last time reporting cost them something and what they did about it."),
         ),
         example = """
 Bad question: "Would you pay more for automated reminders?"
 Good question: "Walk me through the week you decided to look for new scheduling software."
 Answer: "Two practitioners were booked into the same room twice in one week. A patient walked out. My office manager said she was quitting if we didn't fix it."
 Push: double bookings and staff burnout. That's the message — not "smart scheduling".
+
+Elsewhere — Northline (DTC): switch interviews with ten recent first-time buyers. Push: "My last jacket's zip broke on a trail in the rain." Pull: a friend's Northline jacket had lasted five winters. Anxiety: "Will it fit? Returns are a pain." Habit: "I always bought from the big outdoor store." Result: the homepage led with durability ("built for the long way round" now backed by a 5-year zip guarantee) and a fit finder plus free returns to reduce anxiety. First-order conversion rose 19%.
 """.trim(),
         exercise = Exercise(
             "Write a 6-question switch-interview guide for a recent customer of a company in your niche, with at least one question per force of progress.",
             listOf("Past-event questions, no hypotheticals", "Covers all four forces", "Natural and open", "Would surface usable language"),
         ),
         sources = listOf("Rob Fitzpatrick — The Mom Test", "Bob Moesta — Demand-Side Sales 101", "Clayton Christensen — Competing Against Luck"),
+        breaks = """
+In B2B with a handful of very large customers, six to ten interviews may be your whole customer base — and each relationship is precious. Coordinate with the account owners, keep it short, and don't let research feel like a sales call.
+
+Interviews tell you why people bought; they're weaker at telling you how many people share that reason. Once interviews reveal the patterns, size them with a short survey or with CRM data before betting the positioning on one memorable quote.
+
+And some buyers can't reconstruct their decision honestly — a committee decision, or a choice made by a predecessor. Interview several members of the buying group, and treat any single account's story as one data point.
+""".trim(),
     ),
 
     Lesson("pos1", "Positioning is context", 7, """
@@ -71,6 +81,7 @@ Symptoms of broken positioning: each salesperson pitches differently, long cycle
             QA("Dunford's five components of positioning?", "Competitive alternatives, unique attributes, value, best-fit customers, market category."),
             QA("Dunford's three positioning styles?", "Head to head, big fish small pond, create a new game."),
             QA("Symptoms of broken positioning?", "Inconsistent pitches, long cycles, losing to 'do nothing', price pressure, generic homepage."),
+            QA("Your client's homepage headline would work equally well for its two main competitors. What does that tell you?", "Positioning is broken or unexpressed: the unique attributes and value aren't on the page. Go back to alternatives → attributes → value → best-fit customers."),
         ),
         example = """
 ShiftWell, before: "Smart scheduling software for healthcare." (Head to head with giants.)
@@ -80,6 +91,8 @@ Unique: room-and-practitioner matching; insurance-aware booking.
 Value: no double bookings; 6 hours a week of admin saved per front desk (customer data).
 Best fit: clinics with 5–30 practitioners sharing rooms.
 Category: "scheduling for multi-practitioner clinics".
+
+Elsewhere — Crewline (field-service software): alternatives buyers named were spreadsheets plus a dispatcher, and two big horizontal platforms. Unique: built for commercial HVAC and plumbing jobs (multi-visit maintenance contracts, compliance certificates). Value: 22% fewer missed maintenance visits (customer data). Best fit: commercial contractors with 20–200 technicians. Category: "field-service software for commercial trades" — big fish, small pond against platforms built for residential jobs.
 """.trim(),
         exercise = Exercise(
             "Write Dunford's five components for a company in your niche (real or typical), and state which of the three styles it should use and why.",
@@ -87,6 +100,13 @@ Category: "scheduling for multi-practitioner clinics".
         ),
         template = "positioning",
         sources = listOf("April Dunford — Obviously Awesome", "April Dunford — Sales Pitch"),
+        breaks = """
+If the company already leads a category buyers understand, head-to-head positioning is often right — narrowing to a subsegment would give away ground it already owns. Big fish, small pond is the default for challengers, not leaders.
+
+Positioning work needs real customer evidence. Running Dunford's five components in a workshop without interviews or win/loss data produces the leadership team's beliefs, neatly formatted. If you have no evidence yet, the first output is a hypothesis to test, not a new homepage.
+
+And positioning can't fix a product with no unique attributes. If the honest answer to 'what can we do that alternatives can't?' is 'nothing', the problem belongs to product strategy, and the marketing job is to say so.
+""".trim(),
     ),
 
     Lesson("pos2", "An ICP that actually filters", 5, """
@@ -112,11 +132,14 @@ Then operationalise: a scored target account list, qualifying questions on forms
             QA("Three layers of an ICP?", "Firmographics, situation (triggers), pain."),
             QA("How to derive an ICP from data?", "Compare what the top and bottom customers share on retention, expansion, speed, margin."),
             QA("Why write an anti-ICP?", "It frees sales time and makes forecasts honest."),
+            QA("Sales pushes back: 'If we stop selling to small clinics, we'll miss our number this quarter.' How do you handle the anti-ICP?", "Phase it: route small clinics to self-serve or a lighter motion now, show the win-rate and churn data, and agree a quarter-by-quarter shift — don't switch off revenue overnight."),
         ),
         example = """
 ShiftWell top 20% of customers: 8–25 practitioners, physiotherapy or multi-discipline, an office manager who owns scheduling, previously on shared calendars. Average expansion 140% in year two.
 Bottom 20%: solo or 2-person practices, price-shopping, churn within 9 months.
 ICP: multi-discipline clinics with 5–30 practitioners and an office manager. Anti-ICP: practices under 5 practitioners.
+
+Elsewhere — Northline (DTC): the 'ICP' was a customer segment, not a firmographic: buyers whose first purchase was a technical shell (not a sale item) had a 12-month repeat rate of 46% vs 19% for sale-first buyers. Anti-ICP: discount-code hunters from coupon sites. Action: prospecting creative built around technical pieces and trail use; coupon-site affiliates cut.
 """.trim(),
         exercise = Exercise(
             "Write the ICP and anti-ICP for a company in your niche, with the three layers, and two qualifying questions to put on its demo form.",
@@ -124,6 +147,13 @@ ICP: multi-discipline clinics with 5–30 practitioners and an office manager. A
         ),
         template = "positioning",
         sources = listOf("April Dunford — Obviously Awesome (best-fit customers)", "Geoffrey Moore — Crossing the Chasm (beachhead segment)"),
+        breaks = """
+An ICP built only from current customers inherits the company's past strategy. If the business is deliberately moving upmarket or into a new segment, the best future customers may look nothing like today's top 20%. Use data for the core, and a reasoned hypothesis for the new segment.
+
+With fewer than about 30 customers, 'top 20% vs bottom 20%' compares a handful of accounts — anecdotes, not patterns. Combine the data with interviews and be ready to revise quickly.
+
+And an anti-ICP is a targeting decision, not a rule against ever selling to them. If a poor-fit customer arrives inbound and can be served cheaply (self-serve, partner), take the revenue — just don't spend sales time and marketing money chasing them.
+""".trim(),
     ),
 
     Lesson("pos5", "From positioning to messaging", 6, """
@@ -152,18 +182,28 @@ Every channel should then use the same hierarchy. Consistency is what turns mess
             QA("The messaging hierarchy?", "Value proposition, three pillars, proof, objection handling."),
             QA("Moore's positioning statement?", "For [target] who [need], [product] is a [category] that [benefit]. Unlike [alternative], we [differentiator]."),
             QA("Quick test of a message?", "Show it to five customers and ask them to say what the company does."),
+            QA("Five customers read the new homepage and describe the company five different ways. What next?", "The message isn't landing: simplify to one value proposition in customer language, put proof right under it, and test again before scaling."),
         ),
         example = """
 Value proposition: "No more double bookings for clinics with shared rooms."
 Pillars: (1) Room-and-practitioner matching → zero double bookings. (2) Insurance-aware booking → fewer claim rejections. (3) 1-day setup → live before next Monday.
 Proof: "We went from 9 double bookings a month to none." — Office manager, 14-practitioner physio clinic.
 Homepage headline: "Stop double-booking your treatment rooms."
+
+Elsewhere — Crewline: value proposition "Never miss a maintenance visit on a commercial contract." Pillars: (1) contract-aware scheduling → 22% fewer missed visits; (2) compliance certificates generated on site → audits passed without paper chasing; (3) live in two weeks with your existing job data. Proof: "We used to lose one contract a quarter over missed visits. Not since." — operations director, 85-technician HVAC contractor.
 """.trim(),
         exercise = Exercise(
             "Write a messaging hierarchy for a company in your niche: value proposition, three pillars with proof, one objection answered, and the homepage headline.",
             listOf("Value proposition is specific and outcome-led", "Pillars tied to real differentiators", "Credible proof", "Headline in customer language"),
         ),
         sources = listOf("April Dunford — Sales Pitch", "Geoffrey Moore — Crossing the Chasm", "Donald Miller — Building a StoryBrand"),
+        breaks = """
+Messaging hierarchies can produce copy that's technically correct and emotionally dead. The hierarchy is the internal skeleton; the words on the page still need a writer who can make a tired office manager feel understood.
+
+Testing headlines as ads tests clicks, not understanding or buying. A clickbait-ish headline can win the ad test and lose on the page. Look at downstream conversion, not just click-through.
+
+And in some categories, the buyer and the user hear different messages: the CFO wants cost and risk, the user wants an easier day. One hierarchy can hold both, but the homepage may need a path for each rather than one line for everyone.
+""".trim(),
     ),
 
     Lesson("pos6", "Pricing and packaging are marketing", 6, """
@@ -190,17 +230,27 @@ Change pricing carefully: grandfather existing customers or give long notice, te
             QA("What's a value metric?", "The pricing unit that grows with customer value, so revenue expands as they succeed."),
             QA("Good-better-best design rule?", "Each tier serves a distinct segment; the middle is the obvious choice."),
             QA("Van Westendorp asks about?", "Prices that feel too expensive, too cheap, expensive but acceptable, and a bargain."),
+            QA("A client wants to cut prices 20% to win more deals. What do you check first?", "Win/loss reasons and discounting: are deals lost on price, or on value and fit? Cutting list price rarely fixes a value or targeting problem and drops straight off margin."),
         ),
         example = """
 ShiftWell before: one plan, $450/month flat.
 After: per-practitioner pricing — Essentials $29/practitioner (scheduling), Clinic $45 (rooms + insurance-aware booking, most popular), Group $65 (multi-location, permissions, priority support).
 A 14-practitioner clinic on Clinic: $630/month — more revenue from the best-fit customers, cheaper entry for small ones, and automatic expansion as clinics hire.
+
+Elsewhere — Northline (DTC): instead of discounting, good-better-best within a product line — the Trail shell ($180), the Ridge shell ($260, most popular), the Summit shell ($390, anchor). Bundles (shell + midlayer) lifted AOV from $96 to $121, which moved first-order contribution above zero after ad cost.
 """.trim(),
         exercise = Exercise(
             "For a company in your niche, propose a value metric and three tiers (names, prices, who each is for, the fences), and how you'd test it.",
             listOf("Value metric grows with customer value", "Tiers map to segments", "Sensible fences", "Careful test plan"),
         ),
         sources = listOf("Madhavan Ramanujam & Georg Tacke — Monetizing Innovation", "Patrick Campbell / ProfitWell — pricing research"),
+        breaks = """
+Value-based pricing assumes buyers can perceive the value. In immature categories, or where the outcome is hard to measure, buyers anchor on competitors' prices or on cost. Do the education and proof work first, or price close to the visible alternatives.
+
+Three tiers aren't sacred. Some products are better with one simple price (clarity wins), or with usage-based pricing and no tiers. Choose the structure that matches how customers get value, not a template.
+
+And changing prices for existing customers is a retention decision as much as a pricing one. A well-designed new price list can still cause churn if it's communicated badly. Grandfather, give notice, and tie any increase to delivered value.
+""".trim(),
     ),
 
     Lesson("pos7", "Competing without a feature war", 5, """
@@ -225,6 +275,7 @@ And never trash competitors publicly. It lowers trust. Be precise and fair; let 
             QA("Three layers of the competitive landscape?", "Direct competitors, indirect alternatives, the status quo."),
             QA("What's in a good battlecard?", "When we win/lose, their claims and our answers, landmines, proof."),
             QA("The most valuable competitive intelligence?", "Win/loss interviews with recent buyers."),
+            QA("Win/loss shows 60% of lost deals go to 'no decision'. Where should competitive effort go?", "Into the status quo: sharper cost-of-inaction, a smaller first step, and risk reversal (JOLT) — not more battlecards against named competitors."),
         ),
         example = """
 Battlecard — ShiftWell vs BigScheduler.
@@ -232,12 +283,21 @@ We win: clinics with shared rooms and 5–30 practitioners.
 We lose: single-practitioner practices (they're cheaper) and hospital groups (they integrate with the EHR).
 Their claim: "All-in-one platform." Our answer: "For clinics with shared rooms, the scheduling engine is the product — ask them how they prevent room double bookings."
 Landmine: "Can you show me how two practitioners sharing one room are scheduled?"
+
+Elsewhere — Northline (DTC): the real competitor wasn't another brand, it was 'keep wearing the old jacket'. Battlecard equivalent: content on when a shell actually needs replacing, a repair service that earned trust, and a trade-in credit. Repeat customers from trade-ins became the most loyal segment.
 """.trim(),
         exercise = Exercise(
             "Write a battlecard for a company in your niche against its main competitor: when we win, when we lose, their main claim and our answer, one landmine question.",
             listOf("Honest win/lose conditions", "Sharp answer to their claim", "Effective landmine", "Fair, not trash talk"),
         ),
         sources = listOf("April Dunford — Obviously Awesome", "Matthew Dixon & Ted McKenna — The JOLT Effect (status quo)"),
+        breaks = """
+Sometimes a feature gap really is losing deals — a missing integration that's a hard requirement. Telling sales to 'reframe' won't help; the honest move is to bring the evidence to product and, meanwhile, disqualify those deals early.
+
+Neutral win/loss interviews can be expensive for small companies. Doing them yourself is fine, as long as you're not the person who sold the deal, and you ask about the decision, not the salesperson.
+
+And 'never trash competitors' doesn't mean never compare. In categories where buyers actively compare, an honest comparison page that admits where the competitor is better often wins more trust — and more of the deals you should win.
+""".trim(),
     ),
 
     Lesson("pos3", "Strategy is choosing", 6, """
@@ -268,12 +328,15 @@ CEOs and boards trust a plan they can read in two minutes and argue with. They d
             QA("Rumelt's kernel of strategy?", "Diagnosis, guiding policy, coherent actions."),
             QA("Four marks of bad strategy (Rumelt)?", "Fluff, not facing the challenge, goals mistaken for strategy, bad objectives."),
             QA("The test of a real strategy?", "It says what you will not do."),
+            QA("The CEO's 'strategy' is: grow 50%, launch in two markets, and improve the brand. What's missing?", "A diagnosis and a guiding policy — that's a list of goals. Rumelt's test: what's the challenge, what's the approach, and what will we stop?"),
         ),
         example = """
 Diagnosis: growth is flat because demand comes from clinics too small to afford us, and our message doesn't speak to the clinics that do.
 Guiding policy: become the obvious choice for multi-practitioner clinics with shared rooms.
 Bets: ICP-qualified demand gen (owner: Sara, $20k/q); homepage and sales narrative rebuilt around double bookings (owner: CMO); partner channel with practice-management vendors (owner: CEO, $10k/q).
 Stop: generic Google Ads to "clinic software", the webinar series, the TikTok experiment.
+
+Elsewhere — Crewline (PE): Diagnosis: growth is capped because spend is spread across nine channels and the 40% of new revenue coming from existing customers has no programme. Guiding policy: grow from the installed base and two proven channels, fund it by cutting what doesn't produce pipeline. Bets: installed-base upsell; partner programme; comparison-page SEO. Stop: three trade shows, display, newsletter sponsorships.
 """.trim(),
         exercise = Exercise(
             "Write a one-page strategy for a company in your niche: diagnosis, guiding policy, three bets (owner, budget, metric), what you stop, and checkpoints.",
@@ -281,5 +344,12 @@ Stop: generic Google Ads to "clinic software", the webinar series, the TikTok ex
         ),
         template = "strategy",
         sources = listOf("Richard Rumelt — Good Strategy Bad Strategy", "A.G. Lafley & Roger Martin — Playing to Win"),
+        breaks = """
+In genuinely uncertain situations — a new market, a new category — a confident one-page strategy can be false precision. Use the kernel, but frame the bets as experiments with explicit learning goals and decision dates.
+
+A strategy the leadership team didn't help build is easy to sign and easy to ignore. The one page is the output; the debate that produced it is what makes people follow it. Build it with the CEO and key leaders, not for them.
+
+And 'say what you stop' can be politically impossible in week three. Sometimes you name the stop list now and phase it, starting with what nobody will defend.
+""".trim(),
     ),
 ))

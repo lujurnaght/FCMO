@@ -316,7 +316,7 @@ Executive presence comes from preparation: knowing the numbers better than anyon
 CEO: "Our competitor just launched a podcast. Should we?"
 Owner answer: "Our plan is betting on partner channels because that's where 60% of our best customers came from. A podcast would take about a day a week of Sara's time for probably a year before it moves pipeline. I'd say not now — let's revisit at the Q3 review if partner pipeline is on track."
 
-Elsewhere — Northline (DTC): "brand awareness grew" became "new-customer contribution margin went from −$6 to +$4 per first order, because AOV rose with bundles and we stopped paying to re-acquire existing customers". Same ownership principle; the revenue language in DTC is contribution per customer and repeat rate.
+Elsewhere — Northline (DTC): "brand awareness grew" became "new-customer contribution margin went from about −$6 to about +$8 per first order, because AOV rose with bundles and we stopped paying to re-acquire existing customers". Same ownership principle; the revenue language in DTC is contribution per customer and repeat rate.
 """.trim(),
         exercise = Exercise(
             "Your client's CEO says marketing is the problem, but your data shows sales takes two days to follow up on demo requests. Write what you'd say to the CEO.",
