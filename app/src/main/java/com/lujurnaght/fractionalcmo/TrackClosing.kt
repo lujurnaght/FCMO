@@ -288,6 +288,68 @@ And 'free consulting' is fine in small doses when it's strategic: a workshop for
 """.trim(),
     ),
 
+    Lesson("clo13", "Bake-offs, RFPs and requests for free plans", 8, """
+Sooner or later a good prospect will say: "We're talking to two other fractionals. Could you each send us a 90-day plan?" Or a PE-backed company will send a request for proposal. Or the leadership team will ask you to "come and present your approach". How you respond decides your margin and your positioning for years.
+
+Why free plans are a bad trade for both sides:
+- A plan written without diagnosis is a guess. The prospect judges guesses on polish, not accuracy — so the most confident guess wins, not the best operator.
+- Your thinking is the product. Give it away in a pitch and the prospect may simply use it, or hand it to a cheaper executor.
+- It trains the market to expect free work, and it costs you days you could spend on paying clients or real prospects.
+
+Blair Enns's position in The Win Without Pitching Manifesto is the professional's default: no free strategy. That doesn't mean refusing to compete. It means competing on terms that show how you work.
+
+What to offer instead:
+- A short conversation with the decision-makers, where you ask the questions you'd ask in week one. The quality of your questions is the best demonstration you can give.
+- Evidence from similar work: a case study with numbers, a reference call with a client who had the same problem, your benchmark data on companies like theirs.
+- A paid first step: the diagnostic. "I won't guess at your plan, but in three weeks I can give you one we'd both defend — and if you choose someone else to run it, it's yours to keep."
+- If you must show thinking: one reframe and the three areas you'd examine, never the prescription.
+
+Formal RFPs. Qualify them hard. Ask: Who wrote the requirements, and can I speak to them? How many firms are invited? Is there an incumbent? How will the decision be made, and by whom? An RFP with no access to the people deciding, five or more bidders and a favoured incumbent is usually a price-comparison exercise you'll lose. Answer the ones where you've spoken to the buyer before it was issued, or where the requirements clearly fit your niche — and decline the rest politely.
+
+When an AI agent runs the process. Procurement teams increasingly use AI to issue questionnaires, compare responses and even negotiate. Make your response easy to parse accurately: answer each requirement directly, state prices and terms plainly, and attach proof the agent can check (references, case studies with numbers). But insist on a human conversation before the decision: a fractional CMO is a judgment hire, and you shouldn't be chosen — or rejected — by a scoring sheet alone.
+
+When to walk away: the buyer won't let you speak to decision-makers; they want a full plan free; the lowest price clearly wins; or they've already chosen and need comparison quotes. Saying "I don't think I'm the right fit for this process" is a strong position, and buyers often come back.
+""".trim(),
+        listOf(
+            "Never write a free plan; demonstrate your thinking through questions, proof and a paid diagnostic.",
+            "Qualify every RFP: access to deciders, number of bidders, incumbent, decision process.",
+            "Make AI-run processes easy to parse, but insist on a human conversation before the decision.",
+        ),
+        listOf(
+            QA("A founder asks you and two other fractionals to each send a 90-day plan, free, by Friday. What do you reply?", "Decline the free plan and offer a better test: an hour with the leadership team where you ask the questions you'd ask in week one, a reference call with a similar client, and a paid three-week diagnostic that produces a plan they keep either way."),
+            QA("An RFP arrives from a PE-backed company: seven bidders, no contact allowed before submission, and a scoring matrix weighted 50% on price. Bid?", "Usually not. No access to the people deciding, seven bidders and a price-heavy matrix make it a comparison exercise. Decline politely, ask to be considered for future work, and send a relevant case study to the operating partner."),
+            QA("The leadership team asks you to 'present your approach' for an hour. How do you use the time?", "Make it a working session, not a pitch: ten minutes on how you work and proof, then forty minutes of diagnostic questions with them, ending with what you'd examine in the paid diagnostic. They see your thinking without getting the prescription."),
+            QA("A procurement AI sends a 60-question questionnaire and says a shortlist will be generated automatically. What do you do?", "Answer precisely and parseably — direct answers, plain prices and terms, checkable proof — and ask, in the response and through any human contact you have, for a conversation with the decision-maker before the shortlist is final. Don't let a scoring sheet be the only judge of a judgment hire."),
+            QA("You lost a bake-off to a fractional who sent a 20-page free plan. The founder calls three months later: 'it isn't working'. What do you do?", "Don't gloat or critique the other plan. Offer the diagnostic: 'Let's find out why before changing direction again.' Lost bake-offs often come back once the guess meets reality."),
+        ),
+        example = """
+A request from a clinic-software company: "We're seeing three fractionals. Please send your 90-day plan and fee by Friday."
+
+Reply: "Thanks for thinking of me. I don't write plans before I've diagnosed the problem — a plan built on guesses would be the wrong thing to judge any of us on. Here's what I'd suggest instead: an hour on Thursday with you and your head of sales, where I'll ask the questions I'd ask in week one; a call with Maya at ShiftWell, who had the same stall last year; and, if it feels right, a three-week diagnostic for $6,000 that gives you a plan you keep whoever runs it."
+
+Outcome: one competitor sent a polished 18-page plan; the other declined. The founder took the Thursday session, said the questions about win rate by clinic size were "the first time anyone asked the right thing", and bought the diagnostic. It converted to a retainer.
+
+Elsewhere — an RFP from a PE-backed services firm with five bidders and no access to the CEO. The fractional declined with a short note and a relevant case study to the operating partner. Four months later the operating partner called directly about a different portfolio company.
+""".trim(),
+        exercise = Exercise(
+            "A good prospect asks you and two others for a free 90-day plan. Write your reply (under 150 words): how you decline the free plan, what you offer instead, and the paid first step. Then list your four questions for qualifying any RFP.",
+            listOf("Declines without losing the prospect", "Offers a stronger demonstration of thinking", "Clear paid next step", "Sharp RFP qualification questions"),
+        ),
+        template = "proposal",
+        sources = listOf("Blair Enns — The Win Without Pitching Manifesto", "David C. Baker — The Business of Expertise", "Alan Weiss — Million Dollar Consulting"),
+        withAi = """
+Expect more procurement run by AI: questionnaires issued, answers scored and shortlists drafted automatically. Keep an up-to-date answer library — your method, case studies with numbers, terms, insurance, data and AI-use policies — so you can respond accurately in an hour, and use an agent to draft the first pass. Then spend your effort on getting a human conversation with whoever decides.
+""".trim(),
+        checked = "2026-12-12",
+        breaks = """
+In some markets — government, large enterprises, regulated sectors — formal tenders are the only way in, and declining them means never working there. If that's your niche, learn the process properly: pre-tender relationships, compliance with every requirement, and pricing that survives a scoring matrix.
+
+Early in your practice, when you have little proof, a short paid or unpaid working session can be the best way to show your thinking. Keep it bounded — a session, not a plan — and stop once you have case studies.
+
+And occasionally a free plan does win a great client. That isn't a reason to make it your method: count the free plans that didn't.
+""".trim(),
+    ),
+
     Lesson("clo7", "Selling the diagnostic", 6, """
 The diagnostic is easier to sell than a retainer because it's a small, safe decision. Your job on the call is to make it the obvious next step.
 

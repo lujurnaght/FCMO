@@ -108,6 +108,7 @@ Elsewhere — a PE workflow: "channel P&L builder". Inputs: 24 months of spend e
             "Design one agent workflow you'd use with clients in your niche: inputs, steps, output, review checklist, and the time it saves.",
             listOf("Valuable use case", "Clear inputs and outputs", "Real review step", "Realistic time saving"),
         ),
+        template = "agentspec",
         sources = listOf("BCG — How CMOs are Moving Agentic Marketing from Illusion to Reality (2026)", "Salesforce — State of Marketing, 10th edition", "Supermetrics — 2026 Marketing Data Report"),
         checked = "2026-12-12",
         breaks = """

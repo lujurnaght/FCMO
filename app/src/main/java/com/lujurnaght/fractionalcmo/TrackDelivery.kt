@@ -39,6 +39,7 @@ Elsewhere — managing up in a PE-backed company means two principals: the CEO a
             "Write next week's one-to-one agenda for a CEO client in your niche, including one decision with your recommendation and one risk.",
             listOf("Concise and prioritised", "Clear recommendation", "Risk with mitigation", "Revenue language"),
         ),
+        template = "renewal",
         sources = listOf("Michael Watkins — The First 90 Days (managing up)"),
         withAi = """
 CEOs increasingly get AI-generated advice on marketing — sometimes contradicting yours. Don't compete with it; use it. Invite the CEO to share what the AI said, and show where it's right, where it's generic, and why your recommendation fits their company.
@@ -308,6 +309,7 @@ Elsewhere — PE exit: at Crewline, the planned end of the engagement was the sa
             "Your client hit the goals you set. Write the quarterly review proposal: the next goal, an expansion offer, and the exit path.",
             listOf("Fresh, ambitious goal", "Expansion tied to value", "Graceful exit plan", "Commercially sound"),
         ),
+        template = "handover",
         sources = listOf("Alan Weiss — Million Dollar Consulting"),
         withAi = """
 Clients may wonder whether AI tools can replace you after the plan is installed. Make the handover include the agent workflows and the people who run them — and step down to advisory where judgment is still needed. A clean handover builds the referral.
@@ -393,7 +395,7 @@ Decision needed by Friday."
             "Take a real (or realistic) recommendation for a company in your niche and write it as a one-page memo to the CEO: answer first, SCQA opening, three MECE supporting points with evidence, the ask, the money, your confidence and the options you rejected.",
             listOf("Answer first, clearly stated", "Distinct, complete supporting points with evidence", "Ask, money, confidence and options covered", "Plain, concise executive writing"),
         ),
-        template = "board",
+        template = "memo",
         sources = listOf("Barbara Minto — The Pyramid Principle", "Amazon — the narrative memo practice (described in Colin Bryar & Bill Carr, Working Backwards)", "William Zinsser — On Writing Well"),
         withAi = """
 AI can tighten a memo and check its structure, but it can also produce fluent documents that say nothing. Write the answer and evidence yourself; use AI to cut and check. Executives will increasingly value writing that's clearly the product of a person's judgment.

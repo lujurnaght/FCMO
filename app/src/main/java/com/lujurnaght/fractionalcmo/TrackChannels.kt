@@ -565,4 +565,61 @@ Testing can become a way to avoid decisions. Some choices — positioning, prici
 And a testing culture needs psychological safety. If failed tests get people blamed, teams test only safe things. Celebrate well-designed failures in the log.
 """.trim(),
     ),
+
+    Lesson("ch9", "Owned channels and marketplaces for DTC brands", 8, """
+For direct-to-consumer brands, the channels that decide profit are often not the ones that get the attention. Paid social buys the first order; owned channels and marketplaces decide whether the business makes money.
+
+Owned audiences — email, SMS, the app, the community — are the cheapest repeat-revenue channels a DTC brand has. They work when:
+- Capture happens early and honestly: a reason to sign up (fit guide, care tips, early access) on the site and in the parcel, with clear consent for SMS.
+- Flows do the work: welcome, browse and cart abandonment, post-purchase care, replenishment where it fits, win-back (see the lifecycle lesson).
+- Frequency is earned: send campaigns people want, measure revenue and unsubscribes per recipient against a holdout, and don't train customers to wait for discounts.
+- Deliverability is protected: the Gmail, Yahoo and Outlook sender rules (authentication, one-click unsubscribe, complaints under 0.3%) apply fully to consumer email.
+
+Marketplaces — Amazon above all, plus retailers' own marketplaces — are where many buyers start a product search. They bring demand you can't get elsewhere and take a large share in return: referral fees, fulfilment fees and, increasingly, advertising to be seen at all. Decide deliberately:
+- Which products: often the hero products and accessories that win on search, not the whole range.
+- Which role: a profitable channel in its own right, or a discovery channel that you accept at thin margin. Know which, by product.
+- Price and brand control: one price across channels, a complete and accurate listing (brand store, specs, images, reviews), and a plan for unauthorised resellers.
+- Contribution after all marketplace fees and advertising, per unit — not revenue.
+
+Retail media — ads sold by retailers and marketplaces on their own sites and apps — has become one of the largest ad channels. It's close to the purchase and measurable, but it's activation, and platforms grade their own homework. Hold it to the same standards as paid social: contribution per order and incrementality tests where you can.
+
+Wholesale and physical retail can build reach no online channel matches, at the cost of margin and control. For most DTC brands, the question isn't "direct or not" but which mix of direct, marketplace and wholesale gives the best contribution and the most new customers.
+
+The trap to avoid: a growing share of revenue from one platform you don't control. If Amazon or one retailer is more than a third of revenue, a change in their fees or algorithm becomes your crisis.
+""".trim(),
+        listOf(
+            "Build owned audiences early and measure them per recipient against a holdout.",
+            "Choose marketplace products and their role deliberately; judge them on contribution after fees and ads.",
+            "Keep any single platform below about a third of revenue.",
+        ),
+        listOf(
+            QA("Northline's email list is 60,000 but email brings only 6% of revenue. Where do you look first?", "At the flows and capture: welcome, post-purchase and win-back flows likely missing or weak, and sign-up asked for too late. Fix the flows before adding campaigns; measure revenue per recipient against a holdout."),
+            QA("Amazon sales of Northline's best jacket grow 40%, but contribution per unit after referral, fulfilment and ad fees is $4. Keep going?", "Only if it's a deliberate discovery channel bringing new customers who later buy direct — check with post-purchase surveys and brand-search trends. Otherwise raise the price, cut ad spend there, or list only accessories and let the hero sell direct."),
+            QA("The retail media account manager reports a 6× ROAS on sponsored listings. What do you ask for?", "Contribution per order after all fees, the share of sales from people already searching for Northline by name, and a test that pauses some campaigns to measure what's truly incremental."),
+            QA("45% of a DTC client's revenue now comes through one marketplace. What do you tell the CEO?", "That a fee or algorithm change there is now a company-level risk. Build owned audiences and direct demand, add a second channel, and set a target to bring any single platform below about a third over the next year."),
+        ),
+        example = """
+Northline, channel review:
+- Owned: 58,000 email subscribers, 9,000 SMS. Email at 7% of revenue, mostly discount campaigns. Rebuilt flows (welcome with fit guide, care guide on day 3, review request on day 21, win-back at 120 days); campaigns cut from three a week to one; discounts limited to win-back. Twelve months later email is 18% of revenue at a higher margin, with a 10% holdout confirming the lift.
+- Marketplace: only the two best-selling jackets and accessories listed; price matched to the site; brand store with full specs and the 5-year zip guarantee. Contribution after fees and ads: $11 per jacket — accepted as a discovery channel because a third of post-purchase survey respondents who bought direct later said they first saw Northline on Amazon.
+- Retail media: sponsored listings on branded searches cut by half after a two-week pause showed most of those sales came anyway.
+- Concentration: no platform above 25% of revenue.
+""".trim(),
+        exercise = Exercise(
+            "For a DTC brand in your niche, review owned channels, marketplaces, retail media and wholesale: what each contributes per order after fees, the role each should play, the concentration risk, and the three changes you'd make first.",
+            listOf("Contribution-based view of each channel", "Deliberate role for marketplaces", "Owned audiences measured properly", "Concentration risk addressed"),
+        ),
+        sources = listOf("Klaviyo — email and SMS benchmarks", "Amazon Seller Central — fee schedules", "Les Binet & Peter Field — The Long and the Short of It (activation vs brand)"),
+        withAi = """
+Marketplaces and retailers are adding AI shopping assistants that answer product questions from listings, reviews and Q&A — so a complete, accurate listing is now what the assistant reads, not just what the shopper sees. Use agents to audit listings across channels for missing specs and inconsistent claims monthly, and to draft flow variants for your owned channels; test both against holdouts.
+""".trim(),
+        checked = "2026-12-12",
+        breaks = """
+For some products — commodities, replenishables, low-price items — the marketplace is the market, and selling direct is the expensive niche channel. There, the job is to win on the marketplace profitably, not to pull customers away from it.
+
+SMS consent rules are strict in many countries (in the US, the TCPA and state laws; in the EU and UK, prior consent). A consent shortcut can cost more than the channel earns.
+
+And owned channels can be over-mined. Sending more often lifts revenue for a few weeks and then raises unsubscribes and complaints. Measure per recipient over months, not per send.
+""".trim(),
+    ),
 ))

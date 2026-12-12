@@ -807,4 +807,114 @@ VC and PE partners are protective of their founders' time. One poor engagement f
 And referral engines take years to compound. In year one, don't wait for referrals; build them alongside outreach and content.
 """.trim(),
     ),
+
+    Lesson("pip12", "Proof and references as a system", 8, """
+Buyers increasingly can't tell who's good. Every fractional's website says the same things, AI can produce polished case studies for anyone, and Forrester expects vendors whose claims can't be verified to lose deals. Proof you can verify is becoming the scarcest asset in your marketing. Build it deliberately, from day one of every engagement.
+
+The proof system has four parts:
+1. Baselines. Record the numbers on day one of every engagement — pipeline by source, conversion rates, CAC, win rate — with the client's agreement on the definitions. Every claim you make later depends on them.
+2. Permissions. Put a clause in your agreement asking for permission to describe the work: named, anonymised, or not at all. Most clients agree to anonymised use; many agree to more after a win.
+3. Assets. For each engagement, aim to leave with at least one of: a case study with numbers, a short quote, a reference willing to take calls, a metric you can add to your benchmark.
+4. A reference bench. A list of clients willing to speak to prospects, tracked like a pipeline: who, which situation they can speak to, when last asked, and how they prefer to be contacted.
+
+Case studies under NDA. Many clients, especially PE-backed ones, won't let you name them. Anonymise properly — industry, size band, situation — and keep the numbers. Get the client to approve the wording in writing. "Field-service software, PE-backed, $20–25M revenue" is credible; "a leading company" is not.
+
+References are the strongest proof you have. PE operating partners and experienced founders call references before hiring a fractional, and they ask hard questions. Prepare your references: tell them who will call, what the prospect is worried about, and which part of your work is relevant. Never script them. Don't over-use your best ones — rotate, and thank them every time.
+
+Make proof checkable. Numbers with a time frame and a source ("demo-to-opportunity rate 30% → 40% in 90 days, from the CRM"), named clients where you can, references on request, and third-party traces of your work (talks, published benchmarks, clients' public results). An AI assistant summarising you, or a buyer's agent comparing you with others, should be able to find the same facts everywhere.
+
+Protect your name. As AI makes impersonation easy, check occasionally what appears under your name — fake profiles, made-up testimonials, AI summaries with invented claims — and correct it. Never let anyone, including your own tools, publish a testimonial you can't trace to a real person who approved it.
+""".trim(),
+        listOf(
+            "Record baselines and ask for case-study permission in every agreement.",
+            "Leave each engagement with at least one asset: case study, quote, reference or benchmark data.",
+            "Track your reference bench like a pipeline; prepare references, never script them.",
+        ),
+        listOf(
+            QA("A PE operating partner asks for two references 'who'll tell me what went wrong'. You have one happy client who'd say only nice things. What do you do?", "Offer a reference who can speak honestly about a difficulty — a missed quarter and how you handled it — and brief them on what the operating partner wants to know. Experienced buyers distrust spotless references; a credible account of a problem handled well is stronger."),
+            QA("Your best result came from a client who won't be named. How do you use it?", "Anonymise properly — industry, size band, situation — keep the real numbers and time frame, and get the wording approved in writing. Offer a reference call on request if the client will take one."),
+            QA("A prospect's AI assistant summarises you as 'a marketing consultant with generic experience'. What do you fix?", "Make proof consistent and checkable everywhere: the same niche sentence, case studies with numbers and time frames, named clients where allowed, and third-party traces (talks, published benchmarks). Assistants repeat what they can find and verify."),
+            QA("You realise you have no baseline for a client you've worked with for eight months. What now?", "Reconstruct it from data the client can verify (CRM history, finance figures), agree it with them, and use it carefully. Then add a day-one baseline and a permissions clause to every future agreement."),
+            QA("Your top reference has taken six calls this quarter. A big prospect wants to speak to her. What do you do?", "Ask her first, tell her it's an important one, and from now on rotate references by situation. Track asks in your reference bench so no client carries all the load — and thank her properly."),
+        ),
+        example = """
+Dana's proof system after two years:
+- Every agreement has a baseline schedule (eight numbers with definitions) and a permissions clause: named, anonymised or private — the client chooses, and can upgrade later.
+- Assets: 9 case studies (3 named, 6 anonymised and approved), 14 short quotes, a reference bench of 7 clients tagged by situation (stalled after founder-led sales; PE first 100 days; pricing reset), and 22 companies' data in her benchmark.
+- Reference rules: no reference used more than twice a quarter; each gets a two-line brief before a call; each gets a handwritten thank-you and, once a year, a useful benchmark for their own company.
+Result: in the last year, references were requested in 11 of 14 late-stage deals; she won 9. A PE operating partner told her the reference call — a client describing a quarter she missed and how she recovered it — was the reason he hired her.
+""".trim(),
+        exercise = Exercise(
+            "Design your proof system: the baseline numbers you'll record at every kickoff, your permissions clause, the assets you'll aim to leave each engagement with, and how you'll run your reference bench. Then write one anonymised case study (under 150 words) from real or realistic work.",
+            listOf("Baselines and permissions defined", "Clear asset target per engagement", "Reference bench managed fairly", "Case study credible and checkable"),
+        ),
+        template = "case",
+        sources = listOf("Forrester — Predictions 2027: B2B go-to-market (verifiable claims)", "David C. Baker — The Business of Expertise", "Alan Weiss — Million Dollar Consulting"),
+        withAi = """
+AI makes polished case studies and testimonials free to fake, which is exactly why checkable proof gains value. Use agents to draft case studies from your notes and to watch what's published under your name; never let one invent or polish a client's words. A quote is only usable if a real person approved it.
+""".trim(),
+        checked = "2026-12-12",
+        breaks = """
+Some clients forbid any mention at all, and in some sectors (healthcare, defence, finance) even anonymised details can identify them. Respect it fully; your reputation for discretion is proof too.
+
+Early in your practice you may have little to show. Use proof from previous roles (with care about confidentiality), a well-documented diagnostic, or a small discounted engagement in exchange for a named case study — once.
+
+And proof doesn't replace fit. A strong case study from the wrong industry can hurt as much as it helps; match proof to the prospect's situation.
+""".trim(),
+    ),
+
+    Lesson("pip13", "Marketplaces, firms and white-label work", 7, """
+Not all clients come from your own pipeline. Three other routes can fill gaps or build a practice — each with a price.
+
+Fractional marketplaces (Go Fractional, MarketerHire, Toptal and others) match companies with vetted executives. Some take a share from inside your rate, others add a margin on top that the client pays; fees are often unpublished, and one 2026 analysis put marketplace markups at 20–60% of the executive's rate. They can bring early clients and a steady flow of opportunities, but you compete in a list, often on rate, and the platform owns the relationship's terms.
+
+Fractional firms (Chief Outsiders, for example) put a bench of executives behind one brand and methodology. You get their brand, leads, playbooks and peers; they take a share of billings and often require their method and their contracts. Good for operators who want to deliver, not sell — less good for building your own name.
+
+White-label and subcontracting: agencies, consultancies and PE operating teams sometimes need senior marketing strategy delivered under their name. It can be well-paid, steady work. You trade visibility — the client may never know you exist — and you need clear terms on who owns the relationship.
+
+What to check before signing any of them:
+- Economics: what the client pays, what you receive, and whether the fee continues for the life of the engagement.
+- Non-compete and non-solicitation clauses: can you work with that client directly later, and for how long are you barred? Some clauses quietly cover the client's whole sector.
+- Ownership of the relationship and the work: whose client is it, who can use the case study, who owns materials you create.
+- Positioning effects: being listed beside 200 other CMOs on a rate card makes you look like a commodity. Being a firm partner makes you look like part of a firm.
+- Quality control: who is accountable if the client is unhappy, and how disputes are handled.
+
+How top fractionals use them: as a supplement, not the engine. A marketplace can fill a gap year or test a new niche; a firm can be the right home for someone who hates selling; white-label work can fund a quiet quarter. But the practice you own — your niche, your proof, your referrals — is what lets you set your price and choose your clients.
+""".trim(),
+        listOf(
+            "Know the full economics: what the client pays, what you keep, and for how long.",
+            "Read non-compete, non-solicit and ownership clauses before signing anything.",
+            "Use platforms and white-label work to supplement your own pipeline, not replace it.",
+        ),
+        listOf(
+            QA("A marketplace offers you a $12k-a-month client. You learn the client pays $16.8k. The platform's share continues for the engagement's life. Take it?", "Maybe — if you need the client and the work builds your niche. But know you're 40% more expensive than you look to the client, which hurts renewals and price comparisons. Ask whether the fee ends after a period, and keep building direct pipeline."),
+            QA("A fractional firm offers leads, a brand and a playbook for 35% of billings, plus a two-year non-compete covering 'any client in the healthcare sector'. Your niche is clinic software. What do you do?", "Negotiate or decline. The sector-wide non-compete would block your own niche for two years after leaving. Ask to limit it to the firm's actual clients, for a shorter period."),
+            QA("An agency wants you to deliver strategy under its name for three of its clients at $8k each. What must you agree first?", "Who owns the client relationship and for how long you can't work with them directly; whether you can describe the work (even anonymously); who's accountable if the client is unhappy; and payment terms independent of the agency's own cash flow."),
+            QA("Most of your clients come through a marketplace and you compete mainly on rate. What's the risk, and what do you do?", "You're priced as a commodity and depend on one channel you don't control. Keep the marketplace while you build your own niche, proof and referrals, and move toward direct clients at your own price."),
+        ),
+        example = """
+A first-year fractional with savings for six months and no network in her new niche:
+- Months 1–6: joined one marketplace; won two clients at $8k a month each (clients paid more). Read the agreement first: no non-compete beyond those clients, platform share ends after 12 months.
+- In parallel: built her niche newsletter, collected baselines and permissions, asked both clients for introductions at their first win.
+- Month 9: first direct client at $11k from a referral; month 14: the first marketplace client continued directly once the platform's term ended, at $10k.
+- Year two: one white-label engagement for a PE operating team, at $9k a month for six months, with permission to describe the work anonymously.
+By month 18, 80% of her income came from direct clients at higher rates; the marketplace had done its job as a bridge.
+""".trim(),
+        exercise = Exercise(
+            "Evaluate one marketplace, firm or white-label offer (real or realistic): the full economics for you and the client, the restrictive clauses, the effect on your positioning, and your decision — including what you'd negotiate and how it fits with your own pipeline.",
+            listOf("Economics understood from both sides", "Clauses read and risks named", "Positioning effect considered", "Decision fits a long-term plan"),
+        ),
+        sources = listOf("Go Fractional — 2026 State of Fractional Work", "David C. Baker — The Business of Expertise", "Alan Weiss — Million Dollar Consulting"),
+        withAi = """
+Have an agent read every platform and firm agreement and list the clauses that restrict you — non-competes, non-solicits, ownership, fee duration, sector definitions — in plain language before you sign. It's no substitute for a lawyer on anything unusual, but it catches the sector-wide non-compete buried on page eleven.
+""".trim(),
+        checked = "2026-12-12",
+        breaks = """
+For some operators, a firm is the right permanent home: they want to deliver great work, have peers and a method, and never sell. That's a legitimate choice, not a failure to build a practice.
+
+Marketplace fees aren't always bad value. If a platform brings well-qualified clients you'd never reach, its share can be cheaper than your own cost of acquiring them. Compare it with what your own pipeline costs in time.
+
+And non-compete law varies widely — some places restrict or ban them for independent contractors; others enforce them. Get local advice before relying on, or fearing, a clause.
+""".trim(),
+    ),
 ))

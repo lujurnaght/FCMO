@@ -298,6 +298,7 @@ A test: a second field-service software company approaches you while you work wi
             "Write your conflicts and confidentiality policy (one page): your definition of a direct competitor, your rule (exclusivity or consent), how you handle data and AI tools, benchmarks, case studies and referral fees — and apply it to one realistic conflict.",
             listOf("Clear, narrow competitor definition", "Explicit rule and disclosure", "Practical data safeguards including AI tools", "Sound application to a real case"),
         ),
+        template = "conflicts",
         sources = listOf("David C. Baker — The Business of Expertise (specialisation and conflicts)", "David Maister, Charles Green & Robert Galford — The Trusted Advisor"),
         withAi = """
 AI tools are a new confidentiality risk: client data pasted into the wrong tool can leak or train models. Separate AI workspaces per client, use tools with appropriate data terms, and put your AI data rules in your conflicts and confidentiality policy.
@@ -308,6 +309,63 @@ In very small niches, strict exclusivity can starve your practice — there may 
 Some clients will ask for broad non-compete clauses ("you can't work for anyone in our industry for two years"). Accepting them can end your specialist practice. Negotiate narrow definitions and short periods, or price the exclusivity explicitly.
 
 Legal obligations around confidentiality and data protection depend on your contracts and local law. This lesson gives sensible practice, not legal advice; have a lawyer review your standard contract once, and whenever a client demands unusual terms.
+""".trim(),
+    ),
+
+    Lesson("sc6", "Your offer when agents do the work", 8, """
+Clients now ask a new question: "If AI does most of the production, why does this cost the same?" Answer it before they ask, by changing how you price, what you promise and how you protect yourself.
+
+Price the outcome and the accountability, not the hours. If your fee was ever justified by the volume of work you or your team produced, that justification is eroding — agents produce plans, content and analysis cheaply. What clients still pay for is the result, the judgment that chose it, and someone accountable for it. Concretely:
+- Retainers framed around responsibilities and outcomes (owning the plan and the pipeline number, leading the team and agents), not days or deliverables.
+- A visible agent layer as part of the offer: "you get my judgment plus an agent-run engine that would take a team of three". Share the efficiency — faster diagnosis, more frequent insight — rather than cutting price.
+- Where you can measure it fairly, a performance component tied to what you move (see the upside lesson).
+
+The answer to "your hours are cheaper now": "Yes — and you're getting more for the same fee: weekly insight instead of monthly, a diagnostic in two weeks instead of four, and the same person accountable for the number. What you pay for was never my typing."
+
+Know the new competitors. AI-native agencies and "agentic fractional" offers sell agent-run marketing at low monthly prices. They'll beat you on output per dollar. Position against them on what they don't do: strategy grounded in a diagnosis, the CEO relationship, leading people, and owning a number. Some clients only need output — let them go. Others will hire both: an AI-native agency for production and you to direct it.
+
+Protect yourself contractually:
+- AI use: say in your agreement which AI tools you'll use on client work, what client data may go into them, and that the client consents. Many clients now require it.
+- Liability: AI-assisted work can still be wrong — an invented statistic in a board deck, a non-compliant claim in an ad. Keep a liability cap, check your professional indemnity (errors and omissions) insurance covers AI-assisted work, and keep a human review step on anything external.
+- IP: AI-generated material may not be protected by copyright; agree what the client owns and what remains your method.
+
+Keep re-scoring your exposure. Use the 'Your offer vs AI' screen in Field each quarter: which of your tasks can agents already do, and are you moving your time toward the parts they can't?
+""".trim(),
+        listOf(
+            "Price outcomes and accountability; show the agent layer as more value, not lower cost.",
+            "Position against AI-native agencies on diagnosis, leadership and owning the number.",
+            "Put AI use, data consent, liability and insurance in every agreement.",
+        ),
+        listOf(
+            QA("A client says at renewal: 'You use AI for most of the work now — we'd like 30% off.' What do you say?", "Agree the work changed and show what they gained: faster diagnosis, weekly insight, a larger engine for the same fee, and the same person accountable for the number. Offer a narrower scope at a lower fee if they want it — but don't cut the price for the same responsibility."),
+            QA("An AI-native agency offers your prospect 'a full marketing team of agents' for $4,000 a month. How do you position?", "Don't compete on output. Show what the agency won't do: diagnose the real problem, own the plan and the pipeline number, lead the people and hold the agency itself to account. Offer to direct them — some clients should hire both."),
+            QA("Your agent-drafted board slide included a market-size figure the agent invented. The CEO used it. What should have prevented it, and what do you do now?", "A human review step on anything external, with sources checked. Now: tell the CEO immediately, correct the figure, explain the fix to your process — and check your indemnity insurance and liability cap would have covered a worse case."),
+            QA("A new client's contract says nothing about AI. What do you add?", "Which AI tools you'll use, what client data may go into them (with vendor data terms), the client's consent, a human review step for external material, ownership of outputs versus your method, and your liability cap."),
+        ),
+        example = """
+Dana's renewal conversation, month 12 at a clinic-software client:
+CEO: "Half of what you deliver seems to come from your agents. Should we be paying less?"
+Dana: "You're getting more, not less. Last year a diagnostic took four weeks; now it's two. You get a weekly insight report instead of a monthly one, and your marketer and agency are directed by a workflow I built and run. The price is for owning the pipeline number and the decisions — that hasn't changed. If you'd prefer, I can step back to advisory at $5k and hand the engine to your team; here's what that would look like."
+The CEO renewed at the same fee, with a modest increase in scope.
+
+Her updated contract (after taking legal advice): an AI-use schedule naming the tools and the data allowed in each; client consent; a human-review rule for anything external; liability capped at three months' fees; and confirmation that her professional indemnity policy covers AI-assisted work.
+""".trim(),
+        exercise = Exercise(
+            "Rewrite your offer for a market where agents do most production: how you price and describe it, your answer to 'your hours are cheaper now', how you'd position against an AI-native agency, and the AI clauses you'll add to your agreement.",
+            listOf("Priced on outcomes and accountability", "Credible answer to the price question", "Clear positioning against AI-native offers", "Contract protections complete"),
+        ),
+        template = "offer",
+        sources = listOf("Ron Baker — Implementing Value Pricing", "Blair Enns — Pricing Creativity", "US Copyright Office — Copyright and Artificial Intelligence, Part 2: Copyrightability (2025)"),
+        withAi = """
+This lesson is the agent question applied to your own business. Run your own practice the way you advise clients to: document every agent workflow you use on client work, measure the time it saves, and decide each quarter whether to turn that time into more clients, a higher price or ownership positions — deliberately, not by drift.
+""".trim(),
+        checked = "2026-12-12",
+        breaks = """
+Some clients genuinely only need production, and an AI-native agency is the better buy for them. Say so; it earns trust and referrals.
+
+Insurance and legal positions on AI-assisted professional work are still settling and vary by country and insurer. Ask your broker directly, in writing, whether AI-assisted work is covered, and review it each year.
+
+And if your offer really was mostly production — reports, decks, campaigns — the honest answer to the price question may be that the old fee no longer fits. Rebuild the offer around judgment and accountability before a client does it for you.
 """.trim(),
     ),
 ))

@@ -48,6 +48,7 @@ After three years: about a quarter of her income comes from things she owns, and
             "Write your three-year ownership plan: which of the five positions you'll build, in what order, the time and money you'll commit each year, what you'll protect in your practice, and how you'll know it's working.",
             listOf("Deliberate sequence across positions", "Realistic commitment of time and money", "Practice protected", "Clear measures of progress"),
         ),
+        template = "ownership",
         sources = listOf("Naval Ravikant — writing on leverage and ownership (How to Get Rich)", "Morgan Housel — The Psychology of Money", "Erik Brynjolfsson & Andrew McAfee — The Second Machine Age"),
         checked = "2026-12-12",
         breaks = """
@@ -111,7 +112,7 @@ Total cash at risk: $20,000 plus fees she gave up (about $30,000). She expects m
             "Design your equity approach: where your stakes will come from, your selection criteria, how many positions you aim for and how you'll size them, the terms you'll insist on, and how you'll track them.",
             listOf("Clear sources and selection criteria", "Portfolio sizing that survives losses", "Key terms understood", "Tracking and conflict handling"),
         ),
-        template = "proposal",
+        template = "equity",
         sources = listOf("Holloway — Guide to Equity Compensation", "Brad Feld & Jason Mendelson — Venture Deals", "Founder Institute — FAST (Founder/Advisor Standard Template)"),
         breaks = """
 If you can't afford to lose it, it isn't a portfolio position — it's a bet you need to win. Build savings and broad investments first.
@@ -286,7 +287,6 @@ Dana's path to seats:
             "Map your path to seats: which roles you're aiming for, the proof you need (in board language), the investors and boards you'll build relationships with, the governance skills you'll learn, and how you'll handle conflicts with your commercial work.",
             listOf("Realistic ladder of roles", "Board-level proof plan", "Relationship strategy", "Governance and conflicts addressed"),
         ),
-        template = "board",
         sources = listOf("Bain & Company — Global Private Equity Report 2026 (the operating model in PE)", "Bob Tricker — Corporate Governance: Principles, Policies and Practices", "Brad Feld & Mahendra Ramsinghani — Startup Boards"),
         breaks = """
 Board seats aren't always good positions. Seats at struggling companies can bring liability, stress and reputational risk with little upside. Be as selective about boards as about clients.
