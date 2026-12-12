@@ -3,7 +3,7 @@ package com.lujurnaght.fractionalcmo
 /** Track: Your own pipeline. Being chosen before you pitch. */
 val PIPELINE = Track("pipeline", "Your own pipeline", "Niche, offer, price, and a machine that brings founders to you.", listOf(
 
-    Lesson("pip1", "Niche or die", 6, """
+    Lesson("pip1", "Niche or die", 8, """
 A generalist fractional CMO is a commodity, and commodities compete on price. The single biggest lever on your income isn't skill — it's how specifically you can be described in one sentence by someone who isn't you.
 
 A niche has three dimensions: industry (who), stage (when), and problem (what's broken). "Marketing leader for growing companies" has none. "B2B SaaS between $2M and $10M ARR, stuck after founder-led sales" has all three. Each dimension you add shrinks the market on paper and grows it in practice, because the people inside it can finally recognise you.
@@ -46,6 +46,23 @@ Elsewhere — a different fractional's niche: "I help commercial trades software
             listOf("Specificity of industry, stage and problem", "Real companies named that truly fit", "Credible competitor awareness", "Commercial viability (they can pay)"),
         ),
         sources = listOf("David C. Baker — The Business of Expertise", "April Dunford — Obviously Awesome (best-fit customers)", "Blair Enns — The Win Without Pitching Manifesto (specialisation)"),
+        deeper = """
+Choosing and testing a niche, step by step.
+
+1. List your candidate niches from three sources: where you've already got results (unfair insight), where you know people (access), and where companies have money and urgency (ability to pay).
+2. For each, write the one-line niche: industry + stage or situation + problem.
+3. Score each on: number of reachable companies (aim for several hundred at least), frequency of buying triggers, typical budget, your proof, your access, and how few credible competitors you'd face.
+4. Test the top one or two for six to eight weeks: 50–100 targeted conversations, a few posts in the niche's language, and a niche-specific offer. Track conversation rate, call rate and how prospects respond to the problem framing.
+5. Commit to the one that works; keep the second as a backup.
+
+Expressing the niche everywhere: profile headline, content topics, case studies, offer names, outreach lists, referral asks. Consistency is what makes people remember you as 'the person for X'.
+
+Niche and price. A narrow niche lets you charge more because you're compared with fewer alternatives and your proof transfers directly. Generalists compete on price.
+
+When to widen. If you've captured a large share of the niche's buyers, or triggers are too rare to sustain three or four clients, widen along one dimension at a time (an adjacent industry with the same problem, or the same industry at the next stage) — keeping the parts that make you distinctive.
+
+Common mistakes: choosing a niche because it sounds impressive rather than because you have proof and access; niching on an industry where companies can't afford you; changing niche every few months; and accepting so much off-niche work that the market never learns what you're for.
+""".trim(),
         breaks = """
 Some people build strong practices on a functional niche (pricing, PLG, product marketing) rather than an industry. If your unfair insight is a problem type that cuts across industries, niche on the problem.
 
@@ -55,7 +72,7 @@ And niches age. Industries consolidate, problems get solved by tools, funding dr
 """.trim(),
     ),
 
-    Lesson("pip4", "Design an offer they can say yes to", 7, """
+    Lesson("pip4", "Design an offer they can say yes to", 9, """
 Most fractional CMOs sell themselves ("I'm available two days a week"). The top ones sell an offer: a named, scoped thing with a clear outcome, a clear first step, and a price.
 
 Alex Hormozi's value equation is the best lens: Value = (Dream outcome × Perceived likelihood of achieving it) ÷ (Time delay × Effort and sacrifice). You raise value by making the outcome concrete, raising confidence with proof and a clear method, shortening the time to the first result, and lowering the work the client has to do.
@@ -102,6 +119,24 @@ Elsewhere — an offer ladder for PE-backed companies: "100-Day Commercial Plan 
         ),
         template = "offer",
         sources = listOf("Alex Hormozi — \$100M Offers (value equation, offer design)", "Alan Weiss — Million Dollar Consulting", "Blair Enns — Pricing Creativity (offers and options)"),
+        deeper = """
+Designing your offer, step by step.
+
+1. Name the outcome in your buyer's words: 'a pipeline that doesn't depend on the founder', not 'marketing strategy services'.
+2. Design the front door: a named, fixed-scope, fixed-price diagnostic with a clear deliverable and timeline (Scaling track: productising it).
+3. Design the core: a retainer scoped by responsibilities and outcomes, with a rhythm, a minimum term and a 90-day review.
+4. Design the step-down: advisory for clients who need less, or after you've hired your replacement.
+5. Raise perceived value with Hormozi's levers: make the outcome concrete, add proof (case studies, numbers, references), shorten time to the first result (a quick win in month one), and reduce client effort (you bring the method, templates and team).
+6. Write a one-page offer: who it's for, the problem, the outcome, how it works, what's included, timeline, price or price range, proof, and how to start.
+
+Risk reversal options: the diagnostic fee credited against the retainer; a guarantee on the diagnostic ('if it's not useful, don't pay the second half'); a three-month minimum with a clear exit. Choose terms you can honour without being exploited.
+
+Testing the offer. Show it to five people in your niche (prospects or friendly founders) and ask: what would stop you buying this? What's unclear? What would make it a no-brainer? Rewrite based on answers.
+
+Evolving it. Every quarter, review: which part of the ladder converts, which clients get the best results, and where you're spending time you could productise. Raise prices as proof accumulates.
+
+Common mistakes: offers described by activities; no front door; too many options; vague outcomes; and guarantees that invite free work.
+""".trim(),
         breaks = """
 Risk-reversal guarantees can attract the wrong clients — those looking for free work — and can be hard to judge ('useful' is subjective). Use them when you're confident in your process and your qualification, and define the terms clearly.
 
@@ -111,7 +146,7 @@ And Hormozi's value equation is a heuristic from consumer and small-business off
 """.trim(),
     ),
 
-    Lesson("pip5", "Pricing yourself", 6, """
+    Lesson("pip5", "Pricing yourself", 8, """
 Price is a positioning statement. A cheap fractional CMO signals junior; an expensive one with a sharp offer signals someone who has done this before. Underpricing doesn't win more deals — it wins worse clients.
 
 Three anchors set your price:
@@ -153,6 +188,23 @@ Elsewhere — PE pricing: a PE-backed client's operating partner compared the fr
             listOf("Anchored on value or alternatives, not time", "Three coherent options", "Confident, specific wording", "Realistic for the niche"),
         ),
         sources = listOf("Jonathan Stark — Hourly Billing Is Nuts", "Alan Weiss — Value-Based Fees", "Blair Enns — Pricing Creativity"),
+        deeper = """
+Setting and raising your price, step by step.
+
+1. Calculate your floor: the monthly income you need ÷ the realistic number of retainers you can serve well, plus buffer for gaps between clients. This is the minimum, not the price.
+2. Anchor on value: the cost of the client's problem (lost pipeline, a stalled raise, a bad hire), the cost of alternatives (a full-time CMO's salary, benefits, equity, recruiter fee and ramp time; an agency's fees), and the market range for your experience and niche.
+3. Set the price within the range where the value is clearly larger than the fee — typically you want the client to see 5–10× value.
+4. Offer three options in proposals (Selling & closing track).
+5. Raise for new clients when you're over about 80% booked or winning almost every proposal; raise existing clients at renewal with notice, tied to results.
+
+Presenting price with confidence: say it plainly, without apology, then stop talking. If they push, ask what they're comparing it with, and adjust scope, not price.
+
+Pricing for different buyers: PE-backed companies often compare you with interim executives and expect higher fees with clear dollar outcomes; bootstrapped founders compare with salaries and need fast payback; VC-backed companies compare with the cost of missing the next round. Frame value accordingly.
+
+Tracking your pricing health: win rate on proposals (very high means too cheap; very low may mean wrong targets or weak value), effective day rate, and the share of clients who renew.
+
+Common mistakes: pricing from your own salary history; discounting to win the first deal and never recovering; hourly billing; and never raising prices even when fully booked.
+""".trim(),
         breaks = """
 Market rates vary by country, industry and seniority. A price that's standard in New York or London may be unaffordable for good clients elsewhere — and vice versa. Anchor on value and alternatives, but check what your specific buyers pay.
 
@@ -162,7 +214,7 @@ And value-based pricing requires that the client believes the value. Early in yo
 """.trim(),
     ),
 
-    Lesson("pip11", "Your own pipeline math", 5, """
+    Lesson("pip11", "Your own pipeline math", 7, """
 Run your own business the way you'll ask clients to run theirs: backwards from the number.
 
 Say the goal is $30,000 a month in retainers. At $9,000 average, that's three to four clients. Retainers end — average engagements last somewhere between six and eighteen months — so you also need a steady flow of new ones: roughly one new client every quarter just to stay level, more to grow.
@@ -205,6 +257,24 @@ Elsewhere — a referral-led practice: after two years, a fractional's funnel wa
             listOf("Correct arithmetic", "Realistic assumptions", "Clear weekly activity number", "A smart choice of rate to improve"),
         ),
         sources = listOf("Alex Hormozi — \$100M Leads (Rule of 100, core four)", "Aaron Ross — Predictable Revenue"),
+        deeper = """
+Running your own pipeline as a system.
+
+Set the target and work backwards (as in the lesson). Then turn the numbers into a weekly routine:
+- Daily: outreach to your target number (warm and cold), replies within the day, one piece of content or engagement in your niche.
+- Weekly: review conversations started, calls booked and held, proposals out; update your CRM; plan next week's targets and triggers.
+- Monthly: review conversion rates at each step; adjust the activity mix (more warm outreach, better targeting, sharper offer).
+
+Prioritise warm before cold. Your existing network (past colleagues, clients, investors, other fractionals) converts several times better than cold outreach. Most new fractionals under-use it. Make a list of 100 warm contacts and reach out personally over the first month with a clear, specific message about what you do and who you help.
+
+Protect prospecting time when you're busy. Block a fixed slot every week (e.g. Friday morning) that clients can't take. The feast-and-famine cycle is the most common reason fractional practices fail.
+
+Pipeline coverage for yourself: like any company, you need more opportunities than you'll win. If proposals convert at a third, you need three in progress for every client you want to sign. Track it.
+
+Use the app's Field tab to log actions and see the gap to your targets each week.
+
+Common mistakes: waiting for referrals; activity without targeting (100 generic messages); stopping when one client signs; and not tracking conversion rates, so you can't see what to improve.
+""".trim(),
         breaks = """
 Hormozi's Rule of 100 assumes a market large enough for high volume. In a narrow niche with 300 target companies, a hundred touches a day would exhaust the list in weeks and burn your reputation. Use depth over volume: fewer, better-researched touches.
 
@@ -214,7 +284,7 @@ And volume can't compensate for a weak position. If touch → conversation is un
 """.trim(),
     ),
 
-    Lesson("pip7", "Your profile is a landing page", 5, """
+    Lesson("pip7", "Your profile is a landing page", 7, """
 Every prospect checks your LinkedIn before replying. It's your homepage, and most fractional profiles waste it with a job title and a list of skills.
 
 Treat it like a landing page with one reader: your niche.
@@ -257,6 +327,24 @@ Elsewhere — a PE-focused profile: "Fractional CMO for PE-backed software · Co
             listOf("Headline: who + result + how", "About speaks the niche's language", "Outcome-based proof", "Clear next step"),
         ),
         sources = listOf("April Dunford — Sales Pitch (leading with context)", "Alex Hormozi — \$100M Leads (warm audience)"),
+        deeper = """
+Rebuilding your profile, step by step.
+
+1. Headline: who you help + the result + how. Test a few versions with people in your niche.
+2. Banner: a single line restating the promise, or a simple visual of your method.
+3. About section: their problem → why it happens → what you do → proof (one or two results with numbers) → how to start (a clear next step, such as a link to your diagnostic).
+4. Featured: your one-page offer, a case study, a strong post or article, and a way to book a call.
+5. Experience: frame past roles around results relevant to your niche, not job descriptions.
+6. Recommendations: ask recent clients for specific ones (what was the situation, what changed).
+
+Your profile as a landing page. Most prospects will check your profile after seeing a post, receiving outreach or hearing your name. It should answer in ten seconds: is this person for me, can they help, what do I do next?
+
+Consistency with everything else: the same language about who you help and the outcome should appear in your profile, posts, outreach, offer and website (if you have one). Inconsistency creates doubt.
+
+Where else to have a presence: a simple one-page website with your offer, a case study and a booking link adds credibility, especially for larger and PE clients. Podcast guest appearances and articles in niche publications add authority.
+
+Common mistakes: a CV-style profile; listing every skill; no clear next step; no proof; and a profile that doesn't match the niche you're targeting in outreach.
+""".trim(),
         breaks = """
 LinkedIn matters less in some markets and industries — trades, healthcare, parts of Europe and Asia — where buyers rely on associations, events or other networks. Put your 'landing page' effort where your buyers actually look.
 
@@ -266,7 +354,7 @@ And the profile only converts attention you've already earned. It's not a substi
 """.trim(),
     ),
 
-    Lesson("pip2", "The authority engine", 6, """
+    Lesson("pip2", "The authority engine", 8, """
 Content does discovery for you. When a founder has read six of your posts before your first call, you're not pitching — you're confirming.
 
 The goal isn't reach; it's resonance with a few hundred people who could buy. A post with 2,000 views from founders in your niche beats one with 50,000 from other marketers.
@@ -309,6 +397,22 @@ Elsewhere — authority for a PE niche looked different: fewer LinkedIn posts, m
         ),
         template = "post",
         sources = listOf("Alex Hormozi — \$100M Leads (content as lead getter)", "Matthew Dixon & Brent Adamson — The Challenger Sale (teaching insight)"),
+        deeper = """
+Building authority in a niche, step by step.
+
+1. Choose two or three themes you'll own: the core problems your niche faces that you solve. Every piece of content connects to one.
+2. Pick a sustainable rhythm: for example, three posts a week, or one strong long post plus a newsletter. Consistency beats bursts.
+3. Build a content system: a list of ideas from client work (anonymised), sales calls, questions you're asked, and things you disagree with in the industry. Draft in batches.
+4. Use formats that prove expertise: teardowns of public examples, numbers from your work, frameworks you actually use, honest mistake stories, and clear opinions.
+5. Engage: comment thoughtfully on posts by people in your niche; reply to everyone who engages with you; start conversations by DM when someone in your ICP engages repeatedly.
+6. Measure in sales terms: DMs from the niche, profile visits from ICP founders, prospects mentioning your content, and calls booked.
+
+Beyond LinkedIn posts: a newsletter (owned audience), podcast appearances (deep trust with a niche audience), talks at niche events, guest articles, and an annual benchmark or report. For PE and enterprise buyers, depth (reports, talks) often matters more than frequency.
+
+Turning content into conversations: when someone in your ICP engages more than once, send a short, personal message related to what they engaged with. Content opens doors; conversations win clients.
+
+Common mistakes: writing for other marketers; generic advice; inconsistency; chasing viral reach; and never connecting content to a clear offer.
+""".trim(),
         breaks = """
 Three posts a week is a guide; some top fractionals post weekly or less and win on depth (reports, talks, newsletters). Choose the format your buyers consume and you can sustain.
 
@@ -318,7 +422,7 @@ And content doesn't replace direct outreach in year one. It compounds slowly; mo
 """.trim(),
     ),
 
-    Lesson("pip8", "Posts that pull", 5, """
+    Lesson("pip8", "Posts that pull", 7, """
 A post has one job: make the right reader stop, think "that's me", and associate the insight with you.
 
 The hook decides everything. The first line has to promise something specific to your reader: a number, a tension, a counterintuitive claim, or a scene. "Most SaaS founders hire their first marketer two years too early" beats "Some thoughts on marketing hires."
@@ -357,6 +461,28 @@ Elsewhere — a hook for a PE audience: "One discount policy change was worth $9
             listOf("Variety of hook types", "Specificity", "Speaks the niche's language", "Sound judgment in the pick"),
         ),
         sources = listOf("Alex Hormozi — \$100M Leads (hooks, retain, reward)"),
+        deeper = """
+Writing posts that work, step by step.
+
+1. Start with one idea for one reader: a founder in your niche facing a specific problem.
+2. Write the hook last but test several: a number, a tension, a counterintuitive claim, or a scene. The first two lines decide whether anyone reads on.
+3. Body: tell it in short paragraphs with specifics — numbers, a real situation (anonymised), what was decided and why, what happened. One idea per post.
+4. End with a soft CTA: a question that invites experience, or an offer of a resource.
+5. Edit hard: cut anything generic, any sentence that could appear in anyone's post, and any jargon.
+
+Post structures that work for fractionals:
+- The diagnosis: 'A founder asked why pipeline flattened. Here's what we found.'
+- The number: 'One change moved win rate from 14% to 22%.'
+- The contrarian: 'Stop hiring a Head of Marketing first.'
+- The mistake: 'I got this wrong with a client last year.'
+- The framework: 'How I decide what to cut in week one.'
+
+Using AI responsibly for content: for brainstorming, structure and editing, not for voice. Readers recognise generic AI posts instantly; your specific experience is the value.
+
+Reading performance: look at comments and DMs from your niche, not likes. Note which themes and formats bring conversations, and do more of those.
+
+Common mistakes: long introductions; several ideas in one post; vague results; hard pitches; and copying viral formats that don't fit your audience.
+""".trim(),
         breaks = """
 Hook formulas wear out: when every post opens with a shocking number, readers learn to scroll past. Rotate hook types and keep the substance stronger than the hook.
 
@@ -366,7 +492,7 @@ And 'no hard pitches' doesn't mean never mentioning your offer. An occasional cl
 """.trim(),
     ),
 
-    Lesson("pip6", "Target list and account research", 5, """
+    Lesson("pip6", "Target list and account research", 7, """
 Outbound starts long before the first message. The quality of your list decides your reply rate more than your copy does.
 
 Build a list of 100–200 companies that fit your niche exactly. For each: company, stage signals (headcount, funding, revenue estimates), the decision-maker (usually the CEO or founder at this stage; sometimes a COO or VP Sales), and one trigger if any.
@@ -407,6 +533,22 @@ Elsewhere — targeting PE-backed companies: the list came from PE fund portfoli
             listOf("Real, specific research", "A genuine trigger", "Observation would make the founder reply", "Accuracy and plausibility"),
         ),
         sources = listOf("Aaron Ross — Predictable Revenue (targeting and outbound)"),
+        deeper = """
+Building a target list that produces conversations.
+
+1. Define the filter from your niche: industry, size range, stage, region, and any must-have (e.g. a sales team, a specific funding stage).
+2. Build the list from several sources: databases, LinkedIn searches, investor portfolio pages, association member lists, partner customer lists, review sites. Expect to clean it.
+3. Add triggers: monitor funding news, job posts (marketing roles, sales leaders), leadership changes, launches, events attended, founders' posts about growth problems.
+4. Tier the list: Tier 1 (fit plus a trigger — research deeply), Tier 2 (good fit — personalise one line), Tier 3 (possible fit — lighter touch or content-only).
+5. Research Tier 1 accounts properly: their positioning, recent news, the founder's public statements, signs of the problem you solve (hiring patterns, website, reviews).
+6. Keep it in a simple CRM with status, trigger, last touch and next step.
+
+AI-assisted research done right: use AI to summarise websites, news, job posts and founder content into a short brief; verify every fact you'll mention; and write the observation yourself. Mistakes in personalised outreach are worse than generic messages.
+
+Refreshing the list: add new companies as triggers appear; remove companies that are clearly poor fits; revisit nurture contacts when new triggers arrive.
+
+Common mistakes: lists that are too broad; buying lists without cleaning; ignoring triggers; deep research on Tier 3 accounts; and no system to track touches.
+""".trim(),
         breaks = """
 Lists built from databases are often stale: wrong headcount, departed founders, acquired companies. Spot-check before sequences, especially for Tier 1.
 
@@ -416,7 +558,7 @@ And some niches don't have public signals — private, quiet companies in tradit
 """.trim(),
     ),
 
-    Lesson("pip3", "Outbound founders answer", 6, """
+    Lesson("pip3", "Outbound founders answer", 8, """
 Founders delete templates within a sentence. They answer notes that show you understood their situation and that cost them little to reply to.
 
 The structure: observation → hypothesis → proof → small ask. Four to six sentences, written like a person.
@@ -462,6 +604,24 @@ Elsewhere — a note to a PE operating partner: "Saw [fund] completed its third 
         ),
         template = "outreach",
         sources = listOf("Alex Hormozi — \$100M Leads (warm and cold outreach)", "Aaron Ross — Predictable Revenue"),
+        deeper = """
+Writing outreach that gets replies, step by step.
+
+1. Observation: something true and specific about them — a post the founder wrote, a job opening, a product launch, a pricing change, a public metric. It shows you're not mass-mailing.
+2. Hypothesis: what that might mean for their growth, framed as a possibility, not a judgment ('When companies hire their first marketing lead after founder-led sales, the first six months often go to tactics before positioning is settled…').
+3. Proof: one line on why you'd know (a similar client result, your background).
+4. Small ask: interest-based ('Want me to send the short checklist?' or 'Worth a 15-minute chat?').
+
+Warm outreach first: past colleagues, clients, investors and friends who fit or know people who do. A personal note about what you're doing now and who you help, with a specific ask for introductions, often produces the first clients.
+
+Channels: email for detail and deliverability control; LinkedIn messages and connection notes for founders active there; voice notes or video for high-value Tier 1 prospects; phone where culturally normal. Match the channel to the prospect's habits.
+
+Testing your outreach: track reply rates by message type, trigger and tier. Change one element at a time (the hypothesis, the ask) and compare over at least 50 sends.
+
+Compliance basics: follow the rules for cold outreach where your prospects are (opt-out, consent rules for some regions), keep volumes modest per inbox, and stop when someone says no.
+
+Common mistakes: long messages; talking about yourself first; vague hypotheses; asking for 30-minute calls immediately; and generic AI personalisation ('I loved your recent post!').
+""".trim(),
         breaks = """
 In some cultures and industries, a short, direct cold note reads as rude; a more formal introduction or a mutual connection works better. Adapt tone to the market.
 
@@ -471,7 +631,7 @@ And outreach rules differ by jurisdiction (consent, opt-outs, data protection). 
 """.trim(),
     ),
 
-    Lesson("pip9", "Follow-up and cadence", 4, """
+    Lesson("pip9", "Follow-up and cadence", 6, """
 Most replies don't come from the first message. Busy founders read, mean to reply, and forget. The follow-up isn't pestering; it's catching the moment they have time.
 
 Plan four touches before sending the first:
@@ -511,6 +671,26 @@ Elsewhere — a longer cadence for PE operating partners: touch 1 (note with a c
         ),
         template = "outreach",
         sources = listOf("Aaron Ross — Predictable Revenue"),
+        deeper = """
+Designing follow-up and nurture.
+
+The four-touch cadence in detail:
+- Day 0: the main note (observation, hypothesis, proof, ask).
+- Day 3: a value-add — a relevant resource, a short insight, a benchmark — that stands alone even if they never read the first note.
+- Day 7: a new angle — a different problem or trigger, or a short case example.
+- Day 14: a polite close ('I'll stop here; if pipeline becomes a priority, I'm happy to help').
+Vary channels across touches where appropriate (email, LinkedIn).
+
+Nurture after no reply: add them to a light-touch list — your newsletter (with permission), occasional relevant content, and alerts for new triggers. When a trigger appears (funding, a hire, a public growth problem), reach out again with a fresh observation.
+
+Following up after calls: within 24 hours, a recap in their words, the agreed next step and date. If they go quiet after a proposal, use the stalled-deal techniques from the Selling & closing track.
+
+Tracking: in your CRM, record every touch, response and next step; review weekly who needs follow-up; set reminders for nurture contacts.
+
+Respecting people: stop immediately if someone asks; don't follow up so often it feels like pressure; and keep the tone generous — many 'not now' contacts become clients or referrers later.
+
+Common mistakes: 'just bumping this' messages; too many touches in a short period; giving up after one message; and no system for re-opening when triggers appear.
+""".trim(),
         breaks = """
 Four touches in 14 days suits busy founders in fast markets. In slower, relationship-driven markets (enterprise, PE, traditional industries), compressing touches feels pushy; space them out and add more value per touch.
 
@@ -520,7 +700,7 @@ And nurture lists decay: people change roles, companies change situations. Re-ch
 """.trim(),
     ),
 
-    Lesson("pip10", "Referral and partner engine", 6, """
+    Lesson("pip10", "Referral and partner engine", 8, """
 For most established fractional CMOs, referrals and partners bring in the majority of clients. Cold outreach gets you started; a referral engine keeps you full.
 
 Three referral sources to build deliberately:
@@ -555,6 +735,21 @@ Elsewhere — Northline's COO (from the Spar referral role-play) introduced two 
             listOf("Well-chosen partners", "Blurb is specific and forwardable", "Message offers value first", "Reciprocity built in"),
         ),
         sources = listOf("Alan Weiss — Million Dollar Consulting (referrals)", "David C. Baker — The Business of Expertise"),
+        deeper = """
+Building a referral engine, step by step.
+
+1. Clients: deliver results, then ask at moments of success with a specific request ('Who else do you know running a clinic software company that's hit the founder-sales ceiling?'). Provide a two-line blurb they can forward. Thank them, update them on what happened, and reciprocate where you can.
+2. Other fractionals and adjacent experts: build relationships with fractional CFOs, CROs, CTOs and specialist agencies who serve the same companies but don't compete with you. Refer work to them generously; agree how you'll refer back. Some formalise referral fees — disclose them to clients.
+3. Capital and advisors: VCs, PE operating partners, accountants and lawyers serving your niche. Offer value first — workshops, office hours or diagnostics for their portfolio companies at a fair rate — and make them look good with every referral.
+
+Make referrals easy: a short, forwardable description of who you help and what happens next; a simple booking link; quick, professional follow-up so referrers feel safe introducing you.
+
+Track referrals: who referred whom, what happened, and when you last thanked or updated each referrer. Your top five referrers deserve regular attention.
+
+Protect the relationship: be selective about referred clients you take (a bad engagement damages the referrer's trust), and tell referrers if a fit isn't right so they don't feel ignored.
+
+Common mistakes: vague asks; only asking at the end of engagements; never giving referrals yourself; and neglecting referrers between introductions.
+""".trim(),
         breaks = """
 Referral partners with financial incentives (agencies, tool vendors paying commissions) can create conflicts. Disclose any fees to clients and refer on merit (Scaling track).
 
