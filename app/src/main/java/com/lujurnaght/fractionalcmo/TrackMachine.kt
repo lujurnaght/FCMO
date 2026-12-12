@@ -3,7 +3,7 @@ package com.lujurnaght.fractionalcmo
 /** Track: Leading the machine. Team, agencies, agents, measurement, cadence, alignment. */
 val MACHINE = Track("machine", "Leading the machine", "Team, hiring, agencies, measurement, dashboards, cadence, sales alignment.", listOf(
 
-    Lesson("mac1", "Team, agencies and agents", 5, """
+    Lesson("mac1", "Team, agencies and agents", 7, """
 As a fractional you are the brain, not the hands. You design the system that executes, and you lead it.
 
 Split the work four ways:
@@ -39,6 +39,23 @@ Elsewhere — Northline (DTC): after the redesign — you (strategy, weekly grow
             listOf("Right-sized for stage", "Clear ownership", "Smart use of agents", "Cost-conscious"),
         ),
         sources = listOf("Andy Grove — High Output Management"),
+        deeper = """
+Designing the marketing organisation for a client, step by step.
+
+1. Start from the plan: which bets need to run, which channels matter, what outputs are needed weekly.
+2. List the work: decisions (positioning, budget, priorities), ownership (someone accountable for each number), specialist execution (paid media, SEO, design, video, marketing ops), and production (content, variants, reporting).
+3. Assign each type: you keep strategy and the number; owners in-house hold accountability (often one strong generalist at first); specialists can be freelancers or agencies; production goes to agents and freelancers with human review.
+4. Check the budget: compare the design with the money available. Usually the first in-house owner plus one or two specialists plus an agent stack beats a large agency retainer for a company under $10M ARR.
+5. Plan the evolution: what changes at the next stage (second in-house hire, product marketing, marketing ops) and what triggers each step.
+
+The agent layer in practice. Common jobs: research summaries, call and review mining, first drafts of content and ads, variant production, reporting and data preparation, lead research. Each needs an owner who defines the inputs, reviews outputs and maintains the workflow. Treat it like a junior team, not magic.
+
+Managing a blended team. A single weekly growth meeting where everyone (in-house, freelancers, agency leads) reports against the same dashboard; clear briefs with outcomes; one shared workspace and decision log; and a monthly review of each partner's value.
+
+When to bring work in-house: when a channel becomes core and constant, when speed and context matter more than specialist depth, or when agency costs exceed the cost of a strong hire plus tools.
+
+Common mistakes: hiring a team before the plan exists; a large agency with no in-house owner; specialists without someone who owns the number; and the fractional quietly filling every gap.
+""".trim(),
         breaks = """
 'Never execute' is right for a mature engagement, but in a company with nobody to execute, refusing all hands-on work can stall everything. Do the minimum execution needed to prove the plan, and make hiring or contracting the owners an early bet.
 
@@ -48,7 +65,7 @@ And agents are not free labour. They need good inputs, review and maintenance; a
 """.trim(),
     ),
 
-    Lesson("mac4", "Hiring the first marketers", 5, """
+    Lesson("mac4", "Hiring the first marketers", 7, """
 The first marketing hire often fails — not because the person is bad, but because nobody decided what they should own. Fix that first.
 
 Decide the role from the plan: which bets need an owner, which skills those bets require, and what success looks like in six months. Write a scorecard: mission, three to five outcomes with numbers, and the competencies needed.
@@ -86,6 +103,22 @@ Elsewhere — Crewline (PE): the scorecard was for a Product Marketing Manager, 
             listOf("Outcomes are measurable", "Role fits the plan", "Trial reveals judgment", "Honest seniority"),
         ),
         sources = listOf("Geoff Smart & Randy Street — Who: The A Method for Hiring"),
+        deeper = """
+Hiring well, step by step.
+
+1. Write the scorecard: the mission in one sentence; three to five measurable outcomes for the first year ('qualified pipeline from inbound from 30 to 60 a month by month 9'); competencies that predict those outcomes (judgment, writing, analytical skill, ownership, coachability).
+2. Source beyond job boards: referrals from your network and the client's, operators in similar companies, communities. The best candidates are often not looking.
+3. Screen for evidence: ask candidates to walk through a result they're proud of, step by step — what they decided, what failed, what the numbers were. Specific, honest answers beat polished stories.
+4. Work project: a short, real task based on the company's situation (paid if longer than a couple of hours). Review the thinking and writing, not just the conclusion.
+5. Structured interviews: the same questions for every candidate, scored against the scorecard by each interviewer independently.
+6. References: ask for people they reported to and who reported to them; ask what the candidate should work on, and whether they'd hire them again.
+
+Onboarding for success. The first 30 days: context (customers, positioning, numbers, history), relationships (sales, product, success), and one early win you've set up for them. Agree 30/60/90-day goals and meet weekly. Many marketing hires fail because they arrive into confusion.
+
+Hiring your replacement. As a fractional, hiring the full-time leader who takes over is one of the most valuable things you do. Be honest with the CEO about the level needed, run the process, and give the new leader a handover that sets them up to succeed.
+
+Common mistakes: titles that don't match the level; hiring specialists before an owner; interviews that test charisma rather than skill; no work project; and no onboarding plan.
+""".trim(),
         breaks = """
 Trial projects can exclude strong candidates who are employed and short of time, and unpaid trials are unfair. Keep them short, pay for longer ones, and make them representative of the real job.
 
@@ -95,7 +128,7 @@ And hiring is not always the answer. If the plan's bets can be run by an agency 
 """.trim(),
     ),
 
-    Lesson("mac5", "Briefing and managing agencies", 5, """
+    Lesson("mac5", "Briefing and managing agencies", 7, """
 Agencies fail clients mostly because of bad briefs and no accountability — both your job.
 
 A good brief: objective (business outcome), audience (ICP, in their words), message (from the hierarchy), constraints (brand, legal, budget), deliverables, success metric, deadline, and who approves.
@@ -133,6 +166,23 @@ Elsewhere — Northline (DTC): the paid social agency was briefed on new-custome
         ),
         template = "brief",
         sources = listOf("Andy Grove — High Output Management (task-relevant maturity)"),
+        deeper = """
+Managing agencies for results.
+
+Choosing an agency: start with the outcome you need and the channel; shortlist two or three with proven results in similar companies (ask for references you can call); give each a short paid test or a strategy session on a real problem; choose based on thinking, the people who'll actually work on the account, and cultural fit — not the pitch deck.
+
+Onboarding: share positioning, ICP, economics (max CAC, cost per opportunity targets), past results and data access. Agree the 30/60/90-day plan, the reporting format (one page on outcomes), meeting rhythm and how decisions are made.
+
+The operating rhythm: a weekly or fortnightly check-in on the dashboard and blockers; a monthly review of results against targets and the plan for next month; a quarterly business review on strategy, team and contract.
+
+What good client behaviour looks like: clear briefs, fast approvals, access to data and customers, honest feedback, and treating the agency as a partner. Agencies do their best work for clients who are decisive and transparent.
+
+When results miss: separate causes (brief, client-side bottlenecks like landing pages or follow-up, agency execution, market changes). Agree a recovery plan with specific targets and dates. If the agency misses again on causes it controls, end the relationship professionally (see the Spar role-play) with a clean handover.
+
+Contract terms that protect the client: accounts and assets in the client's name; data access; reasonable notice periods; clear scope and what costs extra; and the named senior people committed to the account.
+
+Common mistakes: choosing on pitch quality; briefing on activities rather than outcomes; no access to raw data; tolerating team changes without notice; and blaming the agency for problems on the client's side.
+""".trim(),
         breaks = """
 Outcome-based agency management assumes the agency controls enough to move outcomes. If landing pages, offers, sales follow-up and pricing all sit with the client, holding the agency solely to pipeline is unfair. Split the outcomes: what the agency controls, what you control.
 
@@ -142,7 +192,7 @@ And for small budgets, a good freelancer often beats an agency — less overhead
 """.trim(),
     ),
 
-    Lesson("mac2", "Honest measurement", 6, """
+    Lesson("mac2", "Honest measurement", 8, """
 Perfect attribution doesn't exist. Pretending it does leads companies to cut the channels that create demand and over-fund the ones that only capture it.
 
 Use a measurement stack:
@@ -180,6 +230,25 @@ Elsewhere — Crewline (PE): honest measurement meant reconciling marketing's nu
             listOf("Clear definitions", "Appropriate stack for size", "Well-designed test", "Honest about limits"),
         ),
         sources = listOf("Les Binet & Peter Field — The Long and the Short of It", "Ronny Kohavi et al. — Trustworthy Online Controlled Experiments"),
+        deeper = """
+Building an honest measurement system.
+
+Layer 1 — CRM source data: original source, opportunity source and self-reported source on every opportunity (RevOps track). This is the base.
+
+Layer 2 — Self-reported attribution: an open 'how did you hear about us?' field on demo forms and a question in discovery calls. Code the answers monthly into categories (podcast, LinkedIn post, referral, AI assistant, event). It reveals the demand creation that tracking misses.
+
+Layer 3 — Simple multi-touch: a view of the touches before an opportunity (first touch, lead creation touch, opportunity creation touch). Useful for patterns; don't treat any model's credit split as truth.
+
+Layer 4 — Incrementality tests: holdouts and on/off or geo tests for the biggest spend lines. Run one or two a year on the channels where decisions are largest. This is how you know what actually causes pipeline.
+
+Layer 5 — Marketing mix modelling: only when spend is large and spread across many channels with enough history (usually larger companies). Otherwise, skip.
+
+Reporting with humility: show pipeline and revenue by source using the CRM, add self-reported views alongside, and state what's uncertain. Make decisions on converging evidence (when several views agree) and on test results where you have them.
+
+Leading indicators to steer between results: meetings with target accounts, opportunities created, stage conversion, share of known prospects, branded search. Agree which ones you'll watch for each bet and what level means it's on track.
+
+Common mistakes: arguing about attribution models instead of making decisions; trusting platform-reported conversions; changing the measurement system every quarter; and having no incrementality evidence for the biggest budget line.
+""".trim(),
         breaks = """
 Incrementality tests need enough volume and a clean way to hold out: separate regions, audiences or time periods. Many small B2B companies can't run them cleanly; on/off tests with careful before/after comparison are the practical version — with honest caveats.
 
@@ -189,7 +258,7 @@ And measurement humility can become an excuse for no accountability. 'Attributio
 """.trim(),
     ),
 
-    Lesson("mac6", "One dashboard, ten numbers", 4, """
+    Lesson("mac6", "One dashboard, ten numbers", 6, """
 A dashboard is a decision tool, not a data dump. If nobody changes a decision because of it, it's decoration.
 
 Ten numbers at most, in a funnel order the CEO can read in a minute:
@@ -226,6 +295,27 @@ Elsewhere — Northline (DTC): the ten numbers were different — new customers,
             listOf("Right ten numbers", "Targets and owners", "Funnel order", "Smart focus number"),
         ),
         sources = listOf("Andy Grove — High Output Management (indicators)"),
+        deeper = """
+Building the dashboard that runs the weekly growth meeting.
+
+The ten numbers (adapt to the business model):
+- Demand: qualified leads or demo requests; share from target accounts or ICP.
+- Conversion: lead → opportunity; opportunity → won (win rate).
+- Economics: cost per opportunity; CAC payback by main channel.
+- Velocity: average sales cycle; pipeline created this period.
+- Retention: logo churn or NRR; activation rate for new customers.
+Each shows actual, target, trend (last 8–12 weeks) and an owner.
+
+Design rules: funnel order from top to bottom; weekly for operating metrics, monthly for economics and retention; red/amber/green against targets; a short comment box for what changed. One page — if it doesn't fit, cut.
+
+Data quality: automate from the CRM and ad platforms where possible, but check the underlying records monthly. Note any definition changes on the dashboard itself.
+
+Running the weekly meeting with it (30–45 minutes): review the numbers (10 minutes, focus on what's off track); discuss blockers and decisions (20 minutes); confirm owners and next steps (5 minutes); record decisions in the log. The dashboard is the agenda.
+
+The monthly and quarterly versions: monthly adds channel economics and bets' progress; quarterly adds cohort retention, efficiency trends and the board view.
+
+Common mistakes: dashboards with dozens of metrics; no targets; vanity metrics (impressions, followers); numbers without owners; and a dashboard that's reviewed but never leads to a decision.
+""".trim(),
         breaks = """
 Ten numbers is a guide, not a rule. A PE board may require specific metrics; a company in crisis may need three. The test is whether each number changes decisions.
 
@@ -235,7 +325,7 @@ And dashboards drive behaviour. A team measured only on demos will find ways to 
 """.trim(),
     ),
 
-    Lesson("mac3", "Cadence", 4, """
+    Lesson("mac3", "Cadence", 6, """
 Cadence is how a fractional CMO is present on the days they're absent.
 
 Weekly (30–45 min): the dashboard, progress on each bet, blockers with owners and dates. Decisions recorded.
@@ -272,6 +362,25 @@ Elsewhere — Crewline (PE): cadence included the fund's rhythm — a monthly KP
             listOf("Complete rhythm", "Focused agendas", "Right attendees", "Good decision-log entry"),
         ),
         sources = listOf("Patrick Lencioni — Death by Meeting"),
+        deeper = """
+Installing the operating cadence in a client.
+
+Weekly growth meeting (30–45 minutes): marketing owners, sales leader, sometimes the CEO. Dashboard, blockers, decisions. Ends with the decision log read back.
+
+Monthly review (60–90 minutes) with the CEO and leadership: results against plan, what worked and didn't, budget reallocation, progress on bets, risks. Prepared as a short written memo sent a day ahead (see the executive communication lesson in Delivery).
+
+Quarterly planning (half day): revisit the diagnosis and strategy, choose next quarter's bets, set targets and budget, review team and agencies, prepare the board story.
+
+Annual planning: the plan and budget for the year, built from the reverse funnel and strategy.
+
+Written over spoken where possible. A weekly three-line update per bet (progress, risk, decision needed) can replace status meetings. Written memos make thinking clearer and give absent people the same information.
+
+The decision log: date, decision, reasoning, owner, revisit date. Keep it in a shared document; read decisions back at the end of meetings; review it monthly. It's also invaluable when you hand over.
+
+Making cadence survive your absence: owners run the weekly meeting on days you're not there; templates and the dashboard are standard; the CEO knows where to find status without asking you.
+
+Common mistakes: too many meetings; meetings without decisions; status updates read aloud instead of written; and cadence that collapses when the fractional is away.
+""".trim(),
         breaks = """
 Cadence can turn into meeting overload, especially for a part-time leader. If a meeting doesn't produce decisions, cut it or shorten it; written updates often replace status meetings.
 
@@ -281,7 +390,7 @@ And a decision log only works if people use it. Keep it short, make it the first
 """.trim(),
     ),
 
-    Lesson("mac7", "Aligning marketing and sales", 5, """
+    Lesson("mac7", "Aligning marketing and sales", 7, """
 Most growth problems sit at the boundary between marketing and sales: leads that sales ignores, opportunities marketing never hears about, and two teams blaming each other.
 
 Fix it with agreements, not speeches:
@@ -317,6 +426,23 @@ Elsewhere — a services firm (40-person accounting practice): 'sales' was the p
             listOf("Clear definitions", "Balanced SLA", "Practical handoff", "Real feedback loop"),
         ),
         sources = listOf("Jacco van der Kooij — Blueprints for a SaaS Sales Organization", "Aaron Ross — Predictable Revenue"),
+        deeper = """
+Aligning marketing and sales, step by step.
+
+1. Agree definitions: lead, qualified lead, opportunity, and what each stage means (RevOps track). Write them down and get sign-off from both leaders and the CEO.
+2. Write the SLA: marketing commits to a volume of qualified leads or opportunities per month (by segment); sales commits to response time by lead type, number and pattern of follow-up attempts, and recording outcomes (accepted, rejected with reason, opportunity created).
+3. Install the feedback loop: weekly review of rejected leads and reasons, monthly review of SLA performance on both sides, quarterly review of definitions.
+4. Share one dashboard and one pipeline number.
+5. Spend time together: marketing joins sales calls and pipeline meetings; sales joins campaign planning and reviews content.
+
+Speed to lead in practice: route instantly (RevOps track), offer instant booking for qualified requests, alert reps in real time, and report median and 90th-percentile response times by rep weekly.
+
+What marketing gives sales beyond leads: the pitch narrative, battlecards, objection handling, proof, sequences and content for each stage, and intelligence from campaigns (which accounts are engaging). What sales gives marketing: call insights, loss reasons, feedback on lead quality and content.
+
+Compensation and incentives: if sales is paid only on closed revenue and marketing only on lead volume, conflict is built in. Push for shared metrics (qualified pipeline, revenue) and make lead quality part of marketing's goals.
+
+Common mistakes: undefined stages; SLAs with no enforcement; marketing measured on volume alone; no shared meeting; and treating misalignment as a personality issue rather than a system issue.
+""".trim(),
         breaks = """
 SLAs need enforcement and capacity. If sales is short of reps, a one-hour SLA is fiction; fix capacity (or routing to self-serve) before promising speed.
 
