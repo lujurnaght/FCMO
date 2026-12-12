@@ -97,7 +97,7 @@ fun FieldScreen(@Suppress("UNUSED_PARAMETER") nav: Nav) {
         Gap(16)
         Label("Your offer · diagnostic + retainer, with prices")
         Gap(8)
-        Input(s.offer, { v -> Store.edit { it.copy(offer = v) } }, "e.g. 3-week Growth Diagnostic \$6k → retainer \$9k/mo, 2 days a week", singleLine = false, minLines = 3)
+        Input(s.offer, { v -> Store.edit { it.copy(offer = v) } }, "e.g. 3-week Growth Diagnostic \$6k → retainer \$9k/mo, one day a week", singleLine = false, minLines = 3)
 
         Section(4, "Quests")
         Text("Claimed with proof. The upper ranks unlock only through these.", style = T.small)
