@@ -195,7 +195,11 @@ fun CaseScreen(nav: Nav) {
     }
 }
 
-private fun nameOf(s: Scenario): String = s.persona.substringAfter("You are ").substringBefore(",").substringBefore(" ").ifBlank { s.role }
+private fun nameOf(s: Scenario): String {
+    val n = s.persona.substringAfter("You are ").substringBefore(",")
+    val name = if (" and " in n) n.split(" and ").joinToString(" & ") { it.trim().substringBefore(" ") } else n.substringBefore(" ")
+    return name.ifBlank { s.role }
+}
 
 @Composable
 fun SparScreen(id: String, nav: Nav) {
