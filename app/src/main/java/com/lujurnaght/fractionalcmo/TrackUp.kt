@@ -37,8 +37,8 @@ Set expectations with the board: the first year of an upmarket move produces pip
         ),
         listOf(
             QA("The CEO wants to go upmarket because 'bigger deals'. What do you check first?", "Whether larger customers already succeed and retain better, whether the product can meet enterprise requirements, and whether the company can fund a much longer cycle."),
-            QA("Six things that change upmarket?", "Buyer (committee), product requirements, sales cycle, economics, marketing model (ABM), and the proof required."),
-            QA("The classic upmarket failure?", "Starving the existing motion to fund the new one, then failing at both."),
+            QA("The CEO plans to sell enterprise deals with the current team, website and contracts. What will change that they haven't planned for?", "The buyer (a committee, with procurement and security), product requirements (SSO, permissions, SLAs), a much longer cycle, different economics, an ABM marketing model, and heavier proof (references, security documents)."),
+            QA("To fund the enterprise push, the CEO wants to move the two best mid-market reps and half the marketing budget. What's the risk?", "The classic failure: starving the motion that pays the bills to fund one that won't pay for a year, then failing at both. Ring-fence the core motion's budget and team; fund the new one separately with milestones."),
             QA("What should the board expect in year one of an upmarket move?", "Pipeline, engaged target accounts, pilots and a few lighthouse customers — not a revenue step change."),
         ),
         example = """
@@ -97,10 +97,10 @@ Measure at the account level: committee coverage (how many roles engaged), meeti
         ),
         listOf(
             QA("Your champion loves you but the deal stalls in procurement. What was missing?", "A mutual action plan mapping procurement, security and legal steps early, and relationships beyond the champion (multi-threading)."),
-            QA("Roughly how big is a buying group for a complex B2B solution, according to Gartner?", "About six to ten decision-makers."),
-            QA("Six roles to map in a buying committee?", "Economic buyer, champion, users, technical/security, finance/procurement, blockers."),
-            QA("What's buyer enablement?", "Content and tools that help the committee decide when you're not in the room — business case, role-specific materials, peer proof."),
-            QA("Why multi-thread?", "Single-contact deals die when that person leaves, changes role or loses the internal argument."),
+            QA("Procurement joins at week ten of a deal and asks for things nobody prepared for. You had mapped four people. What went wrong, and what do you change?", "The buying group was under-mapped — Forrester finds groups of seven to fourteen, with procurement a decision-maker in about half of purchases. Map procurement, security and legal at the start, put their steps in a mutual action plan, and multi-thread beyond the champion."),
+            QA("You know the champion and the economic buyer. Who else do you need to map before the proposal?", "Users, technical and security reviewers, finance or procurement, and likely blockers — each has different concerns, and any of them can stop the deal late."),
+            QA("The champion says 'send me something I can share internally'. What do you send?", "Buyer enablement: a short business case in their numbers, role-specific one-pagers (security, finance, users) and peer proof — material that lets the champion win the argument when you're not in the room."),
+            QA("Your champion has just been moved to another division mid-deal. What should you have done earlier?", "Multi-threaded: built relationships with the economic buyer, users and procurement so the deal didn't live in one person. Now, ask the champion for introductions before they leave the role."),
         ),
         example = """
 Target: a 30-site rehab group. Committee:
@@ -165,9 +165,9 @@ And protect the home market. International expansion consumes leadership attenti
         ),
         listOf(
             QA("The board wants to open three countries this year. Your advice?", "Pick one on evidence, test demand and sell first customers via partners or remotely, with clear success and kill criteria — three at once spreads attention too thin."),
-            QA("Five factors for choosing a market?", "Existing demand, similarity to home, competition, size and economics, requirements (legal, tax, data, language)."),
-            QA("What to localise first?", "Positioning and proof (local alternatives, references, language), then commercial basics, then product/support, then brand."),
-            QA("The usual first local hire?", "A senior seller or country lead who can sell and build — not a large team."),
+            QA("The board suggests Germany because 'it's the biggest market in Europe'. What else do you weigh?", "Existing demand (any organic signups or customers?), similarity to home markets, local competition, economics, and requirements — language, data hosting, and Germany's consent rules for B2B email. Size alone is a poor reason."),
+            QA("You're entering a new country on a small budget. What do you localise first?", "Positioning and proof: local alternatives, local references and language. Then commercial basics (currency, tax, contracts), then product and support, and the brand last."),
+            QA("The board wants to open a 10-person office in the new country. What do you propose instead?", "One senior seller or country lead who can sell and build, supported remotely and through partners, with success and kill criteria. Scale the team after the first customers prove demand."),
         ),
         example = """
 Crewline considers Canada (the PE plan's "next chapter").
@@ -220,9 +220,9 @@ If you do pursue a new category: write the point of view (the problem, why now, 
         ),
         listOf(
             QA("A seed-stage founder with 14 months of runway wants to 'create a category'. Your view?", "Risky: category education takes years and money. Position as a distinctive subsegment of a known category, unless the problem framing is genuinely new and buyers already pull for it."),
-            QA("What does category creation require?", "A genuinely new problem framing, a big enough market, time and money for education, the right timing, and consistent leadership."),
-            QA("The main risk of a new category?", "Buyers don't search for it, budgets don't exist for it, cycles stretch — and a better-funded competitor may harvest the demand you created."),
-            QA("How do you measure category adoption?", "Search interest in the category term, analysts and press using it, competitors adopting the language."),
+            QA("A founder is convinced they've created a new category. What must be true for that to be worth it?", "A genuinely new problem framing buyers recognise, a market big enough to pay for education, money and years to teach it, timing that buyers are ready for, and consistent leadership. Missing any one, a subsegment of a known category is safer."),
+            QA("The founder's category launch got press, but pipeline is flat and competitors are now using the term. What happened?", "Buyers don't search or budget for the new category yet, so demand stays slow — and better-funded competitors can harvest what you educated. Anchor sales in a known budget line while the category story builds."),
+            QA("Two years into a category push, the board asks if it's working. What do you show?", "Search interest in the category term, analysts and press using it, competitors adopting the language — and pipeline from buyers who use the term unprompted."),
         ),
         example = """
 Ledgerly (fintech for agencies, bootstrapped and profitable, $2.5M ARR — it can fund one major bet a year) wants to launch the category "Agency Finance OS".

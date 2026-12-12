@@ -25,7 +25,7 @@ Your job is often to stop the company doing too many things badly.
             QA("A \$4,000-a-year product with a field sales team is losing money on every deal. Which of Balfour's four fits is broken?", "Channel–model fit (the channel's cost doesn't fit the price). The four: product–market, product–channel, channel–model, model–market."),
             QA("Two companies in the same industry: one sells \$500/year, one \$150k/year. Why can't they use the same channels?", "Deal size and how the buyer buys decide which channels are viable — the first needs self-serve and low-cost channels, the second can afford sales and ABM."),
             QA("The CEO wants to try eight channels at once. What does the Bullseye method suggest?", "Brainstorm all channels, test the top three cheaply, then focus on the one that works."),
-            QA("A \$3,000-a-year product wants to add field sales and trade-show booths. Your view?", "Channel–model mismatch: the deal size can't pay for field sales. Look at self-serve, search, partners and marketplaces instead."),
+            QA("A \$3,000-a-year product with 70% gross margin has CAC of \$9,000 through inside sales. The CEO wants to hire two more reps. What do you say?", "Contribution is about \$2,100 a year, so a \$9,000 CAC takes over four years to pay back — the channel doesn't fit the model. Before adding reps, move small deals to self-serve, partners or marketplaces and keep sales for the larger accounts that can pay for it."),
         ),
         example = """
 ShiftWell ($7,560 ACV, clinics with an office manager):
@@ -89,7 +89,7 @@ The common mistake is cutting creation because "it doesn't show in attribution" 
         listOf(
             QA("Only a handful of target accounts are buying this quarter. What does the 95:5 rule say about the rest?", "About 95% are future buyers — reach them now so you're on the shortlist when they enter the market."),
             QA("The CFO says demand creation 'can't be measured'. What signals do you show?", "Self-reported attribution, branded search, direct traffic, share of voice and prospects mentioning your content."),
-            QA("A company spends everything on search and retargeting. What happens over 12–18 months?", "Growth flattens once available intent is harvested, and capture costs rise."),
+            QA("A company spends everything on search and retargeting; CPCs are up 30% in a year and volume is flat. The CFO calls it 'efficient'. What's actually happening?", "They've harvested the in-market demand that exists and are bidding against competitors for the same few buyers. Without creating demand among future buyers, capture costs keep rising. Move a share into reach and memory, and judge it on branded search and 'heard of us' within two quarters."),
             QA("The CFO wants to cut all spend that doesn't show in last-click attribution. What happens six months later?", "Capture costs rise and volume flattens as fewer future buyers know the brand — the demand creation that fed search is gone."),
         ),
         example = """
@@ -158,7 +158,7 @@ Scale gradually; most platforms punish sudden big jumps in budget. And keep paid
             "Track paid to CRM pipeline, not platform conversions.",
         ),
         listOf(
-            QA("ARPA \$630, 80% margin, target 12-month payback. What's the maximum CAC?", "\$630 × 0.8 × 12 = \$6,048."),
+            QA("ARPA \$630, 80% margin, 12-month payback target. Sales costs \$2,400 per won deal. The agency says max CAC is \$6,048 and bids to it. What's wrong?", "\$6,048 is the fully loaded ceiling. Paid media can only use what's left after sales costs — about \$3,650 per customer. Bidding to \$6,048 on media alone overshoots payback by two-thirds."),
             QA("Your targeting options shrink on every ad platform. What drives who sees your ads now?", "The creative: algorithms find audiences, and distinct creative angles tell them whom to find."),
             QA("Meta reports ROAS of 3.0 on a 30%-margin product. Making money?", "No. Break-even ROAS is 1 ÷ 0.30 ≈ 3.33, so every attributed order loses money before returns — and if some buyers were existing customers, the true return is lower still."),
             QA("Max CAC is \$6,000; 5% of demos become customers. An angle costs \$350 per demo. Keep it?", "No: \$350 ÷ 0.05 = \$7,000 implied CAC, above the \$6,000 limit. Max cost per demo is \$6,000 × 0.05 = \$300."),
@@ -235,7 +235,7 @@ Measure what matters: conversions and pipeline from organic, rankings for high-i
             "Measure organic pipeline and AI citations, not traffic.",
         ),
         listOf(
-            QA("A client's blog has 80 'ultimate guides' and no comparison pages. What order should content follow?", "Comparison/alternatives → use-case/problem → pricing/integration → broad education."),
+            QA("A client's blog has 80 'ultimate guides' and no comparison pages; leads from organic are poor. What do you build next, and why?", "Comparison and alternatives pages, then use-case and pricing/integration pages. Buyers near a decision search those, and assistants cite them; broad guides mostly feed AI summaries now."),
             QA("A CEO prefers big-volume keywords. Why start with bottom-funnel topics?", "Small volumes but high conversion and the fastest payback."),
             QA("The SEO agency reports 'traffic up 40%'. What should it report instead?", "Organic pipeline, rankings on high-intent terms, and AI citations."),
             QA("Organic traffic is down 25% year on year, but demos from organic are up. Problem?", "Probably not: AI answers and summaries absorb low-intent clicks while high-intent pages still convert. Report pipeline from organic, not traffic."),
@@ -306,7 +306,7 @@ Protect deliverability and reputation. The rules are concrete now: Gmail and Yah
             "Measure target accounts, not leads.",
         ),
         listOf(
-            QA("You have 5 dream accounts, 40 similar mid-market accounts and 500 smaller ones. Which ABM tier for each?", "One-to-one, one-to-few, one-to-many."),
+            QA("You have 5 dream accounts worth \$300k a year each, 40 similar mid-market accounts and 500 smaller ones — and budget for one ABM programme. Where does it go?", "One-to-one on the 5 (each justifies dedicated research and plays), one-to-few on the 40 (clustered by industry and trigger), and the 500 through one-to-many programmatic and content. If budget allows only one, start with the 40: enough value per account, enough volume to learn."),
             QA("Every competitor now sends AI-personalised emails. What's your edge?", "Relevance — a true observation and a real hypothesis for this account — because personalisation is cheap now."),
             QA("The CEO asks if ABM is working after one quarter. What do you show?", "Coverage of target accounts and buying committees, engagement, meetings, pipeline and win rate on target accounts."),
             QA("An SDR team sends 2,000 AI-personalised emails a week with a 0.3% reply rate. Fix?", "Shrink the list to the ICP with real triggers, raise relevance (a true observation and hypothesis), and protect deliverability — volume without relevance is now worthless."),
@@ -374,10 +374,10 @@ All three create relationships that attribution struggles to see. Track sourced 
             "Prefer curated dinners and meeting plans over booths.",
         ),
         listOf(
-            QA("A practice-management vendor, an agency and a distributor all want to partner. Which partner type is each?", "Integration, referral and reseller."),
+            QA("A practice-management vendor wants an integration, an agency wants referral fees, and a distributor wants to resell. You can staff one partnership this quarter. Which, and why?", "Usually the integration with the vendor your ICP already uses: it improves the product, gives a reason for both sales teams to talk, and reaches customers at the moment they buy. Referral and resale come later, once there's proof."),
             QA("You have \$30k for events targeting \$100k+ deals. Booth or something else?", "Small curated dinners or roundtables for target buyers usually beat a booth."),
             QA("45% of partner-sourced pipeline comes from one vendor, which has just launched a module that competes with your client. What do you do?", "Treat it as a concentration risk now: keep the relationship professional, but start two or three partners in adjacent categories, move the shared customers onto direct relationships (lifecycle, success, community), and cap any single partner at about a third of pipeline. Don't wait for the leads to dry up."),
-            QA("A partnership was signed six months ago and has produced nothing — but the partner's CEO says they're 'fully committed'. What do you check, and what do you change?", "Clear value for the partner, simple enablement, and one owner on each side with targets — signatures without operating cadence produce nothing."),
+            QA("A partnership signed six months ago has produced nothing — but the partner's CEO says they're 'fully committed'. What do you check, and what do you change?", "Whether their reps gain anything from introducing you, whether enablement is simple enough to use on a call, and whether each side has one named owner with a target. Set a 60-day plan with joint targets and a review; if nothing moves, stop investing in it."),
         ),
         example = """
 ShiftWell partner deal with a practice-management software vendor: an integration (appointments sync), a 20% referral fee on first-year revenue, co-written guide for multi-practitioner clinics, and joint webinar for the vendor's customers. One partner manager owns it on each side. Target: 25% of new pipeline from the partner within two quarters.
@@ -443,9 +443,9 @@ This changes fast. Treat specifics as hypotheses to test, not rules — and keep
             "Add 'how did you hear about us?' to every form.",
         ),
         listOf(
-            QA("An AI assistant describes your client inaccurately. What drives visibility and accuracy in AI answers?", "Answer-shaped pages, third-party mentions, consistent facts everywhere, and citable original data."),
+            QA("An assistant describes your client with last year's pricing and a product line it dropped. Where do you look first?", "At what the assistant is reading: outdated third-party pages (directories, review profiles, partner listings), the client's own old pages still indexed, and whether its crawler can reach the current site at all. Fix the sources and the crawl access, then re-check monthly."),
             QA("The CEO asks if you're showing up in AI search. How do you measure it?", "Track mentions in AI answers to a fixed set of category questions, plus self-reported attribution."),
-            QA("Organic traffic fell 20% after AI summaries rolled out. Panic?", "Not yet — visitors who arrive are better informed; report organic pipeline, not traffic."),
+            QA("Organic traffic fell 20% after AI summaries rolled out, and the CEO wants to cut the content budget. What do you check before agreeing?", "Organic pipeline and conversion by page type. If high-intent pages still convert, the lost traffic was low-intent reading answered in the summary. Cut the generic posts, keep and fund the comparison, use-case and pricing pages, and track AI citations."),
             QA("Three AI assistants describe your client as 'a general scheduling tool'. What's the fix?", "Consistent descriptions of category, audience and differentiators across your site, partners, reviews and profiles; answer-shaped pages; and citable original data — then re-check monthly."),
         ),
         example = """
@@ -515,8 +515,8 @@ Beware vanity wins: a higher click-through rate that brings worse leads is a los
             "Log every result, including failures.",
         ),
         listOf(
-            QA("A teammate says 'let's try a new headline'. Rewrite it as a proper hypothesis.", "If we [change the headline to X], then [demo conversion] will [rise by Y], because [buyers care about Z]."),
-            QA("You have twelve test ideas and capacity for three. How do you choose?", "Score them with ICE — impact, confidence, ease — and run the top three."),
+            QA("A teammate says 'let's try a new headline'. What do you ask for before it runs?", "A hypothesis with a reason and a measure: 'If we lead with double bookings, demo conversion will rise from 2% to 3%, because interviews show it's the top pain' — plus the sample size, duration and kill rule, set in advance."),
+            QA("Twelve test ideas, capacity for three. The CEO's favourite is a button-colour test. How do you choose?", "Score each on impact, confidence and ease (ICE) — and weight impact toward the riskiest strategic assumption. A button colour rarely tests anything that matters; run the three that would change a decision."),
             QA("A B2B site gets 40 demo requests a month. How should that change your testing?", "Test bigger changes and fewer at once — small tweaks will never reach significance."),
             QA("A landing-page test shows +40% conversion after three days and 60 conversions. Ship it?", "Not yet: the sample is too small and the window too short — novelty and noise. Run to the pre-set size or duration, and check lead quality downstream."),
         ),

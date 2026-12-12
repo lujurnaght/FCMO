@@ -25,8 +25,8 @@ A CEO who trusts your judgment renews and refers. One who has to check your work
             "Bring options with a recommendation.",
         ),
         listOf(
-            QA("Your CEO learns about a bad week from the dashboard before hearing it from you. Which rules for the CEO relationship broke?", "No surprises and the weekly 1:1 — the rules: weekly 1:1, no surprises, disagree privately/commit publicly, options with a recommendation, revenue language."),
-            QA("The founder built the business on trade shows; you want to cut them. How do you change a past decision?", "With evidence, and respect for why it worked before."),
+            QA("Your CEO learns about a bad pipeline week from the dashboard before hearing it from you. Which rules broke, and what do you do now?", "No surprises, and the weekly one-to-one that should have carried it. Now: tell them yourself today — what happened, why, what you're doing — and agree that bad news reaches them from you before any dashboard."),
+            QA("The founder built the business on trade shows; the data says cut three of five. How do you bring it to them?", "Respect why it worked before, show what changed with evidence (cost per opportunity by show), keep the two that still produce, and propose a test for the rest. Attacking a founder's past success makes them defend it."),
             QA("The CEO publicly overrules your recommendation in front of the team. What do you do?", "Commit in public, disagree in private: support the decision in the room, then raise your concerns one-to-one with evidence and a checkpoint to revisit."),
             QA("Your new CEO is a former CFO who skims your narrative updates. What do you change?", "Lead with the numbers — cost per opportunity, payback, variance to plan — and cut the narrative. Match reporting to the CEO's background, and ask what they want to see."),
         ),
@@ -94,9 +94,9 @@ Handle resistance directly and kindly: ask what's behind it. Usually it's fear o
             "Credit the team publicly; own misses yourself.",
         ),
         listOf(
-            QA("You inherit a demotivated team of three. What's your first move?", "One-to-ones: what's working, what's frustrating, what they'd change."),
-            QA("You set ambitious targets alone and the team ignores them. What went wrong?", "People commit to goals they helped shape — involve them in setting targets."),
-            QA("The team is slow. What's often the fastest way to raise performance?", "Removing obstacles."),
+            QA("You inherit a demotivated team of three who've had four marketing leaders in two years. What's your first week?", "One-to-ones with each: what's working, what's frustrating, what they'd change. Then fix one thing they raised quickly. Trust comes from being heard and seeing action, not from a new plan."),
+            QA("You set ambitious quarterly targets alone; the team quietly ignores them. What do you change next quarter?", "Set them together: share the business goal and the constraints, let the team propose how to get there and what it needs. People commit to goals they helped shape."),
+            QA("The team is slow to ship. Before pushing harder, what do you look for?", "Obstacles you can remove: slow approvals, missing access, unclear priorities, too many projects at once. Removing one blocker often does more than any amount of pressure."),
             QA("A team member quietly ignores the plan and runs their own projects. First move?", "A direct, private conversation: ask what's behind it (disagreement, fear, overload), listen, then agree ownership and a target they help set."),
         ),
         example = """
@@ -162,9 +162,9 @@ Turn each case into several assets: a one-page PDF, a LinkedIn post, a talk sect
             "Ask for the testimonial at the win, and offer to draft it.",
         ),
         listOf(
-            QA("Your case study is a list of activities. What structure should it follow?", "Situation, what you did (key decisions), results with a time frame, and a quote."),
-            QA("When is the best moment to ask a client for a testimonial?", "At the moment of a win."),
-            QA("The client says yes to a testimonial but never writes it. How do you make it easy?", "Offer to draft the quote for their approval."),
+            QA("Your case study lists 14 activities over six months. A prospect skims it in 20 seconds. What should they read?", "Situation, the two or three key decisions, results with numbers and a time frame, and the client's quote — under 200 words."),
+            QA("The client just told you pipeline hit a record. When do you ask for a testimonial, and how?", "Now, at the moment of the win — offer to draft a short quote in their words for their approval, and ask if they'd be a reference for one similar company."),
+            QA("The client agreed to a testimonial six weeks ago and hasn't written it. What do you do?", "Draft it for them from their own words on calls, keep it to two sentences with one number, and ask for a yes or an edit. Most people want to help; they don't want to write."),
             QA("Your best result has no baseline recorded. Can you still use it as a case study?", "Only carefully — reconstruct the baseline from data the client can verify, or describe it qualitatively. Then record baselines on day one for every future client."),
         ),
         example = """
@@ -229,9 +229,8 @@ Handled well, a crisis builds more trust than a smooth quarter.
             "Own your part; never blame the team in public.",
         ),
         listOf(
-            QA("Pipeline missed by 25%. How do you structure the message to the CEO?", "What happened, why (including your part), the plan, and what you need."),
-            QA("One month of pipeline is down 20%. Pattern or variance?", "One month may be variance; three is a pattern — investigate, but don't overreact yet."),
-            QA("You can see you'll miss the quarterly target. Better than missing silently?", "Revise it early with a clear reason."),
+            QA("Pipeline missed by 25% and the CEO asks 'what happened?'. Structure your answer.", "What happened (the facts), why (including your part), the plan to recover with dates, and what you need from them. In that order, without defending first."),
+            QA("Pipeline is down 20% this month after a strong quarter. The CEO wants to change channels. What do you say?", "One month can be variance; three is a pattern. Check whether the drop is in one source or segment, explain what you're watching, and set a date to decide — don't overreact to one data point."),
             QA("You realise mid-month you'll miss the quarter's pipeline target by 25%. When do you tell the CEO?", "Now — before the dashboard or sales tells them — with facts, your honest diagnosis including your part, the recovery plan with dates, and what you need from them."),
         ),
         example = """
@@ -296,8 +295,8 @@ When you leave: a handover document (strategy, decisions, dashboards, access, op
         ),
         listOf(
             QA("A client ends a retainer after hitting every goal. Which of the three classic reasons is it, and how could you have prevented it?", "Goals reached with nothing new (others: weakened relationship, invisible value). Agree the next goals before the current ones are met."),
-            QA("The CEO asks how you'd ideally end the engagement. What's the best answer?", "By hiring and onboarding my full-time replacement."),
-            QA("Your last week with a client. What do you leave behind?", "A handover document, a final review against the baseline, and case-study and referral requests."),
+            QA("The CEO asks how you'd ideally end the engagement. What's the best answer, and why say it now?", "By hiring and onboarding my full-time replacement, then stepping down to advisory. Saying it early builds trust — you're there to build their capability, not create dependence."),
+            QA("It's your last week with a client. What do you leave behind?", "A handover document (plan, owners, agent workflows, dashboards, decisions log), a final review against the day-one baseline, and requests for a case study and introductions."),
             QA("Goals were hit and the client is considering ending the retainer. Is that a failure?", "Not necessarily — plan the exit well (hire your replacement, hand over, step down to advisory). A great ending produces referrals and often a return later."),
         ),
         example = """
@@ -374,8 +373,8 @@ Writing rules that make the difference:
         ),
         listOf(
             QA("Your monthly update starts with three paragraphs of activity before the recommendation. What does Minto say?", "Put the answer first, then the grouped supporting points, then evidence — executives may never reach paragraph four."),
-            QA("Write the SCQA skeleton for proposing a budget shift.", "Situation (agreed facts), Complication (what changed or is wrong), Question (what it raises), Answer (your recommendation)."),
-            QA("What does MECE mean for your supporting points?", "Mutually exclusive (no overlap) and collectively exhaustive (together they cover the whole case)."),
+            QA("You're proposing to move \$15k a month from search to partners. Draft the opening of the memo.", "Situation: pipeline is on plan this quarter. Complication: non-brand search costs rose 38% while partner opportunities cost about half as much. Question: how do we protect growth as search gets dearer? Answer: move \$15k a month to partners, reviewed at 60 days."),
+            QA("Your three supporting points are 'partners are cheap', 'partners close faster' and 'partners are cost-effective'. What's wrong?", "They overlap — two say the same thing — and they miss the risk. MECE points don't overlap and together cover the case: cost and conversion, capacity to absorb the money, and the downside if it fails."),
             QA("Why send a memo instead of presenting slides for a big decision?", "Sentences force complete reasoning, everyone arrives informed, and the meeting is used to decide, not to present."),
             QA("A slide is titled 'Q3 partner update'. Better title?", "A conclusion: 'Partners now produce our cheapest pipeline — $310 per opportunity vs $690 in search.'"),
         ),
@@ -461,8 +460,8 @@ Because you're part-time, the system has to carry the change on the days you're 
         ),
         listOf(
             QA("You announced a new lead definition by email; three weeks later nobody uses it. Which steps did you skip?", "Urgency, the coalition (sales leader and CEO visibly behind it), specific first steps and changes to the environment (CRM fields, routing, dashboard)."),
-            QA("Kotter's first two steps, and why they matter?", "Create urgency and build a guiding coalition — most failed changes skip them."),
-            QA("In Switch, what are the Rider, the Elephant and the Path?", "The rational side (needs clear direction), the emotional side (needs motivation, a change that feels doable), and the environment (shape it so the new behaviour is easy)."),
+            QA("You want sales to adopt a new lead definition. Before announcing anything, what two steps do most failed changes skip?", "Creating urgency (show the cost of the current definition in lost deals) and building a guiding coalition (the sales leader and CEO visibly behind it)."),
+            QA("Reps agree the new routing makes sense but keep using the old spreadsheet. What does Switch suggest?", "The Rider is convinced; the Elephant isn't motivated and the Path is too hard. Make it feel doable (one small step), show a rep who benefited, and change the environment — remove the spreadsheet, make the CRM the only route."),
             QA("You're cutting a trade show the events manager loves. What does Bridges suggest?", "Acknowledge the ending and its value, explain why, and give the person a meaningful role in the new approach."),
             QA("Why are early wins critical in a fractional engagement?", "They build belief and momentum, show the change works, and protect it when you're not in the room."),
         ),

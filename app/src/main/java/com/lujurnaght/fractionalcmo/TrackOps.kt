@@ -32,9 +32,9 @@ The payoff is unglamorous but huge: every later decision in your plan — budget
         ),
         listOf(
             QA("Marketing reports 180 MQLs; sales says 40 are real. What's the root problem?", "No shared definitions and no agreed qualification — a RevOps problem, not a lead problem. Fix definitions and the handoff first."),
-            QA("The bowtie's two sides?", "Left: winning the customer (awareness, education, selection). Right: the recurring part (onboarding, impact, expansion), joined at the commitment."),
-            QA("The four RevOps foundations, in order?", "Definitions, data, process, reporting."),
-            QA("When does a company usually need a dedicated RevOps hire?", "Around five or more reps, or when systems complexity starts costing deals."),
+            QA("The CEO's funnel dashboard stops at 'closed won'. Customer success has its own spreadsheet. What view are you missing, and why does it matter?", "The bowtie: the right-hand side — onboarding, impact, expansion — after the commitment. In recurring revenue most value is earned after the sale; a funnel that stops at won hides churn and expansion levers."),
+            QA("You're asked to 'fix the dashboards' at a client whose stage definitions differ between marketing and sales. Where do you start?", "With definitions, then data, then process, then reporting — in that order. Dashboards built on disputed definitions just automate the argument."),
+            QA("A 3-rep company asks whether to hire a full-time RevOps manager. What do you advise?", "Usually not yet: fix definitions and the CRM with a part-time specialist or yourself. A dedicated hire makes sense around five or more reps, or when systems complexity is visibly costing deals."),
         ),
         example = """
 ShiftWell, week one. Findings:
@@ -94,10 +94,10 @@ Hygiene as a habit: a weekly report of opportunities with past close dates, miss
         ),
         listOf(
             QA("Your forecast weights by stage, but reps move deals to 'Proposal' at the first friendly call. What's broken?", "Stages lack exit criteria based on buyer actions, so stage-weighted forecasts are fiction. Define criteria and enforce them at stage change."),
-            QA("Three source fields worth tracking?", "Original source (automatic), opportunity source (the motion), self-reported source (the buyer's answer)."),
+            QA("The CRM has one 'Lead source' field that reps overwrite. Partner deals show as 'Website'. What do you set up?", "Three fields: original source (automatic, locked), opportunity source (the motion that created the deal) and self-reported source (the buyer's own answer). Then partners and referrals stop disappearing into 'Website'."),
             QA("Original source says 'Paid search'; the buyer says 'my VC recommended you'. What do you learn?", "Last-touch tracking credits the capture channel; the real creator was a referral. Self-reported source reveals demand creation."),
             QA("Why a short fixed list of closed-lost reasons?", "Comparable data for positioning and qualification decisions; free text is rarely analysed."),
-            QA("What belongs in a weekly CRM hygiene report?", "Opportunities with past close dates, missing amounts, or no activity in 30 days."),
+            QA("Pipeline review takes an hour because half the deals have past close dates and no amounts. What do you install?", "A weekly hygiene report to each rep and manager — past close dates, missing amounts, no activity in 30 days — reviewed before the pipeline meeting, with stage-exit rules enforced in the CRM."),
         ),
         example = """
 ShiftWell CRM rebuild (6 weeks, freelance admin + you):
@@ -157,10 +157,10 @@ Marketing should own the routing design with sales and ops, because it decides w
         ),
         listOf(
             QA("Demo requests are up 30%, meetings held are flat. What do you check first?", "Response time (median and 90th percentile) and demo-request-to-meeting-held rate — leads are probably leaking between form and first contact."),
-            QA("What did the 2011 HBR study find about response time?", "Firms contacting leads within an hour were nearly seven times as likely to qualify them as those waiting even an hour longer."),
-            QA("Why match leads to accounts before routing?", "Leads from existing customers or open deals belong with the account owner; random routing creates confusion and duplicate outreach."),
+            QA("Sales says response time 'doesn't matter for considered purchases like ours'. What evidence do you bring, and what do you test?", "The 2011 HBR study of over a million leads: contacting within an hour made qualification about seven times as likely as waiting longer. Test it on the client's own data — alternate weeks of 10-minute and next-day follow-up for top-fit demo requests — and measure meetings held."),
+            QA("An existing customer's office manager fills in the demo form and gets a cold call from a new SDR. What's missing?", "Lead-to-account matching before routing: leads from customers or open deals go to the account owner, not the general pool."),
             QA("Why measure the 90th percentile, not the average?", "The slow tail — leads left for days — is where demand dies; averages hide it."),
-            QA("Where should poor-fit leads go?", "Self-serve, nurture or a useful resource — not into sales' queue."),
+            QA("Sales complains about 'junk' small-clinic leads clogging the queue. What do you change?", "Route poor-fit leads elsewhere automatically — self-serve signup, a nurture track or a useful resource — so sales only sees leads that fit. Don't just filter them out; they can still become customers cheaply."),
         ),
         example = """
 ShiftWell routing redesign:
@@ -220,10 +220,10 @@ The MQL as a target is the trap. Once marketing is measured on MQL volume, scori
         ),
         listOf(
             QA("A perfect-fit account browses the blog; a 2-person company requests a demo. What does a single combined score get wrong?", "It can rank them equally. A fit × intent grid sends the first to ABM/nurture and the second to self-serve, each correctly."),
-            QA("How do you build a scoring model?", "From 12–24 months of won/lost data: find the fit attributes and behaviours that separate won from lost, weight them, add negatives, validate."),
-            QA("How do you validate a scoring model?", "Check what share of closed-won revenue came from the top cells; if it isn't most of it, rebuild."),
+            QA("The client's lead score was set by marketing's gut three years ago. How do you rebuild it?", "From 12–24 months of won and lost deals: find the fit attributes and behaviours that separate them, weight them, add negatives (wrong size, competitors), decay behaviour points, and validate against revenue."),
+            QA("You've built a new fit × intent model. How do you know it works before rolling it out?", "Back-test it: what share of closed-won revenue came from the top cells? If the top fifth of leads doesn't hold most of the won revenue, rebuild before launch."),
             QA("Why score accounts as well as people in B2B?", "Buying committees: several people engaging from one account is a stronger signal than one person's activity."),
-            QA("Why shouldn't marketing be targeted on MQL volume?", "Scores inflate to hit the target; measure qualified pipeline and revenue instead."),
+            QA("The board target for marketing is 'MQLs per month'. Scores are creeping up and sales accepts fewer leads. What do you change?", "Move the target to qualified pipeline and revenue. An MQL target rewards inflating scores; measuring what sales accepts and wins removes the incentive."),
         ),
         example = """
 ShiftWell scoring from 18 months of deals (212 won, about 950 lost or no decision):
@@ -278,10 +278,10 @@ Expect gaps. Privacy changes, ad blockers and cross-device journeys mean trackin
         ),
         listOf(
             QA("Google Ads reports a cost per conversion of $90, but pipeline from search is poor. What's likely wrong?", "It's optimising for form fills. Import downstream events (qualified lead, opportunity, won with value) so bidding targets buyers, not form-fillers."),
-            QA("What's in a tracking plan?", "Every important event, where it's captured, its properties, and its owner."),
-            QA("Why store UTMs on the first visit?", "So the original source survives until conversion days or weeks later and reaches the CRM."),
-            QA("What changed for advertisers reaching EEA users in March 2024?", "Google began requiring consent signals (Consent Mode v2) via a consent platform, including for uploaded customer data."),
-            QA("Does server-side tracking remove the need for consent?", "No — it improves data quality and control, but consent rules still apply."),
+            QA("Six months in, nobody trusts the 'demo requested' number because three tools count it differently. What should have existed first?", "A tracking plan: each important event, where it's captured, its properties and its owner — with one system as the source of truth."),
+            QA("Most demos come a week after the first visit, and the CRM shows them all as 'Direct'. What's the fix?", "Capture UTMs and referrer on the first visit, store them in a first-party cookie or the form, and pass them to the CRM with the conversion — so the original source survives the gap."),
+            QA("A client runs Google Ads to EEA and UK visitors with no consent banner. What do you tell them?", "In the EEA, Google requires consent signals (Consent Mode v2) for ad personalisation and measurement, and uploaded customer data needs consent — without it, the campaigns lose data and the client carries legal risk. In the UK, analytics-only cookies may now be exempt, but advertising cookies still need consent."),
+            QA("The developer suggests moving tracking server-side 'so we don't need consent'. Your answer?", "No — server-side tracking improves data quality and control, but consent rules still apply to what's collected and shared."),
         ),
         example = """
 ShiftWell tracking fix:
@@ -351,9 +351,9 @@ Present it to the CEO as a one-page decision: cost before and after, what it fix
         ),
         listOf(
             QA("The paid agency owns the client's Google Ads account. Why does it matter?", "If the agency leaves, the history, audiences and conversion data can leave with it. Move ownership to the client, with the agency given access."),
-            QA("Six things to check for each tool in an audit?", "Purpose, cost and terms, owner and real usage, overlap, integration, account ownership."),
+            QA("You're auditing a stack of 23 tools. What do you check for each one?", "Purpose, cost and terms (renewal dates), owner and real usage, overlap with other tools, integration with the CRM, and who owns the account. Usage and overlap usually find the savings."),
             QA("Best-of-breed tools or an integrated suite for a $5M company?", "Usually fewer, well-integrated tools — often the CRM's own marketing automation — because unconnected tools create manual work and bad data."),
-            QA("How do you present a stack audit to the CEO?", "One page: cost before and after, what it fixes, risks, migration plan with dates."),
+            QA("Your stack audit found \$48k of savings and three integration gaps. How do you present it to the CEO?", "One page: cost before and after, what it fixes (in pipeline or hours), risks, and a migration plan with dates. Not a tool-by-tool tour."),
         ),
         example = """
 ShiftWell stack audit: 14 tools, $6,900 a month.

@@ -25,8 +25,8 @@ Careful with LTV for young companies: churn data is thin, so LTV is a guess. Pay
             QA("CAC is \$7,500, ARPA \$630/month, gross margin 80%. What's payback?", "\$7,500 ÷ (\$630 × 0.8) = about 14.9 months."),
             QA("ARPA \$630/month, 80% margin, 2.5% monthly churn. The board deck shows LTV computed at 1% churn 'because that's our best segment'. What do you put on the slide?", "Blended LTV: \$630 × 0.8 ÷ 0.025 = \$20,160 — and the segment figure separately. Using the best segment's churn for the whole base overstates LTV by 2.5×."),
             QA("LTV is \$20,160 and CAC \$7,500. The CEO calls it healthy. Is it?", "No — about 2.7:1, below the classic ~3:1. The fix is mix: per-channel CAC and churn by segment will show which channel brings short-lived customers."),
-            QA("Blended CAC looks fine, but one channel costs \$14,800 per customer. Why compute CAC per channel?", "Blended CAC hides channels that lose money; per-channel CAC shows where to cut and where to scale."),
-            QA("Blended CAC is \$7,500 and payback 15 months — 'fine'. What's your next question?", "CAC and payback by channel and segment. Blended numbers can hide a channel with a 29-month payback behind a cheap referral channel."),
+            QA("Blended CAC is \$7,500. Partners: \$3,100. Google Ads: \$14,800 — mostly small clinics churning at 5.1% a month. The CEO wants to cut partners because 'they're small'. What do you say?", "Cut the other way. Partners pay back in about six months; Google Ads' small clinics leave after about 20 months on average, before a 29-month payback. Move budget from Ads into partners, and route small clinics to self-serve."),
+            QA("Blended CAC is \$7,500 and payback 15 months — 'fine', says the CFO. What's your next question, and why?", "CAC and payback by channel and segment. Blended numbers hide a money-losing channel behind a cheap one; you can't decide where to cut or scale from a blend."),
         ),
         example = """
 ShiftWell: S&M cost last quarter $240,000; 32 new clinics → CAC $7,500.
@@ -93,7 +93,7 @@ Build it in a sheet with assumptions in one place so you can change a rate and s
             "Fix the worst conversion step before buying more volume.",
         ),
         listOf(
-            QA("The CEO wants \$1M of new ARR. In what order do you build the reverse funnel?", "Revenue → deals → opportunities → qualified leads → leads → traffic or touches."),
+            QA("The CEO wants \$1M of new ARR next year and asks for 'more leads'. How do you answer — in numbers?", "Work backwards: \$1M ÷ ACV = deals; ÷ win rate = opportunities; ÷ lead→opp = qualified leads; and by month, one sales cycle earlier. Then show which conversion step is weakest — fixing it is usually cheaper than more leads."),
             QA("The sales cycle is 90 days and revenue is needed in Q3. When must the leads arrive?", "One cycle earlier — in Q2 — because leads become revenue a cycle later."),
             QA("Lead→opp is 12% (it was 25% a year ago), opp→win 30% (steady), visit→lead 2% (steady). Where do you invest first?", "Lead → opportunity: it halved while the other steps held, so something changed — lead quality, routing or sales follow-up. Diagnose and fix that before buying more volume."),
             QA("The reverse funnel says you need 2,400 qualified leads; you get 1,400. The CEO says 'buy more leads'. Your answer?", "First check the weakest conversion step: raising one step (e.g. lead → opportunity from 30% to 40%) can close much of the gap more cheaply than buying volume."),
@@ -166,7 +166,7 @@ Look at churn reasons by segment. You'll often find that churned customers match
             "Treat onboarding and expansion as marketing work.",
         ),
         listOf(
-            QA("Last year's customers paid \$2M; the same customers pay \$2.3M now. What's NRR and what does it mean?", "115%: expansion outweighs churn and contraction."),
+            QA("Last year's customers paid \$2M; the same customers pay \$2.3M now — NRR 115%. The CEO says retention is solved. What do you check?", "Gross revenue retention and logo churn by segment. 115% NRR can hide heavy churn among small customers behind a few large expansions — and buyers and lenders look at GRR first."),
             QA("A cohort's retention curve drops for six months, then flattens at 70%. Good or bad sign?", "Good: a loyal core of well-fit customers; the early drop is usually poor-fit acquisition."),
             QA("Churn is high in the first 90 days. Where should you look first?", "At acquisition: wrong customers sold the wrong promise — not at retention campaigns."),
             QA("NRR is 115% but logo churn is 30% a year. Healthy?", "Not necessarily: a few big customers expanding can mask many small ones leaving. Look at logo churn and NRR by segment before celebrating."),
@@ -237,8 +237,8 @@ Forecasts are always wrong; good ones are explained. Write the assumptions next 
         ),
         listOf(
             QA("72 open opportunities, 22% win rate, \$7,560 deals, 45-day cycle. The CEO wants to 'just shorten the cycle' to grow faster. What's the velocity, and is that the right lever?", "(72 × 0.22 × \$7,560) ÷ 45 ≈ \$2,660 a day, about \$80k of new ARR a month. A shorter cycle pulls revenue forward once; unless fewer deals go stale, steady-state bookings depend on win rate and qualified volume. Push win rate first."),
-            QA("Win rate is 25% and next quarter's target is \$500k. How much pipeline do you need?", "About 4× — roughly \$2M."),
-            QA("The board stopped trusting marketing's forecasts. What makes a forecast trustworthy?", "Stated assumptions, monthly updates, and variances explained — not just a number."),
+            QA("Win rate is 25% and next quarter's target is \$500k. Pipeline for next quarter stands at \$1.3M. What do you do now?", "Coverage is 2.6× against roughly 4× needed (about \$2M). Raise the gap today with the CEO and sales: which sources can add \$700k of qualified pipeline in time, and what the target looks like if they can't."),
+            QA("Your last two forecasts missed by 30% and the board stopped trusting them. What changes in how you forecast?", "Write down the assumptions (conversion rates, cycle, coverage), update monthly, and explain every variance against them. A forecast people trust is one whose misses are explained, not one that's never wrong."),
             QA("Pipeline coverage for next quarter is 2.1× at a 25% win rate, eight weeks out. What do you say and do?", "Raise it now: coverage implies roughly half the target. Present the gap, the realistic recovery (which deals, which sources), and reset expectations if needed — before the quarter, not after."),
         ),
         example = """
@@ -313,7 +313,7 @@ A CMO fluent in these numbers is treated as an executive. One who reports only l
         listOf(
             QA("Net new ARR last quarter \$190k on prior-quarter S&M of \$240k. Magic number, and is it efficient?", "0.79 — above ~0.75, efficient."),
             QA("Net burn \$300k, net new ARR \$190k. Burn multiple, and verdict?", "1.58. On David Sacks's original scale (under 1 amazing, 1–1.5 great, 1.5–2 good, 2–3 suspect, above 3 bad) it's 'good' — but investors in tighter markets expect nearer 1, so show the path down."),
-            QA("Growth 25%, profit margin 10%. Does the company pass the Rule of 40?", "No — 35%."),
+            QA("Growth 25%, profit margin 10% (Rule of 40: 35%). The CEO wants to cut marketing to reach 40% by margin alone. What's your view?", "Show both routes: cutting efficient spend can raise margin but slow growth by more. Cut only the channels with poor payback, keep the efficient ones, and show the board the mix that gets to 40 without stalling growth."),
             QA("Magic number is 0.4 and the board is alarmed. What context do you bring?", "Which spend is new (channels that haven't matured yet), seasonality, and the sales cycle lag — then the plan to raise it. A low magic number with a clear explanation is survivable; an unexplained one isn't."),
         ),
         example = """
@@ -378,8 +378,8 @@ Prepare the CEO before the meeting. A board meeting should never be the first ti
             "Brief the CEO before every board meeting.",
         ),
         listOf(
-            QA("You're splitting a \$600k budget. How does 70/20/10 allocate it?", "\$420k to proven channels, \$120k to promising ones, \$60k to experiments."),
-            QA("What does the board want on marketing's one slide?", "Pipeline and revenue by source vs plan, efficiency trend, what changed, and the next bets."),
+            QA("You're splitting a \$600k budget. The CEO wants all of it on the channel that worked last year. How do you allocate, and why?", "Roughly 70/20/10: \$420k on proven channels, \$120k on promising ones, \$60k on experiments. Proven channels saturate and costs rise; without a pipeline of tested channels, next year's growth has nowhere to come from."),
+            QA("The board deck has nine marketing slides of activity. What do you replace them with?", "One slide: pipeline and revenue by source against plan, the efficiency trend (payback or CAC), what changed and why, and the next bets. Activity goes in an appendix, if anywhere."),
             QA("You've found a 30% pipeline miss two days before the board meeting. Who hears first?", "The CEO — never surprise the CEO in front of the board."),
             QA("A founder asks, 'What percentage of revenue should we spend on marketing?' What's your answer?", "There's no right percentage: build bottom-up from the pipeline the plan needs and the cost per opportunity by channel, then sanity-check against benchmarks for the stage and growth target."),
         ),
@@ -447,7 +447,7 @@ Ask for the P&L in the diagnostic. Founders sometimes hesitate; explain that you
             "For DTC, check first-order contribution and repeat rate.",
         ),
         listOf(
-            QA("Two products: 80% and 40% gross margin. Why does the CMO care?", "Gross margin sets how much you can afford to pay for a customer — the low-margin product supports far less CAC."),
+            QA("Two products: one at 80% gross margin, one at 40%. Sales wants equal ad budgets. What do you say?", "No — the 40% product supports half the CAC for the same payback. Set separate CAC ceilings from each product's margin and fund the 80% product's acquisition first."),
             QA("A DTC order of \$96 at 58% margin, with \$62 ad cost. What's its contribution after marketing?", "\$96 × 0.58 ≈ \$55.70 of contribution, minus \$62 ≈ −\$6.30 — the first order loses money."),
             QA("Your plan pays back in 18 months; runway is 12 months. What do you do?", "Change the plan: a plan's payback must fit inside the runway (unless new funding is certain)."),
             QA("A founder refuses to share the P&L during the diagnostic. What do you do?", "Explain you can't recommend spend without margin and runway; offer a confidentiality agreement or ranges. If they still refuse, it's a signal about trust and fit — consider walking away."),

@@ -37,7 +37,7 @@ The CMO's role is to make the case for brand in the language of the business: pi
             QA("Paid search CPCs keep rising and volume is flat, though the product is good. What's the brand explanation?", "In-market demand is harvested; capture channels saturate. Growth needs more buyers to know the brand before they enter the market."),
             QA("Mental vs physical availability in B2B — one example of each?", "Mental: being thought of when the board asks why pipeline is flat. Physical: listed on the marketplace, integrated with their stack, easy to procure and trial."),
             QA("Where does brand strength show up in a B2B company's own data?", "Win rate vs known competitors, sales-cycle length, discount levels, branded search, self-reported 'heard of you before' on deals."),
-            QA("Acquisition or loyalty strategy — what did Binet & Field find for B2B?", "Acquisition (reaching new buyers) is markedly more effective than loyalty-led strategies."),
+            QA("The CEO wants to shift budget from acquisition to a loyalty programme 'because keeping customers is cheaper'. What does the evidence say?", "Binet and Field found acquisition-led strategies markedly more effective than loyalty-led ones, in B2B too — growth comes mostly from more buyers. Fix retention through fit and product, but keep reaching new buyers."),
         ),
         example = """
 ShiftWell, month two. Sales data: when a prospect says they'd heard of ShiftWell before the first call, win rate is 31%; when they hadn't, 11%. Average discount: 9% vs 19%.
@@ -99,10 +99,10 @@ For B2B, assets matter even more than most founders think. Categories look alike
         ),
         listOf(
             QA("A founder wants a full rebrand because they're 'bored of the logo'. What do you check first?", "The fame and uniqueness of the current assets among buyers. Boredom is internal; buyers have seen it far less. Keep what's famous and unique."),
-            QA("Romaniuk's two measures of a distinctive asset?", "Fame (share of category buyers linking it to the brand) and uniqueness (share linking it only to this brand)."),
+            QA("Your team rates the new tagline 'iconic'. How do you find out if it's a real asset?", "Measure it among category buyers: fame (what share link it to your brand) and uniqueness (what share link it only to you). Internal familiarity isn't fame."),
             QA("An asset scores high fame but low uniqueness. What do you do?", "Don't rely on it — it's shared with competitors. Invest in a unique asset instead."),
             QA("An award-winning ad tested well, but half of viewers credited it to the market leader. What went wrong?", "Weak branding: no distinctive assets early and prominent, so the memory went to someone else."),
-            QA("How to test an asset cheaply in B2B?", "Show it to ICP buyers with the name removed and ask which brand it brings to mind; 100–200 for numbers, 20 interviews for a first read."),
+            QA("You have no research budget. How do you test whether the zip pull, the colour and the tagline are real assets?", "Show each to ICP buyers with the name removed and ask which brand it brings to mind — 20 quick interviews for a first read, 100–200 responses if you need numbers to defend a decision."),
         ),
         example = """
 Northline (DTC outdoor apparel, $8M). The team uses dark green, a mountain-line logo and the tagline "Built for the long way round".
@@ -164,8 +164,8 @@ For B2B, CEPs often sit with different people in the buying committee: the CFO's
         ),
         listOf(
             QA("Awareness is high but sales are flat. What mental-availability problem might explain it?", "The brand is linked to too few buying situations (CEPs), so it isn't thought of when most buyers enter the market."),
-            QA("The questions for finding category entry points?", "Why, when, where, with whom, with what, and how they feel."),
-            QA("Three filters for choosing which CEPs to build?", "Common among buyers, not already owned by a competitor, credible for this brand."),
+            QA("You need to find category entry points for clinic software. What do you ask in interviews?", "The situation before they looked: why then, when, where, with whom, with what else, and how they felt — e.g. 'we opened a second room and the calendar broke'. Those situations are the CEPs."),
+            QA("Interviews surface eight CEPs. You can build three. How do you pick?", "Common among buyers, not already owned by a competitor, and credible for this brand. A CEP only a few buyers meet, or one the leader owns, is a poor use of memory-building money."),
             QA("How do you measure mental market share?", "Survey category buyers on a list of CEPs, ask which brands come to mind for each, and compare your share of links with competitors'."),
             QA("Why map CEPs by role in B2B?", "Each member of the buying committee enters the category through different situations; messaging must reach each one."),
         ),
@@ -222,9 +222,9 @@ The CMO's job is to set the split deliberately for the company's stage, runway a
             "Track share of search quarterly as an early signal of share of market.",
         ),
         listOf(
-            QA("Binet & Field's most effective brand/activation split in B2B?", "About 46% brand, 54% activation — roughly half and half (around 60/40 in consumer markets)."),
+            QA("A B2B client spends 90% of its budget on activation and asks if that's fine. What do you tell them?", "In B2B, Binet and Field's evidence points to roughly half brand, half activation (about 46/54). At 90% activation they're harvesting demand without replenishing it — expect rising capture costs. Shift gradually and track branded search and 'heard of us'."),
             QA("A client has 4% share of voice and 9% market share. What do you expect if nothing changes?", "Slow decline: SOV below SOM tends to shrink share over time."),
-            QA("Roughly how much share growth does 10 points of ESOV buy in B2B, per year?", "About 0.7 points of market share (≈0.5 in consumer markets) — an average, not a promise."),
+            QA("The CEO asks what an extra 10 points of share of voice would buy. What's your honest answer?", "On B2B averages, about 0.7 points of market share a year (≈0.5 in consumer) — an average across many brands, not a promise. Show the range, the time lag, and the leading indicators you'll watch."),
             QA("A small company can't outspend the leader. How can it still get positive ESOV?", "Define a narrower segment and concentrate spend there, where its SOV can exceed its SOM."),
             QA("The CEO wants to cut brand spend after one quarter without results. What's your answer?", "Brand effects build over 6–24 months; cutting now wastes what's already spent. Show leading indicators (share of search, branded search, 'heard of us' on deals) instead."),
         ),
@@ -291,10 +291,10 @@ For performance creative the questions shift: hook in the first second, clear of
         ),
         listOf(
             QA("The CEO hates the new campaign. What do you judge it against?", "The brief and the evidence: noticed, unmistakably ours, one message tied to a buying situation, emotional impact, truth — then test with buyers if stakes are high."),
-            QA("The five questions for reviewing creative?", "Will it be noticed? Is it unmistakably ours? Does it land one thing? Does it make people feel something? Is it true?"),
+            QA("The agency presents three campaign routes. The CEO picks the one with the funniest line. What do you check before agreeing?", "Will it be noticed, is it unmistakably ours (assets early and prominent), does it land one message tied to a buying situation, does it make people feel something, and is it true? Funny that's unbranded builds someone else's brand."),
             QA("Why give problems instead of solutions?", "Dictated fixes produce mediocre work; creatives solve better when they understand what isn't working and why."),
-            QA("Does emotional creative work in B2B?", "Yes — Binet & Field found emotional brand work effective in B2B too; rational claims still matter for activation."),
-            QA("What does Orlando Wood mean by 'flat' advertising?", "Abstract, product-centred, claim-led work without people, place, dialogue or story — and less effective at holding attention."),
+            QA("The sales VP says 'our buyers are rational — no emotional ads'. How do you respond?", "Buyers are people with careers, fear and pride; Binet and Field found emotional brand work effective in B2B too. Keep the rational claims for activation, but let brand work make people feel something, or it won't be remembered."),
+            QA("The new ads are clean: product shots, three claims, no people. Attention scores are low. What's the likely problem?", "It's 'flat' work in Orlando Wood's sense — abstract, claim-led, no people, place, dialogue or story. Add a scene buyers recognise and a human moment; keep the claims as support."),
         ),
         example = """
 Agency presents a LinkedIn video for ShiftWell: smooth animation of a calendar, voiceover listing "AI-powered scheduling, multi-location support, insurance integration", logo at the end.
@@ -367,9 +367,9 @@ Avoid vanity measures: impressions, followers, video views and "engagement" say 
         ),
         listOf(
             QA("The board asks for proof brand spend works. What three layers do you show?", "Memory among buyers (awareness, CEP links), search signals (branded search, share of search), commercial effects (win rate, cycle and discount for known vs unknown prospects)."),
-            QA("Why record 'heard of us before?' on every opportunity?", "It lets you compare win rate, cycle and discount between known and unknown prospects — brand's effect in sales data."),
+            QA("Sales refuses to fill in 'heard of us before?' on opportunities — 'it's admin'. Why fight for it?", "It's the cheapest way to see brand in sales data: comparing win rate, cycle and discount for known vs unknown prospects is what turns brand spend from belief into numbers the CFO accepts. Make it one required dropdown."),
             QA("Branded search jumped 40% in one week. What do you conclude?", "Nothing yet — B2B search is noisy and seasonal; look at quarterly trends and whether other layers move too."),
-            QA("Which of these is a vanity metric for brand: unprompted awareness, followers, share of search?", "Followers. It says little about memory among the right buyers."),
+            QA("The agency's brand report leads with followers +60%. What do you ask them to report instead?", "Memory among the right buyers (unprompted awareness, CEP links), search signals (branded search, share of search) and commercial effects (known vs unknown win rate and discount). Followers say little about either."),
             QA("How to strengthen a causal claim about brand?", "Look for consistency across layers and use natural experiments: regions or segments where brand activity started earlier or paused."),
         ),
         example = """

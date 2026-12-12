@@ -30,9 +30,9 @@ PMM is where many marketing teams lose credibility with product and sales: "they
             "Judge PMM by sales consistency, win rates, launch pipeline and adoption.",
         ),
         listOf(
-            QA("The six core outputs of product marketing?", "Positioning and messaging, customer/market insight, launches, sales enablement, pricing input, adoption and expansion."),
+            QA("A Series B client has no product marketer. Product ships monthly, sales has eight reps, and messaging differs by rep. Which product-marketing outputs do you take on first?", "Positioning and the pitch narrative, then sales enablement — that's where inconsistent messaging is costing deals now. Launch discipline comes next given monthly releases; pricing input and adoption work can wait for a hire."),
             QA("Four salespeople pitch the product four different ways. Whose job is that?", "Product marketing's: one positioning and pitch narrative, enabled and reinforced. In most fractional clients, that's you."),
-            QA("When is it time to hire a product marketer?", "When the work recurs: regular launches, a sales team of about five or more, or a crowded competitive category."),
+            QA("A founder asks if it's time to hire a product marketer. You see quarterly launches, four reps and a quiet category. What do you say?", "Not yet — the work doesn't recur enough. Hire when launches are frequent, the sales team reaches about five or more, or the category gets crowded; until then, you cover it with a part-time contractor for enablement."),
             QA("How does PMM earn credibility with product and sales?", "By bringing customer evidence to product decisions and by measurably helping sales win."),
         ),
         example = """
@@ -88,10 +88,10 @@ Measure against the goal you set: pipeline created, adoption or upgrade rate, wi
         ),
         listOf(
             QA("Product wants a big launch for a minor feature. What do you do?", "Tier it honestly (probably Tier 3 or 2) — big launches for small things waste attention and teach the market to ignore you."),
-            QA("The three launch tiers?", "Tier 1 changes the story or opens a segment; Tier 2 matters to a segment or use case; Tier 3 is improvements and fixes."),
+            QA("Product wants a press release, a webinar and a homepage takeover for a new reporting filter. What tier is it, and what do you do instead?", "Tier 3 — an improvement. Release notes, an in-app message to users who'd care, and a line in the next newsletter. Big launches for small things teach the market to ignore you."),
             QA("The most common launch failure?", "Sales and support learning about it at the same time as customers — launch inside first."),
             QA("Launch day went well; pipeline didn't move. What was probably missing?", "The sustained eight weeks after: sales plays, campaigns, in-app prompts and tracking against the goal."),
-            QA("What does a launch retro answer?", "What moved against the goal, what didn't, and what to change next time."),
+            QA("Eight weeks after launch, the goal was 15 upgrades and you have 9. What does the retro produce?", "Where the shortfall came from (awareness, trial, conversion, sales follow-up), what to change in the remaining motion, and one change to the launch process — written, with owners. Not a slide celebrating the launch day."),
         ),
         example = """
 ShiftWell launches multi-location scheduling. Tier 1: it opens a new segment (physio groups with 3+ sites) and supports the Group plan at $65 per practitioner.
@@ -153,8 +153,8 @@ The economics: self-serve CAC must fit self-serve revenue. A cheap tier sold wit
         ),
         listOf(
             QA("A $200k-a-year enterprise platform with a 3-month implementation wants to 'go PLG'. Your view?", "Poor fit for pure PLG — long time to value, few accounts, buyer ≠ user. Consider a product tour or sandbox to support sales instead."),
-            QA("Trial, freemium and reverse trial — one line each?", "Trial: full access for a limited time. Freemium: limited plan forever. Reverse trial: full access first, then drop to free unless they pay."),
-            QA("What's a PQL?", "An account whose product usage shows value and buying potential — e.g. several active users, plan limits hit, fit company size."),
+            QA("Trial-to-paid is 6% and most trial users never invite colleagues. Which model would you test next, and why?", "A reverse trial: full features for 14 days, then a free plan unless they pay. Users see the team features that drive value, and those who don't convert stay as free users you can still activate."),
+            QA("Sales wants every free signup routed to them. What do you propose?", "Route only product-qualified leads: accounts whose usage shows value and buying potential — several active users, plan limits hit, a fit company size. Everyone else stays self-serve with in-product nudges."),
             QA("Freemium converts a lower share of signups than a trial. Is it worse?", "Not necessarily — it usually brings more signups per visitor, which largely offsets the lower conversion. Compare paying customers per visitor."),
             QA("Why can a cheap tier destroy value?", "If it's sold through an expensive sales motion, CAC exceeds what the tier earns. Cheap tiers need self-serve acquisition."),
         ),
@@ -218,8 +218,8 @@ For DTC, activation is often the first use and the second purchase: did the prod
         ),
         listOf(
             QA("Trial signups doubled after a new ad campaign but paid conversions didn't move. First thing to check?", "Activation rate by channel: the new signups probably aren't reaching the aha moment — wrong audience or wrong promise."),
-            QA("How do you define an activation metric?", "Find the early action(s) most strongly linked to a retention outcome; keep it simple, early, and checkable."),
-            QA("The three onboarding moments?", "Setup, aha, habit."),
+            QA("The team defines activation as 'logged in three times'. Retention doesn't improve. What's wrong?", "The metric isn't tied to retention. Compare retained and churned accounts' first weeks, find the early action most linked to staying — e.g. 'booked 20 appointments in week one' — and make that the activation target."),
+            QA("Users sign up, set up their calendar, then vanish in week two. Which onboarding moment is failing, and what do you change?", "The habit moment: setup worked, aha may have, but the product isn't in their weekly routine. Add triggers tied to the work — reminders before clinic days, a team invite — not generic tips."),
             QA("Why trigger onboarding messages by behaviour, not by calendar?", "Users move at different speeds; messages tied to what they did (or didn't) are relevant and timely."),
             QA("What does activation look like in sales-led B2B?", "The first value moment after signing — first live use, first result shown — measured as time to first value."),
         ),
@@ -278,8 +278,8 @@ Rules that keep lifecycle healthy:
         ),
         listOf(
             QA("A client measures email by open rate. What's wrong?", "Opens are unreliable after privacy changes and don't measure value. Use conversions, revenue or retention per recipient, ideally against a holdout."),
-            QA("Four parts of every lifecycle message definition?", "Trigger, goal, message and channel, exit rule."),
-            QA("Core DTC flows?", "Welcome, browse/cart abandonment, post-purchase, replenishment (where relevant), win-back."),
+            QA("A new lifecycle email has no exit rule. What goes wrong, and what should every message definition include?", "Customers keep receiving it after they've done the thing — buying, upgrading — which annoys them and burns the list. Each message needs a trigger, a goal, the message and channel, and an exit rule."),
+            QA("A DTC brand runs weekly discount blasts and no automated flows. Where do you start, and why?", "Welcome, cart and browse abandonment, and post-purchase flows first — they earn far more per recipient than campaigns. Then win-back. Cut the weekly discounts to specific segments, or you train customers to wait."),
             QA("Three people from one target account opened the pricing guide this week. What happens?", "An account-level trigger: alert sales with the context — that's buying-committee activity."),
             QA("How do you avoid training DTC customers to wait for discounts?", "Lead flows with value (education, social proof, new products), reserve discounts for specific segments and moments, and track margin, not just revenue."),
         ),
@@ -343,10 +343,10 @@ The fractional CMO's role is often to show the CEO that the NRR line is a market
         ),
         listOf(
             QA("NRR is 96%. The CEO wants more acquisition spend. What do you show?", "The NRR bridge: the base is shrinking 4% a year before new sales. Fixing churn and adding expansion levers is often cheaper than buying more customers."),
-            QA("The lines of an NRR bridge?", "Starting revenue, minus churn, minus contraction, plus expansion, equals NRR."),
-            QA("Name three expansion triggers.", "Usage near plan limits, team growth, a new location or division, a feature they're working around."),
+            QA("The board deck shows NRR 102% and says 'retention is fine'. What bridge do you add, and what might it reveal?", "Start = 100, minus churn, minus contraction, plus expansion, plus gross revenue retention alongside. A 102% NRR can be 86% GRR propped up by a few expanding accounts — a very different story."),
+            QA("Expansion is 4% a year and the CEO wants an upsell campaign to all customers. What do you do instead?", "Find the expansion triggers — usage near plan limits, new practitioners, a second location, a feature they work around — and fire offers at those moments. A blanket campaign hits people with no reason to buy."),
             QA("When should you ask for reviews and references?", "At moments of success — a result, a milestone — not at renewal time."),
-            QA("Why track a reference pool?", "To match the right advocate to the request and avoid over-asking your best customers."),
+            QA("Sales keeps asking the same three happy customers for references. Two now decline. What's missing?", "A tracked reference pool: who's willing, for what (calls, reviews, case studies), when last asked, and matching by segment. Ask at moments of success and spread the load."),
         ),
         example = """
 ShiftWell NRR bridge, last year's cohort (start = 100):
@@ -411,8 +411,8 @@ For a fractional CMO, enablement is often the fastest visible win: within weeks,
         ),
         listOf(
             QA("Sales says marketing's deck is useless and builds its own. What do you do?", "Rebuild the deck with reps from the pitch narrative, test it on real calls, and measure win rate — enablement has to be co-owned to be used."),
-            QA("Dunford's pitch structure, in order?", "Insight (what's changed), alternatives and their limits, what an ideal solution needs, differentiated value with proof, objections and next step."),
-            QA("Where does the objection library come from?", "Real call recordings and reps' best answers, updated from win/loss."),
+            QA("Reps open every call with the company's history and a feature tour. What structure do you give them?", "Dunford's: what's changed in the buyer's world, the alternatives and their limits, what an ideal solution needs, your differentiated value with proof, then objections and next step. History and features only as evidence."),
+            QA("The objection library was written by marketing a year ago and reps don't use it. How do you rebuild it?", "From call recordings and the best reps' actual answers, updated monthly from win/loss — and tested on live calls. Answers reps didn't help write won't get used."),
             QA("How do you measure enablement?", "Win rate (overall and vs named competitors), cycle length, deal size, rep ramp time, and actual asset usage."),
             QA("Why does a demo script beat a feature tour?", "It shows the three or four moments that prove the value for this buyer, instead of everything the product can do."),
         ),

@@ -90,8 +90,8 @@ Your niche should sit where one buyer type meets one or two triggers. That combi
             "Avoid pre-revenue and execution-only buyers.",
         ),
         listOf(
-            QA("You have time for one outreach campaign. Which four company types do you target, and why those?", "Founder-led companies past product–market fit, VC-backed between rounds, PE-backed, and profitable bootstrapped — each has a real growth problem, budget and authority to act."),
-            QA("Scanning LinkedIn, you see six companies with different news. Which events are buying triggers worth acting on this week?", "Growth stalling after founder-led sales, a funding round with a growth target, a marketing leader leaving, a struggling first marketing hire, a launch or price change, and board questions about pipeline."),
+            QA("You have time for one outreach campaign this quarter. You could target 'B2B SaaS', or 'clinic-software companies at \$2–10M ARR whose growth stalled after founder-led sales'. Which, and what two triggers would you watch for?", "The second: one buyer type you can speak to precisely. Watch for a marketing leader leaving and a funding round with a growth target — both mean a real problem, budget and urgency this quarter."),
+            QA("This week's news: (a) Company A hired a full-time VP Marketing; (b) B's founder posts that 'outbound stopped working'; (c) C raised a pre-revenue seed; (d) D's first marketing hire just left after nine months; (e) E announced a price change; (f) F was acquired by a PE fund last month. Which three do you contact first, and why?", "B, D and F: a stated growth problem, a gap left by a failed first hire, and a new owner with a value-creation plan and budget. A just filled the role; C is too early; E is worth watching, not chasing."),
             QA("A prospect is pre-revenue, wants 'someone to run our ads', and won't share data. How many red flags, and what do you do?", "Three — pre-revenue, execution-only, no data or authority. Decline kindly, or offer a small, fixed project if one fits."),
             QA("A pre-revenue founder with a fresh seed round asks for a CMO retainer. Good fit?", "Usually not: they need customer discovery and founder-led sales first. Offer a short, fixed go-to-market project if there's a hard launch date — or advise them to come back after their first ten customers."),
         ),
@@ -155,7 +155,7 @@ Mix shapes deliberately. A healthy fractional business often looks like two or t
             "Handle scope creep as a trade-off, out loud.",
         ),
         listOf(
-            QA("A new prospect, a long-term retainer client, a company whose CMO just quit, and a founder who wants monthly coaching. Which engagement shape fits each?", "Diagnostic, retainer, interim and advisory respectively."),
+            QA("A founder wants you 'two days a week, starting Monday' but can't say what's wrong with growth, and won't share data until you've started. What shape do you sell, and why?", "A paid diagnostic first. Without a diagnosis you'd be committing to a retainer scope blind; the diagnostic earns access to the data, proves your thinking, and turns into a retainer scoped to the real problem."),
             QA("A prospect hesitates at a \$9k/month retainer. Why offer the diagnostic first, and what does it do for both of you?", "It's easy to buy, proves your thinking, and produces the roadmap the retainer then executes — lowering their risk and qualifying the client for you."),
             QA("Month two: the CEO asks you to also run the website rebuild. Same fee, same goals. What do you say?", "Yes to the outcome, and name the trade-off: what moves down the priority list, what timeline changes, or what the extra fee is."),
             QA("A client asks you to drop from two days a week to one 'to save money', with the same goals. What do you do?", "Treat it as a scope change: keep the fee per day, cut responsibilities or extend timelines explicitly — never the same goals for half the time."),
@@ -223,10 +223,10 @@ Keep a weekly CEO review of your own business: pipeline, cash, client health (gr
             "Review your own pipeline, cash and client health weekly.",
         ),
         listOf(
-            QA("You're offered a fifth retainer while running four. What's the usual capacity limit, and what do you do?", "Three or four at once is the usual limit for full-scope work. Decline, raise the price, wait for a slot, or add an associate with oversight."),
+            QA("You run three full-scope retainers at about a day a week each. A great prospect wants to start next month. Your options?", "Don't squeeze a fourth full-scope client into the same week. Start them later, sell a lighter advisory shape now, raise the price enough that you can drop a weaker client, or bring in an associate with oversight. Quality is your marketing."),
             QA("A new client starts messaging you at 22:00 and expecting a reply. What should you have agreed at kickoff?", "Boundaries: response times, which channels, and what counts as urgent (with an emergency route)."),
-            QA("It's Friday afternoon. What four things does your weekly business review cover?", "Your own pipeline, cash, each client's health, and one improvement to your method."),
-            QA("You have four retainers and quality is slipping. What's the right move?", "Raise prices for new clients, stop selling until one ends, or add an associate with oversight — not a fifth client or longer weeks."),
+            QA("Your effective day rate (monthly income ÷ days actually worked) fell from \$2,200 to \$1,600 over two quarters, though fees didn't change. What happened, and what do you do?", "Scope creep or unbilled work — more days for the same fees. Find which client absorbed the time, reset the scope or the fee at the next review, and log days weekly so you catch it earlier."),
+            QA("Two of your three clients say you seem less on top of their numbers than in the first months. Hours look fine. What's going on?", "You're over capacity in attention, not hours — you're holding too many companies' details. Cut a client or the lightest work, rebuild a weekly written status per client, and stop selling until quality is back."),
         ),
         example = """
 A week at three clients: Monday — Client A (full day). Tuesday — Client B (morning), own pipeline (afternoon). Wednesday — Client C (full day). Thursday — Client A (morning), Client B (afternoon). Friday — thinking, writing posts, diagnostic work, weekly review.
@@ -289,9 +289,9 @@ Present it live, to the CEO first, then to the team. The test of a good diagnost
         ),
         listOf(
             QA("Day 1 of a diagnostic: you've booked the CEO and the marketer only. Who's missing from the interview list?", "Sales individually, customer success, and 5–8 customers — including losses and churned customers."),
-            QA("Your diagnostic draft is 14 slides. What should the one-page diagnosis contain instead?", "What's happening, why (with evidence), what it costs, and three bets."),
-            QA("You've presented a diagnosis. What reaction tells you it landed?", "The CEO says 'that's exactly it' and asks what it takes for you to run it."),
-            QA("Week two of the diagnostic: the CEO pushes you to 'just tell us the answer'. What do you say?", "Share the emerging hypotheses with their evidence, say what week three will confirm, and keep the plan for the readout — a premature plan built on half the evidence is the deck that failed them last time."),
+            QA("Your diagnostic draft is 14 slides of findings. The CEO has 20 minutes. What do you cut it to?", "One page: what's happening, why (with the evidence), what it costs, and three bets. The appendix can hold the rest; the decision needs the page."),
+            QA("You present the diagnosis. The CEO nods politely and says 'very thorough, let me digest'. What does that tell you, and what do you do?", "It didn't land — no 'that's exactly it', no question about running it. Ask which finding surprised them least and which they disagree with; the real objection is usually there. Re-anchor on the cost of the problem in their numbers."),
+            QA("Week two of the diagnostic: the CEO pushes you to 'just tell us the answer'. What do you say?", "Share the emerging hypotheses with their evidence, say what week three will confirm, and keep the plan for the readout. A plan built on half the evidence is the one that falls apart in month three."),
             QA("Your plan needs a weekly video series, but the client has one marketer and no video budget. What did you miss?", "The constraints: capacity, capability and cash. Redesign the bet to fit them, or make removing the biggest constraint (a hire or budget) part of the plan."),
         ),
         example = """
@@ -361,10 +361,10 @@ At day 90, present a short review: baseline vs now, what worked, what didn't, an
             "Present a day-90 review against the baseline.",
         ),
         listOf(
-            QA("Week one, the CEO wants a full plan by Friday. Which phase are you in, and what are the three phases of the first 90 days?", "Listen and diagnose (days 1–30), decide and win early (31–60), install the machine (61–90) — a plan on Friday skips the first."),
+            QA("Day 10: you've found that a \$6k-a-month sponsorship produced no pipeline in a year, and the CEO wants a full plan by Friday. What do you ship this week?", "The quick win — cut or pause the sponsorship and report the saving in dollars — and a date for the plan after the diagnosis. A plan on Friday skips the listening that makes it right; a clear saving buys the time."),
             QA("Two quick-win options: launch a new campaign, or cut a sponsorship with no pipeline. Which is the better quick win and why?", "Cutting the sponsorship — good quick wins save money or fix a leak rather than adding work."),
             QA("Day 85. What meeting makes the retainer renew, and what's in it?", "A day-90 review: baseline vs now, what worked and what didn't, and next quarter's bets."),
-            QA("Day 20: the CEO wants a new campaign launched next week. Your diagnosis isn't done. What do you do?", "Offer a quick win that saves money or fixes a leak this week, and protect the diagnosis — launching campaigns before understanding why customers buy is the classic failure."),
+            QA("Day 20: the CEO wants a new campaign launched next week to 'show momentum'. Your diagnosis isn't done. What do you do?", "Redirect the need for momentum: ship a leak fix or saving this week and show it in money, and protect the diagnosis. Launching campaigns before you know why customers buy is the classic early failure."),
         ),
         example = """
 Day-90 review for ShiftWell: qualified demos/month 120 → 165; demos from under-5-practitioner clinics 48% → 11%; win rate 14% → 22%; Google Ads spend −35% with more pipeline. What didn't work: the webinar series (2 deals, high effort) — stopped. Next quarter: partner channel scale-up and pricing page test.
@@ -423,7 +423,7 @@ Executive presence comes from preparation: knowing the numbers better than anyon
         listOf(
             QA("Two candidates for the same client: one delivers great campaigns, the other changes which campaigns exist. Who's the director and who's the CMO?", "The director delivers campaigns; the CMO owns a commercial outcome and makes the trade-offs to reach it."),
             QA("You need to choose a channel bet but data is weak. How do you decide without stalling?", "State the assumptions, decide, set a checkpoint date and a kill criterion, and adjust when the data arrives."),
-            QA("You're nervous before your first board meeting with a client. Where does executive presence actually come from?", "Preparation: knowing the numbers cold, having a clear view, and staying calm under questioning."),
+            QA("The night before your first board meeting with a client, you notice the pipeline number on your slide differs from finance's by 12%. What do you do?", "Reconcile it with finance before the meeting, or present finance's number and explain the gap. Executive presence comes from knowing the numbers cold — a board that catches a mismatch stops trusting everything else on the slide."),
             QA("The CEO asks for your opinion on a decision outside marketing — a sales hire. Do you give it?", "Yes, as an owner of the number would — with evidence and clearly labelled as outside your remit. Silence on things that affect pipeline isn't neutrality."),
         ),
         example = """

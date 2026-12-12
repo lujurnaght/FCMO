@@ -27,9 +27,9 @@ Price yourself accordingly. PE work is often interim or near full-time in the fi
             "Use exit value to justify a premium; structure the fee as a retainer or day rate, with any upside tied to EBITDA milestones or a small equity stake.",
         ),
         listOf(
-            QA("The three sources of PE returns?", "EBITDA growth, multiple expansion, and debt paydown."),
+            QA("A fund bought at 10× EBITDA and plans to sell at 10×. The operating partner asks where marketing's contribution shows up. What do you say?", "With no multiple expansion, returns come from EBITDA growth and debt paydown — so marketing's job is EBITDA: profitable revenue growth, price realisation, and cutting unproductive spend. Every initiative gets a dollar figure on the bridge."),
             QA("Why does operating improvement matter more for PE now than in the 2010s?", "Rising multiples did much of the work in the low-rate era; that tailwind is gone, so funds need stronger EBITDA growth and are holding longer."),
-            QA("What's a value creation plan?", "The agreed set of initiatives after a deal, each with an owner, timeline and dollar impact on EBITDA or revenue."),
+            QA("You join a PE-backed company and nobody can show you the value creation plan. What do you ask for, and why?", "The VCP: the agreed initiatives, each with an owner, timeline and dollar impact. Your plan has to map onto it; marketing work that isn't on the VCP won't get attention or budget."),
             QA("The operating partner asks what marketing will add. How do you answer?", "In VCP terms: initiatives with dollar impact on revenue, margin or EBITDA, timing, and the early wins — not activities."),
             QA("$300k of extra EBITDA at a 12× exit multiple is worth what?", "About $3.6M of enterprise value."),
         ),
@@ -81,8 +81,8 @@ Watch the definitions: some companies capitalise certain costs or report "adjust
             "Show the enterprise value effect at the exit multiple — after agreeing definitions with the CFO.",
         ),
         listOf(
-            QA("By how much did a 1% price improvement raise operating profit in Marn & Rosiello's 1992 analysis?", "About 11% for the average company (vs about 3% for 1% more volume); later McKinsey work found roughly 8%."),
-            QA("Four ways marketing moves EBITDA?", "Revenue growth at acceptable cost, price, efficiency (cutting unproductive spend), retention."),
+            QA("Sales wants a 6% list-price cut to win volume. Variable costs are 30% of price. How much more volume is needed just to stand still on profit?", "Contribution per unit falls from 70% of the old price to 64%, so volume must rise about 9.4% to break even. Check win/loss first: if price isn't why deals are lost, the cut gives margin away for nothing."),
+            QA("The operating partner asks which marketing levers will move EBITDA this year. Rank them for a company with ungoverned discounting and \$700k of untracked spend.", "Price realisation first (fast, near-pure margin), then cutting unproductive spend, then retention and expansion, then new revenue growth at acceptable payback. Growth matters, but the first two show up in months."),
             QA("The board asks why marketing spend should rise 20%. What do you show?", "The EBITDA bridge and channel contribution: which channels get the money, their payback, and the EBITDA and value effect over the hold period."),
             QA("Why agree definitions with the CFO first?", "Adjusted EBITDA, add-backs and capitalised costs vary; numbers presented differently from finance destroy credibility."),
         ),
@@ -144,9 +144,9 @@ Common traps: launching a rebrand in month two (the fund may plan add-on acquisi
             "Install a monthly KPI pack and agreed definitions by day 100.",
         ),
         listOf(
-            QA("Day 20 in a newly acquired company. What must you have built?", "A channel P&L: spend, pipeline, revenue, margin and payback by channel — and a list of quick wins."),
+            QA("Day 20 in a newly acquired company. The operating partner asks for your view. What should you be able to put on the table?", "A channel P&L — spend, pipeline, revenue, margin and payback by channel — reconciled with finance, plus a quantified list of quick wins. Opinions without it won't be heard."),
             QA("Why not launch a rebrand in the first 100 days of a PE deal?", "Add-on acquisitions may change brand architecture, and the board wants proven commercial wins before new spend."),
-            QA("What goes in the monthly KPI pack?", "Pipeline and revenue by source vs plan, CAC payback, channel contribution, price realisation, NRR, with your commentary."),
+            QA("The board's monthly marketing pack is 25 slides of campaigns. What do you replace it with?", "A KPI pack: pipeline and revenue by source vs plan, CAC payback, channel contribution, price realisation, gross revenue retention and NRR — with your written commentary on what changed and what you're doing about it."),
             QA("How do you report quick wins to an operating partner?", "In dollars of saving or gain against VCP lines, not activities."),
         ),
         example = """
@@ -210,9 +210,9 @@ Never surprise customers. Price changes for existing customers need notice, a cl
         ),
         listOf(
             QA("Average discount is 19%, but ranges from 5% to 40% by rep with similar deals. What does it tell you?", "Discounting is driven by the rep, not the deal — a governance problem. Approval bands, reason codes and trades will lift realisation."),
-            QA("What's a price waterfall?", "The steps from list price to pocket price: every discount, rebate, free month, term and free service in between."),
-            QA("Four common sources of price leakage?", "Ungoverned discounting, renewals with no uplift, free implementation and services, legacy customers on outdated plans."),
-            QA("How do you know a discount crackdown worked?", "Price realisation rises while win rates and churn hold steady."),
+            QA("List price is \$30k, but average pocket price is \$21k. The CEO wants a price increase. What do you build first?", "The price waterfall — every step from list to pocket: discounts, rebates, free months, payment terms, free services. The leakage is usually worth more, and is faster to recover, than a list increase."),
+            QA("You have one quarter to improve price realisation. Where do you look?", "Ungoverned discounting by rep, renewals with no uplift, free implementation and services, legacy customers on outdated plans — and, for seat-priced products, seats shrinking as customers automate."),
+            QA("After a discount crackdown, realisation is up 9 points. The CEO declares victory. What else must you check?", "Win rate, deal velocity and churn at renewal. If those held, it worked; if win rate fell or renewals churned, part of the gain is borrowed from next year."),
             QA("Why trade instead of simply refusing discounts?", "Trades (term, prepayment, case study) protect value while giving sales room to close."),
         ),
         example = """
@@ -270,7 +270,7 @@ The commercial upside of buy-and-build is cross-sell: selling the parent's produ
         ),
         listOf(
             QA("The CEO wants to rename an acquired company on day one. What do you check?", "The acquired brand's strength among its buyers, customer overlap, positioning fit, cost of supporting it, and the exit story — and the churn risk of an abrupt change."),
-            QA("Four brand architecture options?", "Branded house, house of brands, endorsed brand, hybrid."),
+            QA("The fund has bought three add-ons with strong local brands in different segments. The CEO wants one brand by Q2. What options do you lay out?", "Branded house, house of brands, endorsed brand or a hybrid — judged on each brand's strength with its buyers, customer overlap, cost of supporting several brands, and the exit story. Endorsement is often the safe bridge."),
             QA("When is an endorsed brand the right bridge?", "When the acquired brand has strong trust with its buyers and you want to transfer that trust while moving toward the parent brand."),
             QA("What usually blocks cross-sell after acquisitions?", "Unintegrated CRMs and data, and no planned programme with targets and enablement."),
         ),
@@ -330,8 +330,8 @@ The fractional CMO's honest role: make the story true before you make it pretty.
         ),
         listOf(
             QA("Due diligence finds CRM pipeline numbers don't reconcile with finance revenue. Effect?", "Lower trust and usually a lower price or tougher terms; it's why data cleanup must start 12–18 months before the process."),
-            QA("What does commercial due diligence examine?", "Market and position, the growth engine's repeatability, unit economics, retention cohorts, pricing power, customer evidence and data quality."),
-            QA("Why document the growth engine?", "Buyers pay for repeatable growth that doesn't depend on the founder or one person, channel or partner."),
+            QA("The CEO thinks commercial due diligence is 'the bankers' job'. What will the buyer's advisers actually test?", "Market and position, whether the growth engine is repeatable, unit economics, retention cohorts, pricing power, customer evidence and data quality. Marketing owns most of the evidence — and inconsistencies get found fast."),
+            QA("Sixty percent of new pipeline comes from the founder's personal network. The exit is 18 months away. What do you do?", "Build and document a growth engine that doesn't depend on him: channels with tracked economics, a partner programme, a sales process others run. Buyers pay for repeatable growth and discount founder dependence."),
             QA("What's a credible 'next chapter'?", "Growth the next owner can capture — segments, products, geographies, pricing — with evidence it's real."),
         ),
         example = """

@@ -24,8 +24,8 @@ Audit your own offer: list everything you do, mark what AI could do well tomorro
             "Position AI as leverage, not as a discount.",
         ),
         listOf(
-            QA("A prospect asks what you do that AI can't. Name the six things AI doesn't own.", "Accountability, judgment under ambiguity, taste, trust, organisational influence and access."),
-            QA("As AI takes over production, where does a CMO's value move?", "From producing to deciding, directing and being accountable."),
+            QA("A prospect asks what you do that their AI tools can't. Give a concrete answer.", "Own the number and be accountable for it, make trade-offs with real stakes and incomplete information, judge what's good, earn the CEO's trust, move the team to work differently, and open doors through relationships."),
+            QA("You spend 60% of your client time producing decks and reports. Where should that time go as AI takes over production?", "To deciding, directing and being accountable: the CEO relationship, choosing among options, leading people and agents, and judging output."),
             QA("A prospect says, 'Why pay a fractional CMO when AI can write our plan?' Your answer?", "AI can draft a plan; it can't own the number, make trade-offs with real stakes, earn the CEO's trust, or get the team to change how they work. You deliver a team's output with accountable judgment."),
         ),
         example = """
@@ -95,8 +95,8 @@ Measure it like any investment: hours saved, cycle time (brief to live), output 
         ),
         listOf(
             QA("Your agents produce off-brand, generic output. What's your role in fixing it?", "Own the inputs — strategy, voice, data, briefs — and review the outputs."),
-            QA("Why write down each agent workflow?", "It makes it repeatable, teachable to the client, and part of your moat."),
-            QA("A client's sales data would make your agents better. What must you agree first?", "What data can go into which tools — agreed with each client."),
+            QA("You've built a great agent workflow for one client. Why write it down before moving on?", "So it's repeatable, testable when models change, teachable to the client's team, and part of your method — an undocumented workflow is a one-off."),
+            QA("A client's call recordings would make your insight agent much better. What must you agree first?", "In writing: what data may go into which tools, under what vendor terms (data processing, no training), who can access the outputs, and how long data is kept."),
             QA("An agent drafts a competitor brief with a confident claim about the competitor's pricing. What do you do before using it?", "Verify against a primary source. Agents invent plausible facts; one wrong claim in front of a CEO costs more credibility than the time saved."),
         ),
         example = """
@@ -141,8 +141,8 @@ Risks to manage: generic content that erodes the brand; published errors; privac
             "Address how buyers use AI to choose, not just how the team uses it.",
         ),
         listOf(
-            QA("A client asks where to start with AI in marketing. Where is the value now?", "Research, content operations, personalisation, analysis, and controlled assistants."),
-            QA("The client wants to automate all content with AI. Which four risks do you raise?", "Generic content, published errors, data and privacy issues, and over-automation."),
+            QA("A client asks where to start with AI in marketing. What do you pick first, and how?", "Two or three use cases tied to the plan's bets — e.g. customer insight from call recordings for the positioning bet, creative variants for the paid bet — each with an owner, a review step and a measure. Not a tool-buying spree."),
+            QA("The client wants to automate all content with AI. Which risk do you address first, and why?", "Usually data and readiness: spending on tools before the CRM, definitions and access are fixed. Then generic content, published errors, privacy and over-automation. A great tool on bad data produces confident nonsense."),
             QA("A client wants to publish 200 AI-written blog posts next month. Your advice?", "Don't: generic, unedited content erodes the brand and rarely ranks or gets cited. Pick a few high-intent topics, add original data and expertise, and set review rules."),
         ),
         example = """
@@ -185,8 +185,8 @@ Review your moat every quarter: what did each client add? If the answer is "only
             "Review what each client added to your moat every quarter.",
         ),
         listOf(
-            QA("After two years, why would a client choose you over a cheaper fractional? Name five sources of a moat.", "A named method, proprietary data, proof, relationships and reputation."),
-            QA("Why bother keeping anonymised benchmarks from clients?", "After many clients you know what 'normal' looks like better than anyone — that's a selling point."),
+            QA("After two years, why would a client choose you over a cheaper fractional with AI tools? What should you have built?", "A named method, proprietary benchmarks, proof (case studies with numbers), relationships with referrers, and a reputation in the niche. Each engagement should add to at least two."),
+            QA("A client asks why you collect anonymised numbers from every engagement. Your answer?", "So you can tell them what 'normal' looks like for companies like theirs — where they're behind and what's possible. It's the most valuable thing a niche specialist can bring, and it's permissioned and aggregated."),
             QA("After a year, every client has added revenue but nothing else to your practice. What's the risk?", "You're renting time, not building a moat: no refined method, benchmarks, case studies, relationships or reputation compounding. Make each engagement add at least two."),
         ),
         example = """
@@ -248,10 +248,10 @@ Keep a judgment journal: the decision, your reasoning, your prediction and confi
             "Treat each spar and case like a real client hour.",
         ),
         listOf(
-            QA("You want sharper creative taste. How is taste trained?", "Exposure and critique: teardowns and a swipe file."),
-            QA("How do you train judgment deliberately?", "Make predictions with confidence levels, score them later — decisions as bets."),
+            QA("You want sharper creative judgment, but you mostly see your own clients' work. How do you train it?", "Exposure and critique: weekly teardowns of strong and weak work in and outside your niche, a swipe file with notes on why something works, and judging work before you see the results."),
+            QA("You trust your gut on channel bets. How do you find out whether it's any good?", "Write predictions with confidence levels and a measurable outcome, then score them. Over a year, see whether your 70% calls come true about 70% of the time."),
             QA("A well-reasoned bet failed. Was it a bad decision?", "Not necessarily — luck separates decision quality from outcome; judge the decision by the information and reasoning at the time."),
-            QA("You were 80% confident in a prediction that turned out wrong. Was it a bad decision?", "Not necessarily — judge the decision by the information and reasoning at the time. Check whether 80% calibrated well across many predictions, and what you'd change in the reasoning."),
+            QA("Your journal shows that calls you made at 80% confidence came true only 55% of the time. What do you change?", "You're overconfident. Lower your stated confidence on similar calls, look for the shared mistake in the misses (data you trusted, base rates you ignored), and make smaller, reversible bets until calibration improves."),
         ),
         example = """
 Journal entry: "12 Feb — Predict: moving 40% of search budget to partners raises pipeline at least 20% within 60 days. Confidence 70%. Reasoning: partner-sourced deals close 1.7× faster in my benchmarks."
@@ -321,9 +321,9 @@ For a fractional CMO, the job is to design the hybrid: which signals trigger out
         ),
         listOf(
             QA("A client replaced two SDRs with an AI SDR. Volume is up 6×, meetings are down. What happened and what do you do?", "Volume without relevance: reply rates fell and domains may be damaged. Move to a hybrid — signal-based lists, AI research and drafts, human review and conversations — with volume limits."),
-            QA("What is the 'reply line'?", "Automate everything before a prospect replies (signals, research, drafting, scheduling); keep everything after the reply human."),
-            QA("Where do AI SDR results typically collapse?", "On named-account, senior (C-level) outreach, where relevance and credibility matter most."),
-            QA("Name three outbound jobs where AI agents work well with an existing relationship.", "Re-engaging lapsed customers, following up inbound leads quickly, and recovering old or ghosted opportunities."),
+            QA("The SDR team wants an agent to handle prospects' replies so 'nobody waits'. Where do you draw the line?", "Before the reply, automate heavily with review: signals, research, drafts, scheduling. After a prospect replies to outbound, a person handles it. Inbound form fills can get an instant, clearly labelled automated response that hands off fast."),
+            QA("The client wants AI SDRs for its 40 named enterprise accounts. Your advice?", "Not there: AI reply rates collapse on senior, named-account outreach, where relevance and credibility decide. Use agents for research and drafts; humans write and send."),
+            QA("The client has 4,000 lapsed customers and old opportunities nobody touches. Is this a good agent job?", "Yes — re-engagement where a relationship exists is one of the best uses: clear signals, a known context, and low risk. Still disclose that it's automated, review the copy, and hand replies to a person."),
             QA("Which metrics judge an AI-assisted outbound programme?", "Positive reply rate, meetings held, qualified pipeline, win rate and domain health — not volume."),
         ),
         example = """
@@ -388,7 +388,7 @@ The fractional CMO's job: run an "agent readiness" audit — what an assistant o
         listOf(
             QA("A client hides pricing behind 'contact sales'. Why might that cost more deals in 2026?", "Buyers' AI assistants and agents compare vendors on available facts; hidden pricing makes you hard to shortlist or skip-worthy. Publish at least starting prices or ranges."),
             QA("What does an AI agent need from your website that a human might not?", "Clear, structured, consistent facts (specs, pricing, terms), machine-readable access (feeds, structured data, documents), verifiable trust signals, and comparable information."),
-            QA("According to G2's 2026 survey, what now influences B2B shortlists most?", "AI chatbots — ahead of review sites and vendor websites."),
+            QA("G2's 2026 surveys show AI chatbots and review sites roughly tied as shortlist sources. You have \$20k for the next quarter. Where does it go?", "Into both, because they work as a pair: fix the facts assistants read (pricing, comparisons, structured pages) and build reviews on the sites assistants cite. Measure mentions in AI answers and review counts against pipeline."),
             QA("Do agents make brand irrelevant?", "No — people still set the brief and approve choices; brand memory shapes what they ask for. But agents raise the importance of clear facts and third-party trust."),
             QA("How do you measure the agent channel?", "Assistant and agent referral traffic, mentions in AI answers, and leads or orders arriving through agent paths — tracked separately."),
         ),

@@ -30,9 +30,9 @@ Track the right numbers once you leverage: revenue, gross margin after associate
             "Track revenue, margin, your days per week and client results across the practice.",
         ),
         listOf(
-            QA("You're full with three retainers at $10k. What's the cheapest way to grow income?", "Raise the price for new clients — e.g. to $15k — adding income with no extra hours."),
-            QA("Five ways past the solo ceiling?", "Raise price, productise the diagnostic, add associates, advisory tiers, assets beyond your time (workshops, courses, licensed method)."),
-            QA("Why isn't equity 'leverage'?", "It adds risk and delay to income rather than letting your judgment serve more clients."),
+            QA("You're full with three retainers at \$10k and want more income without more hours. What's the cheapest move?", "Raise the price for the next client and at each renewal — e.g. to \$15k — with results as the reason. It adds income without adding hours or people."),
+            QA("You've hit the solo ceiling. A friend says 'hire associates'. What other routes do you compare before deciding?", "Raising price, productising the diagnostic, an advisory tier, and assets beyond your time (workshops, courses, a licensed method) — each with different margin, risk and time cost. Associates add management load and quality risk."),
+            QA("A founder offers equity instead of a fee increase, calling it 'leverage'. Is it?", "No — leverage lets your judgment serve more clients. Equity adds risk and delay to income. It can be a good investment, but it doesn't solve the capacity ceiling."),
             QA("Which numbers matter once you add associates?", "Revenue, gross margin after associate costs, your days per week, firm pipeline coverage, and client results."),
         ),
         example = """
@@ -91,9 +91,9 @@ A productised diagnostic also builds your moat: every one adds benchmarks, examp
         ),
         listOf(
             QA("Your diagnostic now takes 9 days instead of 15. Do you cut the price?", "No — price is set by value, not hours; faster delivery is higher margin."),
-            QA("What makes a service a product?", "A name and promise, fixed scope/timeline/deliverables/price, a repeatable method, clear client inputs."),
+            QA("Your 'diagnostic' is different every time and takes 10–20 days. What makes it a product?", "A name and promise, fixed scope, timeline, deliverables and price, a repeatable method, and a clear list of what the client provides."),
             QA("Which parts of a diagnostic can be delegated?", "Data collection, scheduling, interview notes, first-pass analysis and drafts; the diagnosis, bets and presentation stay with you."),
-            QA("The key metric for a productised diagnostic?", "Diagnostic-to-retainer conversion (plus margin per diagnostic)."),
+            QA("You sold 12 diagnostics last year. How do you know whether the product is working?", "Diagnostic-to-retainer conversion first (and margin per diagnostic). If few convert, either the diagnostic isn't showing a problem worth solving, or it's attracting the wrong buyers."),
         ),
         example = """
 Pipeline Diagnostic, version 3:
@@ -152,7 +152,7 @@ Watch for the classic failures: associates who build their own relationship with
         ),
         listOf(
             QA("A client is unhappy with an associate's work and you hadn't noticed. What failed?", "Oversight: no weekly review, no presence at the monthly exec meeting, no quarterly health check."),
-            QA("Three contract clauses every associate agreement needs?", "Confidentiality, IP (method and materials stay yours), client non-solicitation (subject to local law)."),
+            QA("Your first associate starts next month. Which contract terms must be in place?", "Confidentiality, IP (your method and materials stay yours), and client non-solicitation (subject to local law) — plus who owns the client relationship and how quality is reviewed."),
             QA("Bill $12k, associate costs $6.5k, oversight 0.5 day/week. Is it worth it?", "Margin $5.5k for about two days a month — attractive, if oversight really stays at half a day a week."),
             QA("Should clients know an associate does the weekly work?", "Yes — be transparent about who does what; hiding associates destroys trust when discovered."),
         ),
@@ -210,8 +210,8 @@ Other useful structures: prepayment discounts, a reduced fee with a case-study a
         listOf(
             QA("A seed startup offers $6k/month plus 0.5% instead of your $9k. How do you evaluate it?", "Cash forgone ($3k/month) is certain; the 0.5% is illiquid, diluted and risky. Estimate its value at a plausible exit after dilution times a realistic probability — usually less than the cash. Counter with more cash and a smaller kicker."),
             QA("Why should equity vest over the engagement?", "You earn it as you deliver; it protects both sides if the engagement ends early."),
-            QA("Five rules for a performance fee?", "Precise metric, written baseline, factors you control, a cap and timing, and a base fee that covers your cost."),
-            QA("Roughly what size are typical advisor equity grants?", "Small — fractions of a percent, larger at earlier stages and deeper involvement (FAST and Carta guidance)."),
+            QA("A client offers a 'performance fee if things go well'. What must be written down before you agree?", "A precise metric, a written baseline, factors you actually control, a cap and timing, and a base fee that covers your costs regardless."),
+            QA("A Series A founder offers you 2% as an advisor for a monthly call. Generous or a warning sign?", "Unusually large — typical advisor grants are fractions of a percent (FAST and Carta guidance). Ask why: it may signal they can't pay cash or expect much more than a monthly call. Agree the expectations in writing."),
             QA("A founder offers a performance bonus on net profit. What do you counter with, and why?", "Gross profit or qualified pipeline above the current baseline, excluding price changes, with quality gates (margin floor, CAC ceiling). Net profit depends on costs you don't control; pure revenue can be bought with discounts — the gates stop the bonus rewarding unprofitable growth."),
         ),
         example = """
@@ -284,8 +284,8 @@ The upside: clients know you work with others like them. Being visibly scrupulou
         ),
         listOf(
             QA("A prospect is a direct competitor of a current client. What do you do?", "Apply your written policy: decline, or proceed only with informed written consent from both — and keep strict information separation."),
-            QA("Which knowledge is yours and which is the client's?", "Yours: methods, judgment, patterns, public information, anonymised aggregated benchmarks. Theirs: data, plans, pricing, pipeline, customers, results."),
-            QA("How do you publish benchmarks safely?", "Aggregate across enough clients that none is identifiable (a common rule: five or more), with contractual permission."),
+            QA("A new client asks what you learned from their competitor last year. What's yours to share and what isn't?", "Yours: methods, judgment, patterns and public information, and anonymised aggregated benchmarks. Theirs: data, plans, pricing, pipeline, customers and results. You share patterns, never specifics."),
+            QA("You want to publish your benchmark across clients. What must be true first?", "Contractual permission, anonymised and aggregated data (five or more companies per figure as a convention), stable definitions — and, for anything touching price, legal advice, because pooled pricing data between competitors can breach competition law."),
             QA("You get a 15% referral fee from an agency you recommend. What must you do?", "Disclose it to the client, and recommend only what's best for them."),
         ),
         example = """

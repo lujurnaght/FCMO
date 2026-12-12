@@ -31,8 +31,8 @@ A simple target many operators use: move from 100% of income coming from hours t
             "Fund ownership from the practice's surplus — never by weakening the cash engine.",
         ),
         listOf(
-            QA("Why does cheaper AI production make ownership more valuable, not less?", "When making things gets cheap, value shifts to what production is applied to: distribution, customer relationships, brands, data and capital — things you can own."),
-            QA("Name the five ownership positions open to a fractional CMO.", "Audience and distribution, productised IP and data, equity, seats (advisory, board, operating partner), and businesses."),
+            QA("A friend says AI will make everything cheaper, so owning things won't help. What's the counter-argument?", "When production gets cheap, value moves to what production is applied to — distribution, customer relationships, brands, data and capital. Those are things you can own."),
+            QA("You can commit 15% of your time to ownership next year. Which position do you start with, and why?", "Usually audience and productised IP: fastest to start, lowest risk, and they feed equity, seats and acquisitions later. Equity and businesses need more capital and proof."),
             QA("A fractional earns $40k a month entirely from retainers. What's the main risk, and the first move?", "All income depends on hours that can be repriced or stop. First move: commit time and a share of income to audience and IP, the fastest ownership positions."),
             QA("What advantages does the fractional role give you for building ownership?", "Pattern knowledge from many companies (never clients' confidential information), value-creating commercial skills, deal-making relationships, and retainer cash flow to fund long-term positions."),
         ),
@@ -94,8 +94,8 @@ Use your position responsibly: equity holders who are also service providers fac
             "Track every position and get tax and legal advice on each instrument.",
         ),
         listOf(
-            QA("Why many small equity positions rather than a few big ones?", "Early-stage outcomes are highly uneven — most return little, a few return most of the value. More positions raise the chance of holding one of the big ones."),
-            QA("Four selection criteria for an equity stake?", "A team you'd back, real traction, an edge where you can measurably help, and fair terms."),
+            QA("You have \$60k to invest in startups over three years. One founder wants all of it. What do you do?", "Spread it over many small positions. Early-stage outcomes are uneven — most return little, a few return most — so concentration mostly increases the chance of losing everything."),
+            QA("A client offers 0.5% in options. The team is good; retention is weak; the terms aren't clear. Yes?", "Not yet. Ask for the terms (instrument, vesting, strike, exercise window, preferences) and the retention data. Take equity only where you'd invest your own cash: team, traction, your edge, fair terms."),
             QA("What's a post-termination exercise window and why does it matter?", "The time you have to buy your options after you stop working with the company; short windows can force you to pay (and possibly owe tax) quickly or lose the options."),
             QA("How should holding equity change how you advise a client?", "It shouldn't bias your advice — be aware of the conflict and disclose holdings when relevant."),
         ),
@@ -156,9 +156,9 @@ Monetise carefully, in this order: your own services (clients and referrals), th
             "Measure niche subscribers, conversations and revenue — not total reach.",
         ),
         listOf(
-            QA("Why is a niche audience more valuable as AI floods the market with content?", "Attention and trust become scarce; people who chose to hear from you are hard to replace with generated content."),
-            QA("Why build on email rather than a social platform?", "Social reach is rented and can change overnight; an email list is a relationship you hold."),
-            QA("In what order should you monetise an audience?", "Your services first, then your own products, then carefully chosen sponsorships — protecting trust above all."),
+            QA("Your peers say newsletters are dead because AI writes them all. Why build one?", "Because AI floods the market with content, attention and trust get scarcer. People who chose to hear from you, in one niche, are hard to replace — as long as you write what only you can."),
+            QA("You have 9,000 LinkedIn followers and no email list. What's the risk, and what do you do?", "Reach on social is rented and can change overnight. Turn followers into subscribers: a clear reason to subscribe, linked from every post, and measure niche subscribers, not followers."),
+            QA("A vendor offers \$3,000 an issue to sponsor your newsletter. Your readers would mostly not use the product. Take it?", "No. Monetise in order: your services, then your own products, then sponsors your readers would welcome. A recommendation readers regret costs more trust than the sponsorship is worth."),
             QA("Your newsletter has 12,000 subscribers but no clients came from it. What's wrong?", "Probably the wrong audience or no promise specific to buyers — measure niche subscribers and conversations, not total size."),
         ),
         example = """
@@ -214,10 +214,10 @@ Protect it sensibly: clear terms of use for licensed materials, client contracts
             "Connect products to services so each feeds the other.",
         ),
         listOf(
-            QA("Why is proprietary data the strongest moat in an AI world?", "Generic models don't have it; consistent, permissioned data from many similar companies tells you what 'normal' is better than anyone."),
-            QA("How do you choose which IP to productise first?", "Start from repeated demand — what clients and prospects ask for most — and validate with a pre-sale or waitlist before building."),
+            QA("A competitor launches an AI tool that writes marketing plans. Why does your benchmark still matter?", "Generic models don't have it. Consistent, permissioned data from many similar companies tells you what 'normal' looks like — and lets you say where a client is behind — better than any model trained on public text."),
+            QA("You have ideas for a course, a template pack, a benchmark and a tool. Which first?", "The one with repeated demand — what prospects and clients ask for most — validated with a pre-sale or waitlist before you build."),
             QA("A client asks you to share, from your benchmark, what three named competitors charge per seat this year. What do you say?", "No. Company-level and current pricing shared between competitors is a competition-law risk, even through a consultant. You can share historical, aggregated ranges across many companies with stable definitions — and you take legal advice before publishing pricing benchmarks at all."),
-            QA("How should products connect to your services?", "Each should feed the other: reports lead to diagnostics, courses to referrals, tools to better data."),
+            QA("Your course sells but has never produced a client. What's missing?", "The link to services: each product should feed the practice — the course should lead to diagnostics or referrals, the tool should collect data for the benchmark. Add a clear next step from product to service."),
         ),
         example = """
 Dana's products after two years:
@@ -271,9 +271,9 @@ Legal reality: formal directors have legal duties and potential liabilities that
             "Before a formal directorship: learn governance, check D&O insurance and take advice.",
         ),
         listOf(
-            QA("What's the usual first seat for a fractional CMO, and why?", "An advisory board seat: lighter commitment, often equity-based, and a way to learn board dynamics before formal roles."),
-            QA("Fastest route to PE operating-partner roles?", "Proven results with that fund's portfolio companies, framed in EBITDA and value, and relationships with its partners."),
-            QA("What changes when you become a formal non-executive director?", "You take on legal duties and potential liabilities — check D&O insurance, understand your duties and take advice."),
+            QA("You want a board seat within three years. What's a sensible first step?", "An advisory-board seat at a company in your niche: lighter, often equity-based, and a way to learn how boards actually work before a formal role with legal duties."),
+            QA("You'd like a PE operating-partner role. What's the most reliable route?", "Proven results with that fund's portfolio companies, framed in EBITDA and value, and real relationships with its partners. Applications rarely work; track records do."),
+            QA("You're offered a formal non-executive directorship. What do you check before accepting?", "Your legal duties (owed mainly to the company, varying by country), D&O insurance with Side A cover and a deed of indemnity, the company's financial health, and any conflicts with your commercial work."),
             QA("You advise a company commercially and sit on its board. What must you do?", "Declare the conflict, stay in your governance role in board decisions, and avoid using the seat to benefit your services."),
         ),
         example = """
@@ -327,8 +327,8 @@ The plan after buying is where your skills pay: a 100-day plan (PE track) — ke
             "Do full diligence with an accountant and lawyer; write the 100-day plan before you sign.",
         ),
         listOf(
-            QA("What kind of business is a strong acquisition target for a marketer?", "Profitable, with loyal recurring or repeat customers and healthy margins, but weak positioning, pricing and retention — upside you know how to capture."),
-            QA("Why is seller financing useful?", "It reduces the cash and debt needed and keeps the seller invested in a smooth handover."),
+            QA("Two businesses for sale at similar prices: a fast-growing one with heavy ad spend, and a slow-growing one with loyal customers and no marketing. Which suits a marketer?", "Usually the second: loyal customers and healthy margins with weak positioning, pricing and retention — upside your skills can capture. The first is already priced for its growth."),
+            QA("The bank will lend 60% and the seller offers to finance 25%. Why is the seller note valuable beyond the money?", "It reduces cash and bank debt, and keeps the seller invested in a smooth handover — and if it's subordinated with a pause clause, it protects you in a bad year."),
             QA("Name three diligence checks beyond the financial statements.", "Customer concentration, customer interviews and churn, and dependence on the owner or key people (plus contracts and legal issues)."),
             QA("Where do many small-business acquirers make most of their returns?", "Pricing and retention improvements, often more than from new marketing spend."),
         ),
