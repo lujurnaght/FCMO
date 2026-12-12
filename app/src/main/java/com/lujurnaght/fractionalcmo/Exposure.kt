@@ -14,7 +14,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -26,12 +25,11 @@ import java.time.temporal.ChronoUnit
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ExposureBlock(s: St) {
-    val scope = rememberCoroutineScope()
     var busy by remember { mutableStateOf(false) }
     var err by remember { mutableStateOf<String?>(null) }
     val items = s.exposure.ifEmpty { DEFAULT_EXPOSURE }
     fun set(i: Int, e: Exposure) = Store.edit { st ->
-        val cur = st.exposure.ifEmpty { DEFAULT_EXPOSURE }.toMutableList(); cur[i] = e; st.copy(exposure = cur)
+        val cur = st.exposure.ifEmpty { DEFAULT_EXPOSURE }.toMutableList(); cur[i] = e; st.copy(exposure = cur, exposurePlan = "")
     }
 
     Text("Hours a month on each part of your work, and how much of it AI can already do. Move your time toward what it can't — and re-score every quarter.", style = T.small)
@@ -72,15 +70,17 @@ fun ExposureBlock(s: St) {
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         GhostButton("Mark scored today", Modifier.weight(1f), enabled = total > 0) { Store.edit { it.copy(exposureScored = now()) } }
         PrimaryButton(if (busy) "Thinking…" else "Get a plan", Modifier.weight(1f), enabled = !busy && total > 0 && Groq.ready) {
+            if (busy) return@PrimaryButton
             busy = true; err = null
-            scope.launch {
+            AppScope.launch {
                 runCatching { Groq.exposurePlan(items) }
-                    .onSuccess { plan -> Store.edit { it.copy(exposurePlan = plan, exposureScored = now()) } }
+                    .onSuccess { plan -> Store.edit { it.copy(exposurePlan = plan) } }
                     .onFailure { err = it.message }
                 busy = false
             }
         }
     }
+    if (!Groq.ready) { Gap(6); Text("Add your Groq key in Rank → Settings to get a plan.", style = T.small) }
     err?.let { Gap(10); Text(it, style = T.strong) }
     if (s.exposurePlan.isNotBlank()) {
         Gap(16)

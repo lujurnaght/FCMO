@@ -161,7 +161,7 @@ object Coach {
     fun spar(s: St): MoveSpec {
         val case = s.case?.takeIf { it.day == today() }
         if (case == null || case.score < 0) return MoveSpec(false, case?.title ?: "Solve today's case", "Spar · graded by a panel of top CMOs") { it.go(Route.CaseR) }
-        val sparredToday = s.todayCount("spar") > 0
+        val sparredToday = s.todayCount("spar") + s.todayCount("drill") > 0
         val pick = Scenarios.everything.firstOrNull { s.bestSpar(it.id) == null }
             ?: Scenarios.everything.minByOrNull { s.bestSpar(it.id) ?: 0 }!!
         val best = s.bestSpar(pick.id)
@@ -171,6 +171,7 @@ object Coach {
 
     fun field(s: St): MoveSpec {
         if (s.niche.isBlank()) return MoveSpec(false, "Write your niche", "Field · industry × stage × problem") { it.tab(3) }
+        if (s.exposureScored > 0 && dayOf(now()) - dayOf(s.exposureScored) > 90) return MoveSpec(false, "Re-score your offer vs AI", "Field · last scored ${shortDay(s.exposureScored)}") { it.tab(3) }
         val week = 7 * 86_400_000L
         val stale = s.prospects.filter { it.stage == Stages.WON - 1 && now() - it.updated > week }.minByOrNull { it.updated }
         if (stale != null) {

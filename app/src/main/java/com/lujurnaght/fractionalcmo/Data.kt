@@ -160,6 +160,9 @@ object Keys {
 }
 
 fun now(): Long = System.currentTimeMillis()
+/** Outlives screens, so an AI result already paid for is saved even if the user navigates away. */
+val AppScope = kotlinx.coroutines.MainScope()
+
 fun today(): Long = LocalDate.now().toEpochDay()
 fun dayOf(t: Long): Long = Instant.ofEpochMilli(t).atZone(ZoneId.systemDefault()).toLocalDate().toEpochDay()
 fun weekStart(): Long = LocalDate.now().with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY)).toEpochDay()

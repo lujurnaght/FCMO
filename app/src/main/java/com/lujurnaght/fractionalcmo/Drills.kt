@@ -7,7 +7,6 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -52,7 +51,6 @@ private val BRIEF_KEY = listOf(
 
 @Composable
 fun DrillScreen(kind: String, nav: Nav) {
-    val scope = rememberCoroutineScope()
     var busy by remember { mutableStateOf(false) }
     var err by remember { mutableStateOf<String?>(null) }
     var result by remember { mutableStateOf<Score?>(null) }
@@ -65,7 +63,7 @@ fun DrillScreen(kind: String, nav: Nav) {
         if (kind == "brief") { Store.edit { it.copy(drills = it.drills + (kind to newBriefDrill())) }; return }
         if (!Groq.ready) { err = "Add your Groq key in Rank → Settings first."; return }
         busy = true
-        scope.launch {
+        AppScope.launch {
             runCatching { Groq.newFlawHunt() }
                 .onSuccess { nd -> Store.edit { it.copy(drills = it.drills + (kind to nd)) } }
                 .onFailure { err = it.message }
@@ -96,7 +94,7 @@ fun DrillScreen(kind: String, nav: Nav) {
         }
         Gap(14)
         Text(
-            if (kind == "flaw") "List every serious problem you find: what's wrong, why it matters commercially, and what you'd do instead. Some plans hide invented numbers, broken arithmetic or ignored constraints."
+            if (kind == "flaw") "List every serious problem you find: where it is in the plan, why it's wrong for this company, why it matters commercially, and what you'd do instead."
             else "Write the brief you'd give an agent team (and the person who runs it). Make it good enough that the output could be trusted.",
             style = T.small,
         )
@@ -115,15 +113,20 @@ fun DrillScreen(kind: String, nav: Nav) {
             Gap(22)
             PrimaryButton(if (busy) "Preparing…" else "New drill", Modifier.fillMaxWidth(), enabled = !busy) { draw() }
         } else {
-            Input(answer, { answer = it }, if (kind == "flaw") "Flaw 1: … Why it matters: … Instead: …" else "Outcome… Inputs… Steps and output… Guardrails… Review… Cadence…", singleLine = false, minLines = 10)
+            Input(answer, { v ->
+                answer = v
+                Store.edit { st -> st.drills[kind]?.takeIf { it.t == d.t && it.score < 0 }?.let { st.copy(drills = st.drills + (kind to it.copy(answer = v))) } ?: st }
+            }, if (kind == "flaw") "Flaw 1: … Why it matters: … Instead: …" else "Outcome… Inputs… Steps and output… Guardrails… Review… Cadence…", singleLine = false, minLines = 10)
             Gap(14)
             PrimaryButton(if (busy) "The panel is reading…" else "Submit to the panel", Modifier.fillMaxWidth(), enabled = !busy && Groq.ready && answer.trim().length > 40) {
+                if (busy) return@PrimaryButton
                 busy = true; err = null
-                scope.launch {
+                AppScope.launch {
                     runCatching { if (kind == "flaw") Groq.gradeFlawHunt(d, answer.trim()) else Groq.gradeBrief(d, answer.trim()) }
                         .onSuccess { sc ->
                             Store.edit { it.copy(drills = it.drills + (kind to d.copy(answer = answer.trim(), score = sc.score, verdict = sc.verdict, elite = sc.elite))) }
-                            Store.award("drill", "$title: ${d.title} (${sc.score})", sc.score / 3 + 5)
+                            val firstToday = Store.st.events.none { it.kind == "drill" && it.label.startsWith("$title:") && dayOf(it.t) == today() }
+                            Store.award("drill", "$title: ${d.title} (${sc.score})", if (firstToday) sc.score / 3 + 5 else sc.score / 10)
                             result = sc
                         }
                         .onFailure { err = it.message }
@@ -131,7 +134,9 @@ fun DrillScreen(kind: String, nav: Nav) {
                 }
             }
             Gap(8)
-            Text(if (!Groq.ready) "Add your Groq key in Rank → Settings." else "Earns a third of your score in XP, plus 5.", style = T.small)
+            Text(if (!Groq.ready) "Add your Groq key in Rank → Settings." else "Your first drill of each kind today earns a third of your score in XP, plus 5; later ones earn a tenth.", style = T.small)
+            Gap(10)
+            GhostButton(if (busy) "Preparing…" else "Skip — draw a different one", Modifier.fillMaxWidth(), enabled = !busy) { draw() }
         }
         err?.let { Gap(14); Text(it, style = T.strong) }
     }
